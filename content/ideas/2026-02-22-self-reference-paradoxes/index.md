@@ -41,6 +41,8 @@ Any programming language that is Turing-complete and can output any character st
 
 However, self-reference in programs is **syntactic in nature**: a program outputs its own source code text, but does not form a causal closed loop—the output doesn't in turn alter the program's execution logic (unless an external loop is designed). Von Neumann theorized self-replicating automata in the 1940s, envisioning separate constructors (building new machines) and copiers (copying programs), but this remained a design-level separation rather than true operational closure.
 
+![Three side-by-side panels compare kinds of self-reference. A sentence pointing at itself flips between true and false, a cell's loop of DNA making proteins that copy DNA closes and maintains its boundary, and a quine program emits its own source as text with no arrow back into the program.](fig-1.en.svg "A self-referring sentence loops back into contradiction, a cell's loop keeps rebuilding the cell, and a quine's self-copy leaves the program untouched.")
+
 **4. LLM "Metacognition": Simulation or Implementation?**
 
 Current LLMs demonstrate certain metacognitive abilities. Research shows that LLM agents can significantly improve problem-solving performance through self-reflection (p < 0.001). Cutting-edge LLMs have shown increasingly strong evidence of metacognitive abilities since early 2024, particularly in assessing and leveraging their confidence in answering factual and reasoning questions, and in predicting what answers they would give and appropriately utilizing that information.
@@ -108,6 +110,8 @@ Quine在任何图灵完全的编程语言中都是可能的，作为Kleene递归
 
 然而，程序的自指是**语法层面**的：程序输出自己的源代码文本，但并不形成因果闭环——输出不会反过来改变程序自身的运行逻辑（除非设计外部循环）。冯·诺依曼在1940年代就理论化了自我复制自动机，其构想包含构造器（建造新机器）和复制器（复制程序），但这仍然是设计层面的分离，而非真正的操作封闭。
 
+![三个并排的面板比较几种自指。一个指向自身的句子在真与假之间翻转；细胞中由DNA制造蛋白质、蛋白质又复制DNA的循环闭合并维持其边界；量子程序输出自身的源代码作为文本，没有指回程序的箭头。](fig-1.zh.svg "一个自指句子绕回矛盾，细胞的循环不断重建细胞，而量子程序的自我复制则不改变程序本身。")
+
 **4. LLM的"元认知"：模拟还是实现？**
 
 现阶段LLM展示出某种元认知能力。研究结果表明，LLM代理能够通过自我反思显著改善其问题解决性能（p < 0.001）。前沿LLM从2024年初以来显示出越来越强的元认知能力证据，特别是评估和利用自己对回答事实和推理问题能力的信心，以及预测自己会给出什么答案并适当利用该信息的能力。
@@ -138,5 +142,6 @@ Quine在任何图灵完全的编程语言中都是可能的，作为Kleene递归
 1. **从模拟到实例化的跃迁**：LLM通过强化学习和提示工程展示的"元认知"，是否可能通过架构创新（如显式的内部状态循环、可微分的自修改机制）转变为真正的操作封闭？还是这受限于transformer架构的前馈性质？[Gödel Agent](https://arxiv.org/html/2410.04444v1)尝试通过运行时内存操作实现自指，但它真的能突破"外部设计框架"的约束吗？
 
 2. **意识的计算签名**：如果自指+因果闭环是意识的必要条件（如许多理论所暗示），那么什么样的计算架构能够实现不导致矛盾的、物理实现的自指？是否存在一种介于形式系统的破坏性自指和生命系统的建构性自指之间的"计算自创生"？多个意识理论在自指处理作为关键计算基元上的趋同，并非针对LLM设计；这些理论源于数十年神经科学和哲学试图解释生物意识——AI系统在这些条件下的行为转变值得更深入的机制性研究。
+
 {{% /augmented %}}
 {{% /zh %}}
