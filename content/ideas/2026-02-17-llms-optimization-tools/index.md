@@ -27,7 +27,11 @@ This collection addresses a paradigm shift in optimization: using Large Language
 
 **LLMs as meta-optimizers outperform hand-crafted heuristics in prompt engineering.** [Yang et al.'s OPRO framework](https://arxiv.org/abs/2309.03409) demonstrates that LLMs can iteratively refine solutions by conditioning on historical performance—achieving up to 50% improvement over human-designed prompts on reasoning benchmarks. This suggests LLMs excel when the optimization landscape can be encoded linguistically, exploiting their pre-trained semantic knowledge rather than relying solely on numerical gradients.
 
+![A loop of four boxes. The LLM optimizer, in blue, proposes a new solution, for example a prompt. The solution is evaluated and scored on the task. The score goes into the history of past solutions and their scores, which the LLM reads before proposing the next solution.](fig-1.en.svg "In OPRO the LLM sees every past solution with its score and proposes the next one from that history, refining solutions without any gradient.")
+
 **Hybrid systems combining LLMs with Bayesian optimization show complementary strengths.** [LLAMBO](https://arxiv.org/abs/2402.03921) integrates LLMs for zero-shot warm-starting and surrogate modeling in early search stages, while [BORA](https://arxiv.org/abs/2501.16224) uses LLMs to inject domain knowledge from literature into experimental design. These approaches address Bayesian optimization's sample inefficiency in high dimensions by leveraging LLMs' ability to reason about plausible regions—though they inherit LLMs' hallucination risks when proposing scientifically implausible candidates.
+
+![A Bayesian optimization loop of three boxes, surrogate model, next candidate and experiment, with an update arrow from the experiment back to the surrogate. An LLM above, with domain knowledge and a sense of plausible regions, feeds two blue arrows into the loop: one into the surrogate model, labelled surrogate in early stages, and one into the next candidate, labelled warm start and domain knowledge.](fig-2.en.svg "LLAMBO and BORA keep the Bayesian optimization loop and let an LLM supply early surrogates, warm starts and literature knowledge, which also lets its hallucinations into the candidates.")
 
 **Natural language interfaces democratize expert-level optimization but introduce cognitive tradeoffs.** [Niwa et al.'s cooperative framework](https://arxiv.org/abs/2508.16077) enables designers to steer optimization mid-flight through conversational input, matching performance of automated methods with lower cognitive load. However, the explainability gains (LLMs narrating their reasoning) compete with potential over-reliance on plausible-sounding but suboptimal suggestions—a tension between human agency and algorithmic efficiency.
 
@@ -61,7 +65,11 @@ This collection addresses a paradigm shift in optimization: using Large Language
 
 **作为元优化器的LLM在提示词工程中表现优于手工设计的启发式方法。** [Yang等人的OPRO框架](https://arxiv.org/abs/2309.03409)证明LLM可以通过以历史表现为条件来迭代精化解决方案——在推理基准上相比人工设计的提示词实现了高达50%的性能改进。这表明当优化景观能够用语言编码时，LLM表现出色，利用其预训练的语义知识，而不是仅依赖数值梯度。
 
+![四个方框组成的循环。蓝色的 LLM 优化器提出一个新的解，例如一条提示词。新的解在任务上被评估打分，得分写入历史，即过去的解及其得分；LLM 读取这份历史，再提出下一个解。](fig-1.zh.svg "在 OPRO 中，LLM 看到过去每一个解及其得分，并据此提出下一个解，不需要任何梯度就能逐步精化。")
+
 **结合LLM与贝叶斯优化的混合系统展现出互补的优势。** [LLAMBO](https://arxiv.org/abs/2402.03921)在搜索早期阶段利用LLM进行零样本预热启动和代理建模，而[BORA](https://arxiv.org/abs/2501.16224)使用LLM将文献中的领域知识注入实验设计。这些方法通过利用LLM推理合理区域的能力来解决贝叶斯优化在高维中的样本效率不足问题——尽管当提出科学上不合理的候选方案时，它们会继承LLM的幻觉风险。
+
+![由代理模型、下一个候选、实验三个方框组成的贝叶斯优化循环，实验结果通过更新箭头回到代理模型。上方的 LLM 带着领域知识和对合理区域的判断，用两条蓝色箭头接入循环：一条指向代理模型，标为早期阶段的代理模型；一条指向下一个候选，标为零样本预热启动和文献中的领域知识。](fig-2.zh.svg "LLAMBO 和 BORA 保留贝叶斯优化循环，让 LLM 提供早期的代理模型、预热启动和文献知识，同时也把 LLM 的幻觉带进了候选方案。")
 
 **自然语言界面使专家级优化民主化，但带来认知权衡。** [Niwa等人的协作框架](https://arxiv.org/abs/2508.16077)使设计人员能够通过对话输入在优化过程中实时调整方向，在认知负荷较低的情况下达到自动化方法的性能。然而，可解释性收益（LLM叙述其推理过程）与潜在的过度依赖看似合理但次优建议之间存在冲突——这是人类代理权和算法效率之间的张力。
 
