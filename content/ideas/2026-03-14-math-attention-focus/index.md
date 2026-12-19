@@ -39,6 +39,8 @@ The core questions in the article touch upon fundamentals of cognitive science: 
 
 While some people may genetically possess more efficient neural metabolism, allowing their mathematical abilities to be two to ten times greater than ordinary people, genes alone struggle to explain the observed extreme level of inequality. Unlike highly heritable polygenic traits (such as height) that typically follow Gaussian distribution, the distribution of mathematical talent more closely resembles Pareto distribution, which usually stems from sequential extraction processes—"rich get richer" mechanisms where each step builds upon previous results.
 
+![A schematic of two distributions of people. On the left, height follows a symmetric bell-shaped Gaussian curve, typical of polygenic traits. On the right, mathematical ability follows a Pareto curve that drops steeply and then stretches into a long tail, produced by rich-get-richer steps.](fig-1.en.svg "Polygenic traits such as height spread in a narrow bell, while mathematical talent spreads like a Pareto distribution with a long tail, the shape that sequential rich-get-richer processes produce.")
+
 **2. Special Activation Patterns in Mathematicians' Brains**
 
 A 2016 fMRI study by Marie Amalric and Stanislas Dehaene scanned professional mathematicians and non-mathematical specialists with comparable mathematical literacy, finding that professional mathematicians, when evaluating advanced mathematical statements—whether algebraic, analytical, topological, or geometric—activated a reproducible set of bilateral prefrontal, intraparietal, and ventrolateral temporal regions. Crucially, these activations avoided language-related areas; brain activity during mathematical reflection bypassed language-related regions around the central sulcus and temporal regions traditionally involved in general semantic knowledge. [Amalric & Dehaene, PNAS 2016](https://www.pnas.org/doi/10.1073/pnas.1603205113)
@@ -56,6 +58,8 @@ Research shows that metacognitive knowledge and metacognitive monitoring are dir
 Bessis proposed a critical hypothesis: there must necessarily be physical differences between the brains of exceptionally intelligent people and ordinary people, otherwise where do cognitive differences come from? His conjecture theory posits that the cognitive differences measured at any given moment for an individual are primarily explained by differences in their synaptic connectome.
 
 This framework views the brain as a learning device rather than a computational device. Our synaptic connectome responds to reconstruction not only from primary stimuli (raw sensory signals from the world) but also from secondary stimuli—the continuous stream of mental imagery we generate. When you read a book, the primary stimulus is the ink on the page, but if certain books make you smarter, it's not only because of the ink itself but also because of the related secondary stimuli triggered by the book and sustained for minutes, hours, days, years—those fleeting thoughts and mental images.
+
+![The world, ink on the page, sends primary stimuli into the synaptic connectome. The connectome produces secondary stimuli, thoughts and mental images, which in turn reshape the connectome, a loop lasting minutes, hours, days or years.](fig-2.en.svg "Reading supplies primary stimuli, but the connectome is also rebuilt by the secondary stimuli it produces itself, the thoughts and images a book sets off long after the reading is over.")
 
 **5. Trainability of Attention Control**
 
@@ -122,6 +126,8 @@ https://substack.com/home/post/p-183239843
 
 虽然某些人在遗传上可能拥有更高效的神经代谢,使他们在数学上的能力是普通人的两倍甚至十倍,但仅凭基因难以解释观察到的极端不平等程度。与高度遗传的多基因特征(如身高)通常遵循高斯分布不同,数学才能的分布更接近帕累托分布,这种分布通常源于序列抽取过程——每一步都建立在先前结果之上的"富者愈富"机制。
 
+![两种人群分布的示意图。左侧，身高呈对称的钟形高斯曲线，这是多基因特征的典型形状。右侧，数学才能呈帕累托曲线：先急剧下降，再拖出一条长尾，由富者愈富的逐步累积产生。](fig-1.zh.svg "身高这类多基因特征集中在一个窄窄的钟形里，而数学才能的分布更像带长尾的帕累托分布，这正是逐步累积、富者愈富的过程会产生的形状。")
+
 **2. 数学家大脑的特殊激活模式**
 
 2016年Marie Amalric和Stanislas Dehaene的fMRI研究扫描了职业数学家和数学素养相当的非数学专业人士,发现职业数学家在评估高等数学陈述时,无论代数、分析、拓扑还是几何,都激活了一组可重复的双侧额叶、顶内和腹外侧颞叶区域。关键的是,这些激活避开了与语言相关的区域,数学反思期间的大脑活动绕过了围脑裂语言相关脑区以及传统上涉及一般语义知识的颞叶区域。[Amalric & Dehaene, PNAS 2016](https://www.pnas.org/doi/10.1073/pnas.1603205113)
@@ -139,6 +145,8 @@ https://substack.com/home/post/p-183239843
 Bessis提出了一个关键假设:超级聪明的人的大脑与普通人的大脑之间必然存在物理差异,否则认知差异从何而来?他的猜想理论认为,个体在任何时刻测量到的认知差异主要由其突触连接组的差异来解释。
 
 这一框架将大脑视为一个学习设备而非计算设备。我们的突触连接组不仅对主要刺激(来自世界的原始感官信号)做出重构响应,还对次级刺激——我们持续产生的心理意象流——做出响应。当你读一本书时,主要刺激是页面上的墨迹,但如果某些书能让你变得更聪明,原因不仅在于墨迹本身,还在于由书触发并持续数分钟、数小时、数天、数年的相关次级刺激——那些飘忽的思绪和心理意象。
+
+![世界（页面上的墨迹）把主要刺激送入突触连接组。连接组产生次级刺激，即飘忽的思绪和心理意象，次级刺激又反过来重构连接组；这个循环可持续数分钟、数小时、数天乃至数年。](fig-2.zh.svg "阅读提供主要刺激，但突触连接组也被它自己产生的次级刺激重构，也就是一本书在合上之后很久仍在激发的思绪和意象。")
 
 **5. 注意力控制的可训练性**
 
