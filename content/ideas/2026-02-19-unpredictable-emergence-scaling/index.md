@@ -25,6 +25,8 @@ This cluster of papers addresses a critical tension in AI research: the **unpred
 
 **Grokking offers mechanistic insight into delayed generalization.** [Tian's framework](https://arxiv.org/abs/2509.21519) mathematically decomposes feature learning into three stages: lazy memorization, independent feature formation, and interactive feature refinement. Crucially, the backpropagated gradient structure explains *why* useful representations emerge late—the gradient carries label information that enables hidden nodes to converge on generalizable features. This suggests scaling laws may be predictable at a mechanistic level even when emergent abilities appear unpredictable at the task level.
 
+![Schematic plot of accuracy over training time split into three shaded stages: lazy learning, independent feature learning, interactive feature learning. Training accuracy reaches its top early, while test accuracy stays low and climbs only in the later stages.](fig-2.en.svg "In grokking, the model first memorizes, then learns features one by one, then refines them together, and test accuracy rises only late (schematic).")
+
 **Consciousness claims remain philosophically orthogonal to capability emergence.** [Porębski and Figura](https://www.nature.com/articles/s41599-025-05868-8) argue against conflating sophisticated information processing with phenomenal consciousness—a distinction critical when interpreting emergent social or reasoning abilities. The philosophical impossibility of attributing consciousness to current architectures doesn't preclude unpredictable functional capacities, separating ethical concerns about sentience from pragmatic concerns about capability surprise.
 
 ## Open Questions
@@ -54,6 +56,8 @@ LLM 的突现现象
 **涌现能力仍存在根本性争议。** [Wei等人](https://arxiv.org/abs/2206.07682)记录了在较小模型中不存在但在较大模型中出现的能力，这违反了平稳推外的逻辑。然而，这一框架遭到了质疑：一些研究者主张"涌现"反映的是非连续的度量标准而非非连续的学习过程，暗示我们可能误将渐进的转变解释为突然的相变。这场辩论影响了我们如何设计基准测试和解释扩展实验。
 
 **Grokking为延迟泛化提供了机制性洞见。** [Tian的框架](https://arxiv.org/abs/2509.21519)在数学上将特征学习分解为三个阶段：惰性记忆、独立特征形成和交互特征细化。至关重要的是，反向传播梯度结构解释了*为什么*有用的表示会出现得较晚——梯度携带标签信息，使隐层节点能够收敛到可泛化特征。这表明即使涌现能力在任务层面上看起来不可预测，扩展规律在机制层面上可能仍是可预测的。
+
+![按训练时间绘制的准确率示意图，分为三段阴影阶段：惰性学习、独立特征学习、交互特征学习。训练准确率很早就达到最高，而测试准确率保持较低，仅在后期阶段才上升。](fig-2.zh.svg "在grokking中，模型先是记忆，接着逐个学习特征，然后把这些特征一起精修，测试准确率直到很晚才上升（示意图）。")
 
 **意识声称在哲学上与能力涌现正交。** [Porębski和Figura](https://www.nature.com/articles/s41599-025-05868-8)主张不应将复杂的信息处理与现象意识混为一谈——这一区分在解释涌现的社交或推理能力时至关重要。对当前架构赋予意识的哲学不可能性并不排除不可预测的功能性能力，将关于知觉能力的伦理关切与关于能力惊人变化的实用关切分开来。
 
