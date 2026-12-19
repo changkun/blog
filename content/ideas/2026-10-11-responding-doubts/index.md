@@ -43,6 +43,8 @@ Paul Graham introduced the concept of schlep blindness, the tendency to overlook
 
 Viewed through this framework, critics often make only the first error: they see the difficulty clearly, but underestimate how much you can grow.
 
+![A schematic plot of ability over time. A dashed line high up marks the ability the problem needs. From today, a flat dotted line, the critic’s view, assumes no growth and never reaches it; a rising curve, your ability as you grow, crosses it later.](fig-1.en.svg "Critics see clearly how hard the problem is but assume today’s ability stays fixed; in practice ability grows along with the problem until it meets what the problem needs.")
+
 **4. The talent narrative is often an excuse for avoidance, and so is the background narrative.**
 
 Graham argues that people like to believe in genius partly because it provides an excuse for being lazy. He also says that if one of two theories gives you permission to be lazy, the other is probably the correct one. He revises "don't give up on your dreams" into: "What people at your level of ability can do, you can do too; and don't underestimate your ability" ([Paul Graham, *What You'll Wish You'd Known*](https://www.paulgraham.com/hs.html)).
@@ -108,6 +110,8 @@ Leary 等人把智识谦逊（intellectual humility）定义为“承认自己�
 Paul Graham 提出过 schlep blindness（对繁琐苦差事的视而不见）：人的潜意识会自动回避那些涉及麻烦苦差事的想法。他举的例子是：在线支付的痛点成千上万的人都知道，却多年没人去做，直到 Stripe 出现。他认为，治这种盲区最有效的办法可能就是“无知”。年轻创始人同时犯了两个能互相抵消的错误：他们不知道自己能成长多少，也不知道自己需要成长多少。年长的创始人只犯了前一个错误。实际情况是，创始人会随着问题一起成长（[Paul Graham, *Schlep Blindness*](https://www.paulgraham.com/schlep.html)）。
 
 用这个框架看，质疑者往往只犯了前一个错误：他们看清了困难，却低估了你能长多少。
+
+![一张能力随时间变化的示意图。上方一条虚线标出问题所需的能力。从现在出发，一条平直的点线代表质疑者的估计，假定不会成长，永远够不到它；一条上升的曲线代表你随问题成长的能力，后来越过了它。](fig-1.zh.svg "质疑者看清了问题有多难，却假定你现在的能力不会变；实际上能力会随着问题一起成长，直到够上问题所需。")
 
 **4. 天才论常常是逃避的借口，背景论也一样**
 
