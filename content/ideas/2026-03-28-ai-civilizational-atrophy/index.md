@@ -77,6 +77,8 @@ Shumailov et al.'s 2023 paper "The Curse of Recursion: Training on Generated Dat
 **Uncertainty as System Sustenance**
 The most profound insight in the original note is defining humanity's role as suppliers of "uncertainty input." In the Free Energy Principle, prediction error must be minimized in service of negative entropy—but this requires *genuine* error signals from an external world not perfectly aligned with the system's internal model. When humans delegate decision-making, creation, and reasoning to AI, we cease producing the diverse "surprises" that keep models calibrated. High-quality raw data sources can provide crucial variance that might be absent in AI-generated data, ensuring that AI models trained on human-generated data maintain strong performance on low-probability events.
 
+![Two rows, each with people on the left and AI on the right. While people still predict, a thick blue arrow carries uncertainty input from people to AI and a gray arrow carries predictions back. After prediction is delegated, people are drawn faded, the uncertainty input is a thin dashed arrow that dries up, and a red loop shows AI training on its own outputs, leading to model collapse.](fig-1.en.svg "People are the source of the surprises that keep AI calibrated; once they hand prediction over, that input dries up and AI is left training on its own outputs until it collapses.")
+
 **The Philosophical Meaning of Lost Predictive Capacity as "Death"**
 If, according to the Free Energy Principle, biological systems *become themselves* through predicting the world, then loss of predictive capacity is literally existential death—not merely degradation of individual cognitive function, but failure to meet the definition of "survival." The original note extends this logic to the civilizational level: when an entire population ceases prediction (because AI has assumed this function), that population no longer qualifies as a "living" system by the Free Energy Principle's standards. This is not metaphor but a strict logical consequence of the theory.
 
@@ -155,6 +157,8 @@ Shumailov等人2023年论文《递归诅咒:在生成数据上训练使模型遗
 
 **不确定性作为系统养料**
 原笔记最深刻的洞见在于将人类角色界定为"不确定性输入"(uncertainty input)供应者。自由能原理中的预测误差必须在服务于负熵的过程中尽可能最小化——但这需要*真实的*误差信号,来自与系统内部模型不完全对齐的外部世界。当人类将决策、创造和推理委托给AI,我们停止产生那种使模型保持校准的富有多样性的"惊奇"。高质量原始数据源可以提供某些AI生成数据中可能缺失的重要方差,确保AI模型仍在这类人类生成数据上训练可以保留AI系统在处理低概率事件时的良好表现能力。
+
+![两行，每行左边是人，右边是 AI。人仍在自己预测时，一条粗的蓝色箭头把不确定性输入从人送到 AI，一条灰色箭头把预测送回。预测被委托出去之后，人变得暗淡，不确定性输入变成一条逐渐枯竭的细虚线，一条红色回路表示 AI 在自己生成的数据上训练，最终模型坍塌。](fig-1.zh.svg "人是让 AI 保持校准的意外之源；一旦人把预测交出去，这种输入就会枯竭，AI 只能在自己生成的数据上训练，直至坍塌。")
 
 **预测能力丧失即"死亡"的哲学含义**
 如果按照自由能原理,生物系统通过预测世界来*成为*自身,那么预测能力的丧失在字面意义上就是存在论上的死亡——不仅是个体认知功能的衰退,而是满足"存活"定义的失败。原笔记将这一逻辑延伸至文明层面:当整个种群停止预测(因为AI已承担了这一功能),该种群按照自由能原理的标准已不再是"活着的"系统。这不是隐喻,而是该理论的严格推论。
