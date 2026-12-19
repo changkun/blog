@@ -21,6 +21,8 @@ Preferential Bayesian Optimization operates at the intersection of **human-in-th
 
 **Dueling bandits meets Gaussian processes**: PBO extends the dueling bandits framework by modeling latent utility functions with GPs, enabling efficient exploration in continuous spaces. The seminal work by Chu & Ghahramani (2005) and later González et al. (2017) showed that pairwise comparisons, when modeled through probit or logistic likelihoods, can recover underlying preference landscapes with sample efficiency approaching standard BO. The key technical challenge lies in **inference scalability**—computing acquisition functions over comparison spaces grows quadratically.
 
+![A four-step cycle: propose a pair of options A and B, a human says which is better, a Gaussian process model of latent utility is updated through a probit or logistic likelihood, and an acquisition function picks the next pair. An inset under the model step shows a smooth utility curve with an uncertainty band, with points A and B marked on it.](fig-1.en.svg "Preferential Bayesian optimization learns a hidden utility from 'A beats B' answers alone, never from a score, and uses that belief to choose the next pair to compare.")
+
 **Acquisition function adaptations**: While standard BO uses Expected Improvement or UCB, PBO requires specialized criteria. **Expected Information Gain** (EIG) about the optimum location, introduced by Sadigh et al. (2017) for active preference learning, proves particularly effective. Recent work on **Preferential Thompson Sampling** (Lin et al., 2022) demonstrates that posterior sampling can match or exceed EIG while remaining computationally tractable through Laplace approximations.
 
 **Connection to RLHF**: Modern RLHF pipelines (Christiano et al., 2017; Ouyang et al., 2022) are essentially high-dimensional PBO problems where LLM outputs are optimized via human preference comparisons. The Bradley-Terry reward model used in RLHF is a direct descendant of PBO's pairwise comparison models, though RLHF typically operates in representation spaces rather than direct input spaces.
@@ -48,6 +50,8 @@ Preferential Bayesian Optimization operates at the intersection of **human-in-th
 ## 关键洞察
 
 **对决赌博机遇上高斯过程**：PBO 通过使用 GP 对潜在效用函数建模，扩展了对决赌博机框架，实现了在连续空间中的高效探索。Chu & Ghahramani（2005）以及后来 González 等人（2017）的开创性工作表明，通过 probit 或 logistic 似然建模的成对比较，可以以接近标准 BO 的样本效率恢复底层偏好景观。关键技术挑战在于**推断可扩展性**——在比较空间上计算采集函数的增长是二次方的。
+
+![四步循环：提出一对选项 A 和 B，人类判断哪一个更好，通过 probit 或 logistic 似然更新关于潜在效用的高斯过程模型，然后由采集函数选出下一对选项。模型步骤下方的嵌入图显示一条带有不确定性带的平滑效用曲线，并在其上标出了点 A 和 B。](fig-1.zh.svg "偏好贝叶斯优化仅从“A 优于 B”这类回答中学习隐藏效用，从不依赖评分，并利用由此形成的信念选择下一组要比较的选项对。")
 
 **采集函数的适配**：标准 BO 使用期望改进或 UCB，而 PBO 需要专门的准则。Sadigh 等人（2017）为主动偏好学习引入的关于最优位置的**期望信息增益**（EIG）被证明特别有效。Lin 等人（2022）关于**偏好 Thompson 采样**的最新工作表明，后验采样可以通过 Laplace 近似在保持计算可行性的同时匹配或超越 EIG。
 
