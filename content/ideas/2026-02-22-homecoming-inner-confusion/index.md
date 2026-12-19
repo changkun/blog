@@ -37,6 +37,8 @@ The paradox the author observes—external infrastructure transforming dramatica
 
 Social change theorists point out that individuals perceive, experience, and respond to the impacts of social change based on certain social-psychological processes. How social change is perceived, experienced, and acted upon by individuals, and how these responses affect human development. The anxiety the author experiences may stem from temporal dislocation: the individual has undergone accelerated self-transformation (through education, career, urban living), while the origin community evolves along a slower trajectory.
 
+![A schematic plot of change over the ten years since graduation. The hometown’s infrastructure and the author both change steeply, while the dashed line of people at home stays nearly flat; a red double arrow between the author and people at home marks the temporal dislocation.](fig-1.en.svg "Over a decade the hometown’s infrastructure and the returnee both changed a great deal while the people at home changed little, opening a temporal dislocation between the returnee and the community of origin; schematic.")
+
 ### 3. Philosophical and Psychological Dimensions of Personal Identity Continuity and Change
 
 Identity research distinguishes between numerical identity and qualitative identity. Understanding how people think about change over time and their future selves involves a third way of thinking about identity, called personal continuity. Personal continuity is neither an all-or-nothing numerical identity judgment about persistence, nor a simple calculation of subjective similarity between persons at two time points. Rather, beliefs about personal continuity involve continuous judgments about the extent to which characteristics defining a person persist over time.
@@ -102,6 +104,8 @@ Existing research typically focuses on psychological and emotional challenges an
 作者观察到的悖论——外部基建天翻地覆但人们内在变化微小——反映了发展研究中一个重要区分:物质现代化与心理现代化的不同步性。中国内部移民面临的是基于户口而非种族的社会排斥,他们也经历语言(尤其是口语和方言)、价值观和生活方式的差异,但程度可能比跨国移民要轻。
 
 社会变迁理论学者指出,个体基于某些社会心理过程来感知、体验和应对社会变迁的影响。社会变迁如何被个体感知、体验和采取行动,以及这些反应如何影响人类发展。作者感受到的焦虑可能源于一种时间错位:个体经历了加速的自我变迁(通过教育、职业、城市生活),而原籍社区则沿着较慢的轨道演进。
+
+![一张毕业后十年间变化的示意图。家乡基础设施和作者都变化很大，代表家乡的人的虚线几乎是平的；作者与家乡的人之间的红色双向箭头标出时间错位。](fig-1.zh.svg "十年间，家乡的基础设施和返乡者自己都变了很多，家乡的人却变化不大，于是返乡者与原社区之间出现了时间错位；示意图。")
 
 **3. 个人身份连续性与变化的哲学与心理维度**
 
