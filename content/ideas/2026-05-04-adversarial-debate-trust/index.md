@@ -57,6 +57,8 @@ The PCP theorem states that every decision problem in NP has probabilistically c
 
 The note correctly identifies that the key property is **error amplification through encoding**: a wrong proof cannot hide its errors in a few locations; they become pervasive, so a random check finds them with high probability.
 
+![Two rows of proof cells with arrows marking the same three random checks. In the plain proof one cell is wrong and all three checks miss it. In the PCP encoding of the same wrong proof about half the cells are wrong, and every check lands on one.](fig-1.en.svg "A wrong proof can hide its error in one place, but a PCP encoding spreads the error through the whole proof, so a few random spot-checks catch it with high probability.")
+
 #### 2. PSPACE and why adversarial debate is strictly more powerful than NP voting
 
 In an analogy to complexity theory, debate with optimal play can answer any question in PSPACE given polynomial-time judges — direct judging answers only NP questions. This is the formal statement that justifies the note's claim that adversarial structure is categorically more powerful than parallel voting: voting is an NP-class mechanism; debate reaches PSPACE.
@@ -78,6 +80,8 @@ Furthermore, doubly-efficient debate can be used to allow for the verification o
 #### 5. The debate-as-tree structure maps naturally onto code review
 
 A debate can be understood as a branching tree of arguments and counterarguments. A comprehensive debate would expand on every possible argument and counterargument, having a judge consider every branch. Recursive debate aims to accelerate this process by having debaters expand only on a single path through the tree. This maps directly onto the note's four-round protocol: the human only inspects the unresolved terminal node, not the full tree of the codebase.
+
+![A tree of claims under a top claim. One path, drawn solid in blue, runs from the top claim through one sub-claim at each level down to a red box, the disputed claim, which the human checks; all other branches are dashed and gray, never expanded.](fig-2.en.svg "Recursive debate expands only the single path the debaters fight over, so the human judges one disputed leaf instead of the whole tree of arguments.")
 
 #### 6. Byzantine Fault Tolerance vs. Debate: the trusted-observer distinction
 
@@ -153,6 +157,8 @@ PCP定理指出，NP中的每个决策问题都有常数查询复杂度和对数
 
 该笔记正确地指出关键属性是**通过编码的错误放大**：错误的证明不能将其错误隐藏在几个位置；它们变得普遍，因此随机检查以高概率发现它们。
 
+![两行证明格子，箭头标出同样的三次随机抽查。普通证明里只有一格出错，三次抽查都没碰到。同一个错误证明经过 PCP 编码后，约一半格子出错，每次抽查都落在错格上。](fig-1.zh.svg "错误的证明可以把错误藏在一处，而 PCP 编码会让错误遍布整个证明，所以几次随机抽查就能以高概率发现它。")
+
 ### 2. PSPACE以及为什么对抗性辩论在形式上严格强于NP投票
 
 在对复杂性理论的类比中，在最优对抗下具有多项式时间判断者的辩论可以回答PSPACE中的任何问题——直接判断仅回答NP问题。这是形式化陈述，为该笔记的声明辩护，即对抗性结构在范畴上比平行投票更强大：投票是一种NP级别机制；辩论达到PSPACE。
@@ -174,6 +180,8 @@ PCP定理指出，NP中的每个决策问题都有常数查询复杂度和对数
 ### 5. 辩论即树结构自然映射到代码审查
 
 辩论可以理解为论证和反论证分支树。全面的辩论将扩展所有可能的论证和反论证，让判断者考虑每个分支。递归辩论旨在通过让辩手仅扩展通过树的单一路径来加速此过程。这直接映射到该笔记的四轮协议：人类仅检查未解决的终端节点，而不是代码库的完整树。
+
+![一棵以顶层主张为根的主张树。一条蓝色实线路径从顶层主张出发，每层经过一个子主张，直到一个红框，即人类要检查的争议主张；其余分支都是灰色虚线，不展开。](fig-2.zh.svg "递归辩论只展开辩手争执的那一条路径，人类只需判断一个有争议的叶子，而不是整棵论证树。")
 
 ### 6. 拜占庭容错与辩论：可信观察者的区别
 
