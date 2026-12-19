@@ -24,6 +24,8 @@ This collection addresses the growing need for structured educational resources 
 
 - **Curriculum divergence reflects specialization paths**: The [CMU LLM Applications course](https://cmu-llms.org/schedule/) emphasizes prompt engineering, RAG systems, and domain-specific applications (healthcare, code generation), while the [LLM Systems courses](https://llmsystem.github.io/llmsystem2026spring/docs/Syllabus) dive into GPU kernel optimization, distributed training strategies (Megatron-LM, ZeRO), and serving infrastructure (vLLM, FlashAttention). This split mirrors industry roles—application engineers who orchestrate LLMs versus systems engineers who make them computationally feasible.
 
+![A vertical stack of four layers, from GPU hardware at the bottom up to applications at the top. A bracket on the right labeled 'LLM Applications course' spans the top layer, and a bracket on the left labeled 'LLM Systems course' spans the three lower layers.](fig-1.en.svg "Applications courses work at the top of the LLM stack, and systems courses work on the layers beneath it that make models run.")
+
 - **Hardware-algorithm co-design emerges as core competency**: Multiple syllabi feature guest lectures from creators of foundational systems: Tri Dao on [FlashAttention](https://arxiv.org/abs/2205.14135), Woosuk Kwon on [vLLM's PagedAttention](https://arxiv.org/abs/2309.06180), Hao Zhang on [DistServe](https://arxiv.org/abs/2401.09670). This signals that modern LLM work requires understanding memory hierarchies and attention mechanisms simultaneously—algorithmic improvements are inseparable from hardware constraints.
 
 - **From monolithic models to modular architectures**: The progression from basic transformers to mixture-of-experts ([DeepSeek-MoE](https://arxiv.org/abs/2401.06066)), disaggregated serving ([DistServe](https://arxiv.org/abs/2401.09670)), and retrieval augmentation reflects the field's shift toward composable systems. The [LLM Inference course](https://www.phontron.com/class/lminference-fall2025/schedule) likely extends this toward inference-specific optimizations like speculative decoding and KV cache management.
@@ -53,6 +55,8 @@ LLM讲座
 **关键洞察**
 
 - **课程分化反映了专业化路径**：[CMU LLM应用课程](https://cmu-llms.org/schedule/)强调提示工程、RAG系统和特定领域应用（医疗保健、代码生成），而[LLM系统课程](https://llmsystem.github.io/llmsystem2026spring/docs/Syllabus)深入探讨GPU内核优化、分布式训练策略（Megatron-LM、ZeRO）和服务基础设施（vLLM、FlashAttention）。这种分化反映了行业角色差异——应用工程师编排LLM，而系统工程师使其在计算上可行。
+
+![一个由四层组成的纵向堆叠，从底部的GPU硬件到顶部的应用层。右侧一个括号标注“LLM Applications course”，覆盖最顶层；左侧一个括号标注“LLM Systems course”，覆盖下方三层。](fig-1.zh.svg "应用类课程位于大语言模型技术栈的顶层，系统类课程则负责其下方使模型得以运行的各层。")
 
 - **硬件-算法协同设计成为核心能力**：多个课程大纲特别邀请了基础系统创始人进行讲座：Tri Dao讲[FlashAttention](https://arxiv.org/abs/2205.14135)、Woosuk Kwon讲[vLLM的PagedAttention](https://arxiv.org/abs/2309.06180)、Hao Zhang讲[DistServe](https://arxiv.org/abs/2401.09670)。这表明现代LLM工作需要同时理解内存层次结构和注意力机制——算法改进与硬件约束密不可分。
 
