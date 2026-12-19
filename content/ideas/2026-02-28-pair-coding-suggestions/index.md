@@ -39,6 +39,8 @@ More radically, the MACC model uses lightweight communication to overcome noise 
 **Proactivity and interruption management in human-machine collaboration**  
 The latest Codellaborator research directly addresses this question. To mitigate potential disruption, researchers derived three design principles for timing auxiliary interventions and operationalized them as six design principles in the context of coding tasks and editor environments. The core finding is that proactivity and interruption are key factors shaping team collaboration outcomes; prior psychological research indicates that effectively managed proactivity can provide positive emotional results in collaborative work. This means that if YOLO-mode agents are to integrate real-time suggestions, they cannot simply "receive all suggestions" but must implement interrupt management strategies based on task phase—our work's central theme is leveraging deep understanding of user task structure to precisely locate moments where interruption costs are lower.
 
+![Schematic of two timelines of the same work. In the top one, each of four suggestions interrupts the agent at once and is followed by a red block of context reloading, so the work finishes late. In the bottom one, the same four suggestions are held during a critical step and delivered together at a natural breakpoint, with a single reload, so the work finishes earlier.](fig-1.en.svg "Taking every suggestion at once pays the switching penalty each time; holding them during a critical step and batching them at a natural breakpoint pays it once.")
+
 **Bidirectionality of dynamic effects**  
 The original question—"will it make overall performance worse or better"—research indicates the answer depends highly on task type and agent capability baseline. Research reveals the circumstances most likely to enable successful human-AI combinations—such as tasks where humans outperform AI independently, tasks involving content creation, and generative AI-involved creation tasks. But findings highlight the complex double-edged effects of human-generative AI collaboration: it enhances immediate task performance but may harm the long-term psychological experience of human workers.
 
@@ -87,6 +89,8 @@ Pair programming通过在两名开发者之间分担认知负载来缓解这一�
 
 **人机协作中的前摄性与中断管理**  
 最新的Codellaborator研究直接探讨了这个问题。为减轻潜在干扰，研究者推导出三种设计原理用于引入辅助的时机，并在编码任务和编辑器环境的背景下操作化为六项设计原则。核心发现是前摄性和中断是塑造团队协作成果的关键因素；心理学先前研究表明，有效管理的前摄性可以在协作工作中提供积极的情感结果。这意味着YOLO模式agent如果要集成实时建议，不能简单地"接收所有建议"，而必须实现基于任务阶段的中断管理策略——类似我们工作的中心主题是利用对用户任务结构的深入理解，以精确定位中断成本较低的时刻。
+
+![示意图，同一份工作的两条时间线。上面一条中，四条建议每条都立刻中断 agent，随后各有一段红色的重新加载上下文，工作完成得晚。下面一条中，同样四条建议在关键操作期间被冻结，在自然断点处一起送达，只重新加载一次，工作完成得早。](fig-1.zh.svg "每条建议都立刻接收，每次都要付出认知切换惩罚；在关键操作期间冻结建议、在自然断点处批处理，只需付出一次。")
 
 **动态效应的双向性**  
 原文的核心问题——"会让整体效果变差还是变好"——研究表明答案高度依赖于任务类型和agent能力基线。研究揭示了人类与AI组合最有可能成功的时机——如人类在独立时优于AI的任务、涉及创建内容的任务，以及涉及生成式AI的创建任务。但结果突显了人类-生成式AI协作的复杂双重效应：它增强了即时任务表现，但可能损害人类工作者的长期心理体验。
