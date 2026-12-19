@@ -69,6 +69,8 @@ A commonly cited example is Slack, which grew out of the internal tooling for Ti
 **8. Priors stack.**
 The note implies that Wallfacer's output had at least two layers: the model's prior (Game of Life vs. To-Do App) and the designer's prior (the Kanban, the software-team roles). The original's "domain bias" caveat, that the results hold "only within the domain of software development" ([Ou, 2026](https://changkun.de/blog/posts/goalless-agents/)), now cuts two ways: it was the agents' domain *and* the designer's.
 
+![Three nested boxes. The outer one, the designer’s prior, is a Kanban board with software-team roles. Inside it, the model’s prior: Claude builds the Game of Life, Codex builds a To-Do App. At the center, what the agents built.](fig-1.en.svg "What the agents built carries two priors at once: the model’s own leanings, and the designer’s, built into the Kanban board and the software-team roles the agents worked inside.")
+
 ---
 
 ## Open Questions
@@ -142,6 +144,8 @@ Levitt 与 March 将组织描述为"通过将历史推断编码进引导行为�
 
 **8. 先验会层层叠加。**
 文章暗示,Wallfacer 的产出至少有两层:模型的先验(《生命游戏》对待办事项应用)与设计者的先验(看板、软件团队角色)。原文关于"领域偏差"的警示,即结果"仅在软件开发领域内成立"([Ou, 2026](https://changkun.de/blog/posts/goalless-agents/)),如今呈现出双重含义:它既是智能体的领域,也是设计者的领域。
+
+![三个嵌套的方框。最外层是设计者的先验：看板和软件团队角色。里面一层是模型的先验：Claude 构建《生命游戏》，Codex 构建待办事项应用。最中间是智能体的产出。](fig-1.zh.svg "智能体的产出同时带着两层先验：模型自身的倾向，以及设计者的先验，后者内嵌在智能体所处的看板和软件团队角色之中。")
 
 ---
 
