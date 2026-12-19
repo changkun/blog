@@ -19,6 +19,8 @@ This idea sits at the intersection of cognitive science, machine learning theory
 
 - **Sample efficiency is humanity's signature advantage.** Humans (and children especially) generalize from a handful of examples, where deep learning systems often require orders of magnitude more data. This gap is a central theme in [Lake, Ullman, Tenenbaum & Gershman, "Building Machines That Learn and Think Like People"](https://doi.org/10.1017/S0140525X16001837), who argue human learning leverages compositionality, causal models, and learning-to-learn rather than brute pattern accumulation.
 
+![A schematic plot of capability against examples seen on a log scale. The solid curve of a human learner rises steeply after a few examples; the dashed curve of a scaled model rises slowly and reaches the same capability only after orders of magnitude more examples, marked by a double arrow between the curves.](fig-1.en.svg "Humans reach a capability from a handful of examples, while scaled models get there predictably but only after orders of magnitude more data; schematic.")
+
 - **The "pre-training" analogy is apt but double-edged.** In ML, pre-training on broad data builds priors that make downstream few-shot learning efficient — the argument in the note that intuition/curiosity "comes from pre-training, aka early stage education and environment." This mirrors developmental findings that early environment shapes later learning capacity (see the "learning to learn" or meta-learning framing in [Thrun & Pratt, *Learning to Learn*](https://doi.org/10.1007/978-1-4615-5529-2)). The double edge: if early priors are impoverished, the generalization advantage never fully develops — echoing environmental effects on cognitive development.
 
 - **Curiosity as an intrinsic driver of efficient learning.** The claim that curiosity fuels exponential growth is supported by work on intrinsic motivation and curiosity-driven exploration, e.g. [Pathak et al., "Curiosity-driven Exploration by Self-supervised Prediction"](https://arxiv.org/abs/1705.05363), where prediction-error-based curiosity dramatically improves learning without external reward. Curiosity effectively selects *high-information* samples, boosting effective sample efficiency.
@@ -47,6 +49,8 @@ This idea sits at the intersection of cognitive science, machine learning theory
 **核心见解**
 
 - **样本效率是人类的标志性优势。** 人类（特别是儿童）从少数几个例子进行泛化，而深度学习系统通常需要数量级更多的数据。这个差距是[Lake、Ullman、Tenenbaum & Gershman 的《构建像人一样学习和思考的机器》](https://doi.org/10.1017/S0140525X16001837)的中心主题，他们论证人类学习利用组合性、因果模型和学会学习，而不是蛮力模式积累。
+
+![一张示意图，纵轴为能力，横轴为见过的样本数（对数尺度）。实线代表人类学习者，在少数几个例子之后就陡然上升；虚线代表规模化的模型，上升缓慢，要多出几个数量级的样本才达到同样的能力，两条曲线之间用双向箭头标出这段差距。](fig-1.zh.svg "人类从少数几个例子中就能达到某种能力，规模化的模型也能可预测地达到，但需要多出几个数量级的数据；示意图。")
 
 - **"预训练"类比是恰当的，但有双重性。** 在机器学习中，在广泛数据上的预训练建立了先验，使下游少量样本学习变得高效——笔记中论证直觉/好奇心"来自预训练，即早期教育和环境"。这反映了发展研究的发现，即早期环境塑造后来的学习能力（参见[Thrun & Pratt 的《学会学习》](https://doi.org/10.1007/978-1-4615-5529-2)中的"学会学习"或元学习框架）。双重性在于：如果早期先验不足，泛化优势永远无法完全发展——这呼应了环境对认知发展的影响。
 
