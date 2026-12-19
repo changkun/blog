@@ -29,6 +29,8 @@ This question touches upon the core intersection of decision theory, game theory
 
 - **Physical analogy: spontaneous symmetry breaking**: In physical systems, ferromagnets select a specific magnetization direction below the Curie temperature, despite the Hamiltonian being symmetric for all directions. Selection is determined by small fluctuations and boundary conditions, isomorphic to the "fluctuation amplification" mechanism in social choice. This analogy has inspired statistical physics modeling of convention formation ([Castellano, Fortunato & Loreto, "Statistical physics of social dynamics", *Reviews of Modern Physics*, 2009](https://doi.org/10.1103/RevModPhys.81.591)).
 
+![A symmetric W-shaped curve with two identical valleys labeled Convention A and Convention B, and a ball balanced on the central hump between them. Small arrows show that a slight push sends the ball down into one valley or the other, where it stays locked in.](fig-1.en.svg "Schematic: two equally good outcomes sit in mirror-image valleys, and a tiny nudge, not any difference between them, decides where the system settles and stays.")
+
 - **Cognitive-level asymmetry**: Even if external options are symmetric, the human internal cognitive system is far from symmetric—anchoring effects, availability heuristics, and default option bias (status quo bias) all introduce systematic biases. This means "formal symmetry" at the cognitive level virtually never truly exists ([Kahneman & Tversky, "Prospect Theory", *Econometrica*, 1979](https://doi.org/10.2307/1914185)).
 
 - **Counterintuitive sources of stability**: The stability of preferences may arise precisely from their **arbitrariness**—once a convention is established, it gains self-reinforcing stability through being universally anticipated, requiring no intrinsic reason. David Lewis's convention theory formalizes this as an equilibrium of mutual expectations ([Lewis, *Convention: A Philosophical Study*, 1969](https://www.wiley.com/en-us/Convention%3A+A+Philosophical+Study-p-9780631232568)).
@@ -62,6 +64,8 @@ This question touches upon the core intersection of decision theory, game theory
 - **演化博弈中的稳定性 ≠ 选择本身**：演化稳定策略（ESS）理论指出，一个均衡是否稳定取决于它抵抗小扰动的能力，而非其形式属性。在对称协调博弈中存在多个严格纳什均衡，**随机稳定性（stochastic stability）**概念（[Kandori, Mailath & Rob, "Learning, Mutation, and Long Run Equilibria in Games", *Econometrica*, 1993](https://doi.org/10.2307/2951777)）说明：当引入持续的随机突变时，系统会长期停留在"风险占优"（risk-dominant）而非"报酬占优"的均衡上。即稳定性由吸引域（basin of attraction）的大小决定。
 
 - **物理类比：自发对称破缺**：在物理系统中，铁磁体在居里温度以下选择某个特定的磁化方向，尽管哈密顿量对所有方向对称。选择由微小涨落与边界条件决定，这与社会选择中的"涨落放大"机制同构。这一类比启发了对社会惯例形成的统计物理建模（[Castellano, Fortunato & Loreto, "Statistical physics of social dynamics", *Reviews of Modern Physics*, 2009](https://doi.org/10.1103/RevModPhys.81.591)）。
+
+![一条对称的W形曲线，两个相同的谷底分别标注为“约定A”和“约定B”，中间的山峰上平衡着一个小球。小箭头表明轻微推动会使小球滚入其中一个谷底，并被锁定在那里。](fig-1.zh.svg "示意图：两个同样好的结果位于镜像对称的谷底中，决定系统最终停在哪里的是一个微小的扰动，而不是两者之间的任何差异。")
 
 - **认知层面的不对称**：即便外部选项对称，人类内部的认知系统也并非对称——锚定效应、可得性启发式、默认选项偏好（status quo bias）都会引入系统性偏向。这意味着"形式对称"在认知层面几乎从不真正存在（[Kahneman & Tversky, "Prospect Theory", *Econometrica*, 1979](https://doi.org/10.2307/1914185)）。
 
