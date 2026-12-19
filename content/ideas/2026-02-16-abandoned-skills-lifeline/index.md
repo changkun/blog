@@ -25,6 +25,8 @@ This idea touches on the "skill fragility paradox" in technological evolution—
 
 1. **Skill Redundancy as Survival Insurance** — The phenomenon you've observed validates the "Collingridge dilemma": technology is easy to modify early but its impacts are difficult to measure; once mature, impacts are clear but the technology becomes hard to change. [Venkatesh Rao's analysis on Ribbonfarm](https://www.ribbonfarm.com/2012/05/09/welcome-to-the-future-nauseous/) points out that "laggards" on the technology adoption curve actually maintain diversified skill repositories, which in black swan events can transform into critical advantages—analogous to how biodiversity contributes to ecosystem resilience.
 
+![Two side-by-side panels show a population split into early adopters who rely on AI and a long tail who still code by hand. In the first panel AI supports the early adopters; in the second the AI layer is broken and an arrow of help runs from the long tail to the early adopters.](fig-1.en.svg "When the AI layer works, the early adopters lead; when it fails, the people who kept manual skills become the ones others depend on (schematic).")
+
 2. **Hidden Dependencies of Infrastructure** — AI-enabled programming is creating new forms of "technical debt." When coding ability is outsourced to AI, we face not merely skill atrophy but the comprehension gaps created by [cognitive offloading](https://plato.stanford.edu/entries/extended-mind/). Historical cases like GPS causing spatial cognition decline, or calculators affecting mental arithmetic abilities, demonstrate that convenience tools reshape rather than merely enhance human capabilities.
 
 3. **Prophetic Insights in Science Fiction** — The "Cloud Atlas"-style "high-tech primitivization" is not a paradox but an artistic expression of the risks of over-specialization. [Joseph Tainter argues in *The Collapse of Complex Societies*](https://www.cambridge.org/core/books/collapse-of-complex-societies/8A641DF42D12E6A3419DDBCE2E86E7F7) that the maintenance costs of complex systems may ultimately exceed their marginal benefits, leading to simplification and reversion. Your legacy system migration predicament is, at the macro level, a microcosmic manifestation of this complexity trap.
@@ -55,6 +57,8 @@ This idea touches on the "skill fragility paradox" in technological evolution—
 **Key Insights**
 
 1. **技能冗余作为生存保险** — 你观察到的现象印证了"Collingridge困境":技术早期易改但影响难测,成熟后影响明确却难以改变。[Venkatesh Rao在Ribbonfarm的分析](https://www.ribbonfarm.com/2012/05/09/welcome-to-the-future-nauseous/)指出,技术采纳曲线上的"落后者"实际维持着多样化的技能库,这在黑天鹅事件中可能转化为关键优势——类似生物多样性对生态系统韧性的作用。
+
+![两个并排的面板展示了一个人群，分为依赖AI的早期采用者和仍然手工编程的长尾群体。第一个面板中，AI支持早期采用者；第二个面板中，AI层已损坏，一个求助箭头从长尾群体指向早期采用者。](fig-1.zh.svg "当AI层正常运作时，早期采用者领先；当它失效时，保留了手工技能的人成为他人所依赖的对象（示意图）。")
 
 2. **基础设施的隐性依赖** — AI编程正在创造新的"技术债务"形式。当编码能力外包给AI,我们面临的不仅是技能退化,更是[认知卸载](https://plato.stanford.edu/entries/extended-mind/)带来的理解断层。历史案例如GPS导致的空间认知能力下降,或计算器对心算能力的影响,都显示便利性工具会重塑而非仅仅增强人类能力。
 
