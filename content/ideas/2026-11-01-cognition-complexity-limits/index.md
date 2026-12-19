@@ -71,7 +71,7 @@ This tension is especially sharp now. Agents have greatly reduced the cost of "p
 {{% augmented %}}
 *以下内容由 LLM 生成，可能包含不准确之处。*
 
-**Context**
+**背景**
 
 这条笔记讲的是认知科学、组织理论、创新经济学和软件工程交叉的一个老问题，在 AI agent 出现后又变得更紧迫。原文有四个论断：
 
@@ -86,7 +86,7 @@ This tension is especially sharp now. Agents have greatly reduced the cost of "p
 
 ---
 
-**Key Insights**
+**关键洞见**
 
 **1. "单体复杂度上限"在创新经济学里有定量证据**
 - Benjamin F. Jones 提出"知识负担"（knowledge burden）机制：知识越积越多，后来的创新者要学的东西越来越多，只好收窄专长，于是越来越依赖团队合作，长期增长也受拖累。他用发明者微观数据验证了模型的六个预测，论文标题直接叫"文艺复兴人之死"（[Jones, *The Burden of Knowledge and the 'Death of the Renaissance Man'*, NBER w11360](https://www.nber.org/papers/w11360)）。这和原文"不得不需要额外的人来承担下一个层级"几乎是同一个命题。
@@ -116,7 +116,7 @@ This tension is especially sharp now. Agents have greatly reduced the cost of "p
 
 ---
 
-**Open Questions**
+**开放问题**
 
 1. **自我演化会不会只是把"理解"换成了"信任"？** 如果 Latere AI 能自主演化，作者跟系统的关系就从"理解它"变成"评估它"。那么真正的瓶颈也许不在系统能否演化，而在作者能否设计出一个自己还能理解的评估函数，再由它约束一个自己不理解的系统。评估函数的复杂度是否也存在单体上限？
 2. **注意力能不能由系统自己产生？** 原文说某些事物因为缺少需求和注意力而未被发现。开放式探索（novelty search、垫脚石档案）本质上是在用算法制造"人工好奇心"。对 Latere AI 来说，与其追求"自我优化"，是否更应该先构建"自我关注"，让系统自己判断哪部分复杂度值得维持、哪部分应该被遗忘？

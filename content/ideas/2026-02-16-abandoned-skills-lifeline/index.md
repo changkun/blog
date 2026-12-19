@@ -50,11 +50,11 @@ This idea touches on the "skill fragility paradox" in technological evolution—
 {{% augmented %}}
 *以下内容由 LLM 生成，可能包含不准确之处。*
 
-**Context**
+**背景**
 
 这个想法触及技术演化中的"技能脆弱性悖论"——当某项技术成为基础设施后,依赖它的群体反而可能在系统性风险面前更加脆弱。在AI快速渗透编程领域的当下,这个问题从遗留系统迁移的工程困境延伸到了人类技能组合的演化策略。它呼应了Nassim Taleb关于[反脆弱性](https://www.fooledbyrandomness.com/)的核心论点:过度优化会削弱适应突变的能力。
 
-**Key Insights**
+**关键洞见**
 
 1. **技能冗余作为生存保险** — 你观察到的现象印证了"Collingridge困境":技术早期易改但影响难测,成熟后影响明确却难以改变。[Venkatesh Rao在Ribbonfarm的分析](https://www.ribbonfarm.com/2012/05/09/welcome-to-the-future-nauseous/)指出,技术采纳曲线上的"落后者"实际维持着多样化的技能库,这在黑天鹅事件中可能转化为关键优势——类似生物多样性对生态系统韧性的作用。
 
@@ -64,7 +64,7 @@ This idea touches on the "skill fragility paradox" in technological evolution—
 
 3. **科幻中的预言性洞察** — 《云图》式的"高科技原始化"并非矛盾,而是对过度专业化风险的艺术表达。[Joseph Tainter在《复杂社会的崩溃》](https://www.cambridge.org/core/books/collapse-of-complex-societies/8A641DF42D12E6A3419DDBCE2E86E7F7)中论证,复杂系统的维护成本最终可能超过其边际收益,导致简化回归。你的遗留系统迁移困境,在宏观层面就是这种复杂性陷阱的微观映射。
 
-**Open Questions**
+**开放问题**
 
 - 在AI工具普及的过程中,哪些"非效率"的手工技能值得刻意保留作为战略性冗余?如何量化这种保险的价值?
 - 如果把人类技能生态看作投资组合,最优的"长尾/头部"配置比例应该如何随技术变革速度动态调整?

@@ -67,7 +67,7 @@ The note's claim is that frontier AI changes variables all three fields take as 
 {{% augmented %}}
 *以下内容由 LLM 生成，可能包含不准确之处。*
 
-**Context**
+**背景**
 
 前沿 AI 让一个人就能以过去需要一个团队才能达到的速度执行工作。这带来了本文要指出的问题：当每个成员都能单独行动时，一个群体如何维持集体共识并保持前进？本文借鉴三个领域，每个领域都把一个不同的变量视为固定不变的：
 

@@ -53,11 +53,11 @@ This note attempts to distill a self-consistent set of decision axioms for "my c
 
 # 人生阶段公理体系
 
-**Context**
+**背景**
 
 这则笔记试图为"当前人生阶段的我"提炼一套自洽的决策公理——一种个人化的行动约束系统。它触及的领域横跨**个人决策理论（personal decision theory）**、**期权思维（optionality）**、**激励与代理问题（principal-agent problems）**，以及**探索-利用权衡（exploration-exploitation tradeoff）**。之所以在当下值得记录，是因为它把散乱的人生经验压缩为三条可迁移的规则：留有退路、不依赖单一评判者、向模糊处投入。核心张力在于——如何在不确定环境中构造一套既能规避**结构锁定（structural lock-in）**、又能保留成长机会的行动准则。值得注意的是，作者明确将其限定为"目前阶段"的公理，暗示这是一个随人生阶段演化的动态体系，而非永恒真理。
 
-**Key Insights**
+**关键洞见**
 
 - **公理一（留有退路）本质上是期权价值的语言。** "随时能走"的权利在金融上对应美式期权（American option）的提前行权价值，其权重远大于当前实际收益，与 Nassim Taleb 提出的**反脆弱性（antifragility）**和 optionality 思想高度一致——保留选择权本身就是一种在不确定性中受益的结构（[Taleb, *Antifragile*](https://us.macmillan.com/books/9780812979688/antifragile)）。作者提到的"结构锁定"在经济学中即 **path dependence / lock-in**，David 关于 QWERTY 键盘的经典分析说明了次优结构如何因锁定而长期存续（[David, "Clio and the Economics of QWERTY", *American Economic Review* 1985](https://www.jstor.org/stable/1805621)）。将退出成本纳入位置价值的核算，是对沉没成本谬误的反向防御。
 
@@ -67,7 +67,7 @@ This note attempts to distill a self-consistent set of decision axioms for "my c
 
 - **三条公理的内在协同。** 三者并非孤立：公理一保留退出权，公理二保证反馈不被单点垄断，公理三驱动向模糊地带投入——组合起来构成一个**低锁定、高自主、偏探索**的行动画像。这恰好描述了独立创作者、研究者或早期创业者的理想生态位，也解释了为何这套公理会出现在一位研究者的博客语境中。
 
-**Open Questions**
+**开放问题**
 
 - 公理三（模糊度越高投入越大）与公理一（保留随时退出权）是否存在张力？——向高度模糊的目标重仓投入，本身可能积累难以退出的沉没成本与身份认同锁定，如何设计一个既深度探索又不被探索本身锁定的机制？
 

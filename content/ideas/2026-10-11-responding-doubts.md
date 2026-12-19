@@ -77,7 +77,7 @@ In conversation, this sentence avoids two common failure responses: one is rushi
 {{% augmented %}}
 *以下内容由 LLM 生成，可能包含不准确之处。*
 
-**Context**
+**背景**
 
 这条笔记讲的是一个很常见的处境：你想做一件事，别人质疑你的背景、经验和能力。笔记给出的回应只有一句：
 
@@ -89,7 +89,7 @@ In conversation, this sentence avoids two common failure responses: one is rushi
 
 ---
 
-**Key Insights**
+**关键洞见**
 
 **1. “会想明白的”是一种自我效能的说法，但光说不够，得靠做成事来撑住**
 
@@ -130,7 +130,7 @@ Graham 认为，人们喜欢相信天才，部分原因是这给偷懒提供了�
 
 ---
 
-**Open Questions**
+**开放问题**
 
 1. **“会想明白的”在什么情况下会变成自我欺骗？** 能不能找到一个可操作的判断标准？比如设定一个时间期限，或者看能不能在 N 周内拿出一个可验证的最小成果。到点做不到，就承认这次判断错了。
 2. **质疑本身能不能被当成资源？** 质疑者通常看得到困难，看不到你的成长空间。如果把每一条质疑都记下来，当作“必须解决的问题清单”，是不是就把外界的阻力变成了一份免费的风险评估？

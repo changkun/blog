@@ -64,7 +64,7 @@ Introducing multiple "observer-advisors" into YOLO agents could create similar d
 {{% augmented %}}
 *以下内容由 LLM 生成，可能包含不准确之处。*
 
-I'll search for relevant research on collaborative coding, AI agents, and real-time feedback mechanisms to provide context for this observation.Let me search for one more relevant concept about attention management in collaborative settings.**Context**
+**背景**
 
 这个观察触及了人机协作中的一个核心张力：在观察者提供"战略"方向的同时，驾驶者专注于"战术"完成当前任务——观察者被设想为安全网和指南。周五pair coding场景中的多人实时建议，本质上是多个"观察者"同时竞争注意力资源的模式。将其映射到YOLO模式的AI agent（如Claude Code在循环中运行，反复处理相同基本提示，每次迭代后继续，或Traycer的YOLO模式从智能编排到固定配置自动化，无需人工干预），引发了一个根本性设计问题：自主agent是应该像单一专注的驾驶者那样工作，还是应该内化多个"观察者"的建议流？
 
@@ -72,7 +72,7 @@ I'll search for relevant research on collaborative coding, AI agents, and real-t
 
 ---
 
-**Key Insights**
+**关键洞见**
 
 **Pair programming的认知负载机制与噪声过滤**  
 Pair programming通过在两名开发者之间分担认知负载来缓解这一问题，但原文观察揭示了关键矛盾：观察者考虑工作的"战略"方向，提出改进想法和未来可能的问题，这旨在让驾驶者将所有注意力集中在完成当前任务的"战术"方面。然而当多个观察者同时存在时，这种分工会失效——驾驶者必须实时过滤建议的信噪比。当开发者大声思考、解释推理和讨论方法时，他们使认知过程可见并可供检查改进；这种外化迫使开发者清晰表达思维，允许实时反馈和纠正，但也引入了当新信息可用时重新检查的认知成本，可以类比为对初始任务的中断和恢复。
@@ -95,7 +95,7 @@ Pair programming通过在两名开发者之间分担认知负载来缓解这一�
 
 ---
 
-**Open Questions**
+**开放问题**
 
 1. **Consensus latency vs. noise filtering trade-off**: 如果为YOLO agent引入多agent建议机制，最优的"协作值"计算频率是多少？是否存在类似于递减步长既减少噪声又降低驱动能力，需要权衡递减率的临界点，在此之下系统退化为顺序单agent决策，在此之上则导致决策瘫痪？
 

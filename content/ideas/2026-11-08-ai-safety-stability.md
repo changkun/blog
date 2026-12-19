@@ -72,7 +72,7 @@ Herbert Simon (1971) proposed that "a wealth of information creates a poverty of
 {{% augmented %}}
 *以下内容由 LLM 生成，可能包含不准确之处。*
 
-**Context**
+**背景**
 
 这条笔记包含两个层面的判断。
 
@@ -83,7 +83,7 @@ Herbert Simon (1971) proposed that "a wealth of information creates a poverty of
 
 ---
 
-**Key Insights**
+**关键洞见**
 
 **1. Amodei 的问题清单确实超前**
 [Amodei et al., *Concrete Problems in AI Safety*](https://arxiv.org/abs/1606.06565)（合作者有 Chris Olah、Jacob Steinhardt、Paul Christiano、John Schulman、Dan Mané）把"事故风险"分成五个问题：
@@ -120,7 +120,7 @@ Herbert Simon（1971）提出过"信息的丰富导致注意力的贫乏"。如�
 
 ---
 
-**Open Questions**
+**开放问题**
 
 1. **能不能把 scalable oversight 的技术方案（debate、amplification、weak-to-strong）直接迁移到社会治理上？** 比如让对立的 AI 代理分别代表不同利益群体进行"辩论"，由注意力有限的公众或监管者来裁决。debate 成立的前提是"撒谎比揭穿谎言更难"。这个前提在政治与经济议题上还成立吗？如果不成立，社会层面的监督是否存在一个理论上限？
 2. **"稳态"到底应该锚定什么？** 如果劳动份额约 60% 这类历史稳态注定会瓦解，那么新的稳态应该锚定人类的收入份额、决策份额、注意力主权，还是某种"可逆性"（即人类随时能收回控制权的能力）？哪一个指标在强优化压力下最不容易被 Goodhart 化？

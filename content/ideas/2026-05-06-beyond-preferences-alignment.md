@@ -135,7 +135,7 @@ This paper ultimately acknowledges that preferences can serve as **clues** to un
 
 ---
 
-## Context — 背景定位
+## 背景定位
 
 这篇论文触及 **AI 安全、决策理论、政治哲学与价值多元论** 的交叉地带，出现在一个关键的历史节点：RLHF（Reinforcement Learning from Human Feedback）已成为 LLM 对齐的行业标准，然而学界对其理论基础的反思尚未渗透进主流工程实践。
 
@@ -145,7 +145,7 @@ This paper ultimately acknowledges that preferences can serve as **clues** to un
 
 ---
 
-## Key Insights — 核心洞见
+## 核心洞见
 
 ### 1. Preferentist 路线的四支柱及其裂缝
 
@@ -199,7 +199,7 @@ RLHF 面临大量技术挑战（从偏好引导、可扩展监督，到过度优
 
 ---
 
-## Open Questions — 开放性问题
+## 开放性问题
 
 **1. 规范标准的"元对齐"难题**
 

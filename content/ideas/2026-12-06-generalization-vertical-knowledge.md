@@ -103,7 +103,7 @@ Taken together, the evidence allows your hypothesis to be stated more precisely:
 
 # 垂直领域知识的泛化假说
 
-## Context
+## 背景
 
 这个想法涉及 AI 产业里一个核心问题：**垂直领域的护城河到底在哪**。现在的主流看法是：行业内的数据和 know-how 很重要，掌握专用数据的人或领域最终会赢得市场。BloombergGPT、Med-PaLM 这类领域专用模型就是按这个思路做出来的。
 
@@ -113,7 +113,7 @@ Taken together, the evidence allows your hypothesis to be stated more precisely:
 
 ---
 
-## Key Insights
+## 关键洞见
 
 ### 1. 实证支持：通用模型加通用方法，胜过领域专训
 
@@ -161,7 +161,7 @@ Taken together, the evidence allows your hypothesis to be stated more precisely:
 
 ---
 
-## Open Questions
+## 开放问题
 
 1. **能不能给一个领域的"可推导度"做量化？** 可以设计这样一个实验：只给模型某个领域的"公共假设和基本约定"文档（比如一份标注规范，或一部法规的总则），测零样本表现和全量微调之间的差距。差距小，说明这个领域是"分形型"的，护城河薄；差距大，说明它更像 DM-Mathematics，由独立事实组成，护城河厚。这样做能把你的直觉变成可证伪的行业筛选标准。
 

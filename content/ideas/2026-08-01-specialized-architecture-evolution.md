@@ -45,11 +45,11 @@ https://www.youtube.com/watch?v=ffdR5fZTC5E
 {{% augmented %}}
 *以下内容由 LLM 生成，可能包含不准确之处。*
 
-**Context**
+**背景**
 
 这条笔记针对一段访谈（[YouTube 访谈](https://www.youtube.com/watch?v=ffdR5fZTC5E)）提出一个反直觉论点：所谓「通用泛化技术终将战胜专用技术」在很大程度上是一种**幻觉**。它直接挑战了 AI 领域被反复引用的 The Bitter Lesson——Rich Sutton 认为依赖通用计算与搜索/学习的方法长期会压倒依靠人工专家知识的方法（[Sutton, "The Bitter Lesson"](http://www.incompleteideas.net/IncIdeas/BitterLesson.html)）。笔记的核心张力在于：**规模化（scaling）的路径本身其实一直在朝「特化」演进**，通用抽象只在高层有效，无法真正封装底层复杂性。这个议题此刻尤为应景，因为 LLM 与 Agent 的工程栈正快速从「单一大模型」分化为分层、异构的系统架构。
 
-**Key Insights**
+**关键洞见**
 
 - **摩尔定律的历史其实是一部「特化史」而非「通用胜利史」。** 通用 CPU 的单核性能红利在 Dennard scaling 终结后停滞，产业被迫转向 GPU、TPU、NPU、DPU 等**异构计算（heterogeneous computing）**。Hennessy 与 Patterson 在图灵奖演讲中明确指出，未来属于领域特定架构（Domain-Specific Architectures），因为通用处理器已无法在能效上继续 scaling（[Hennessy & Patterson, "A New Golden Age for Computer Architecture"](https://cacm.acm.org/magazines/2019/2/234352-a-new-golden-age-for-computer-architecture/fulltext)）。这印证了笔记的核心观察：真正能规模化的技术都在朝特化推进。
 
@@ -61,7 +61,7 @@ https://www.youtube.com/watch?v=ffdR5fZTC5E
 
 - **一个隐含的辩证张力。** 笔记描述的「全栈 + 推理引擎 + Harness + Scheduler 的通用设计」本身其实是一种**分层通用性（layered generality）**——通用性并未消失，而是退居为「组合特化模块的接口约定」。这暗示真正的答案可能不是「通用 vs 特化」的二元对立，而是**通用性作为编排层、特化性作为执行层**的共生结构，类似于 RISC 用简单通用指令集承载、由编译器/微架构做特化优化的思路。
 
-**Open Questions**
+**开放问题**
 
 - 如果每一层的「通用抽象」内部都必然由特化实现支撑，那么系统架构的可持续演进边界在哪里——**特化的碎片化**（fragmentation）会不会在某个复杂度阈值反过来扼杀 scaling，从而周期性地召回一轮新的通用化整合？
 

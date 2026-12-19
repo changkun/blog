@@ -81,9 +81,7 @@ Existing research typically focuses on psychological and emotional challenges an
 {{% augmented %}}
 *以下内容由 LLM 生成，可能包含不准确之处。*
 
-I'll help you develop this reflection on the contrasts between external changes and internal transformations. Let me search for relevant research on geographic mobility, identity change, and the psychology of returning home.---
-
-**Context**
+**背景**
 
 这篇笔记捕捉了一个返乡体验中的核心矛盾：在本科毕业十年后，作者首次疫情后回到家乡，目睹了外部环境的巨变——老家基建多次翻新，县城大幅扩建，城市商业区生活已接近一线城市水平——而周围的人却似乎仍然停留在几年前的状态：相似的生活环境、饮食习惯、思维方式、谈论的话题和职业理解深度。与此同时,作者对自己的变化程度感到既焦虑又困惑：饮食偏好、兴趣话题、职业与人生理解,甚至对自己过去文字和参与活动的陌生感,都指向了深刻的身份重构。
 
@@ -91,7 +89,7 @@ I'll help you develop this reflection on the contrasts between external changes 
 
 中国的快速城市化为这一现象提供了独特的背景。中国的快速城市化在相对短的时期内深刻改变了社会结构、环境条件和公共卫生景观,在推动经济增长的同时,也产生了复杂的心理健康挑战。中国正经历着前所未有的城市化。1978年,中国城市人口比例不到18%,到2015年急剧增加到56%以上。这种"压缩的现代性"意味着西方世界逐步发生的演变在东亚社会以更短的时间同步进行。
 
-**Key Insights**
+**关键洞见**
 
 **1. 返乡困境与身份断裂**
 
@@ -131,7 +129,7 @@ I'll help you develop this reflection on the contrasts between external changes 
 
 现有研究通常关注迁移期间的心理情感挑战和身份重构过程,但很少关注返乡后期出现的再适应压力和身份冲突。这正是作者经历的核心:一种在两个自我版本之间的张力——过去熟悉家乡的自己与现在已改变的自己。
 
-**Open Questions**
+**开放问题**
 
 1. **时间错位与代际理解的深层机制**:当个体经历加速变化而原社区沿较慢轨道演进时,这种时间错位如何影响代际传递、社会凝聚力和集体记忆的形成?是否存在一种"临界速度",超过这一速度,个体与原社区之间的心理鸿沟变得难以弥合?
 

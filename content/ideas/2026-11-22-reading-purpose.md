@@ -80,7 +80,7 @@ Why it is worth raising this now: information overload, reading check-ins, "paid
 
 ---
 
-## Context
+## 背景
 
 这条笔记涉及认识论、教育哲学和修身传统，讲的是读书到底为了什么。它先否定了四种常见动机：
 1. **攀比竞争**：读书变成社会比较的筹码；
@@ -94,7 +94,7 @@ Why it is worth raising this now: information overload, reading check-ins, "paid
 
 ---
 
-## Key Insights
+## 关键洞见
 
 ### 1. "不是增加知识"：东西方的共同警告
 - 庄子早就指出单纯积累知识是死路："吾生也有涯，而知也无涯。以有涯随无涯，殆已。"（[《庄子·养生主》，维基文库](https://zh.wikisource.org/zh-hans/莊子/養生主)）。有限的生命追逐无限的知识，结果只能是疲惫。这正对应原文否定的"增加知识"。
@@ -124,7 +124,7 @@ Why it is worth raising this now: information overload, reading check-ins, "paid
 
 ---
 
-## Open Questions
+## 开放问题
 
 1. **"维度"能否被检验？** 如果读书的价值在于认知层级的提升，而不是知识存量，那么怎样识别一个人（或一个 AI 系统）是真的"升维"了，还是只学会了"升维"的说法？Adler 的 syntopical reading 和 Kegan 的 subject–object 框架，能不能转化成可观察的指标？
 2. **AI 时代，"入世出世"的往返由谁完成？** 当 LLM 能瞬间提供"知识"和"对错"，阅读是否只剩"出世"（获得结构视角）这一半？"入世"那一半，也就是把理解落到具体生活和德行上（"默而成之……存乎德行"），会不会成为人类阅读者唯一无法外包的部分？

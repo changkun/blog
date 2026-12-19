@@ -49,13 +49,13 @@ This question spans cognitive psychology (attention and task switching), researc
 {{% augmented %}}
 *以下内容由 LLM 生成，可能包含不准确之处。*
 
-**Context**
+**背景**
 
 这条笔记讲的是知识工作里的一种张力。真正宏大的想法需要人**专注且持续地思考**，而现实中总有**大量浅层想法**不停地把人**带离原来的路径**。作者的结论是，要**警惕**这种状态，并且**想办法脱离这些杂音，保持专注**。
 
 这个问题横跨认知心理学（注意力、任务切换）、研究方法论（怎样做出重要工作）和个人知识管理。现在格外值得说，是因为信息流、即时通讯、AI 生成内容让"浅层想法"的供给几乎没有上限。笔记里还有一个容易被忽略的细节：杂音不一定来自外部。它也可以是自己脑中冒出的一串"小灵感"。它们本身看起来有价值，但累加起来会稀释主线。
 
-**Key Insights**
+**关键洞见**
 
 1. **宏大想法要"装进脑子"才能推进，而装进去的成本很高。** Paul Graham 认为，数学家和优秀的程序员会把整个问题空间放在头脑里，像在记忆中的老房子里走动一样。即使在最好的情况下，每天开工时也要大约半小时才能重新"加载"；离开项目几个月后，要花好几天才能真正重新理解它。他还指出，打扰的危害不取决于它持续多久，而取决于它把脑子搅乱了多少："the wrong kind of interruption can wipe your brain in 30 seconds"。另一个反直觉的观察是：*已排期*的干扰可能比突发干扰更糟，因为一小时后要开会的话，你根本不会开始想难的东西（[Paul Graham, Holding a Program in One's Head](http://www.paulgraham.com/head.html)）。这正好解释了为什么"持续"是宏大想法的前提：思考的固定启动成本很高，零碎时间几乎攒不起来。
 
@@ -73,7 +73,7 @@ This question spans cognitive psychology (attention and task switching), researc
 
 8. **把它当作一种结构性稀缺技能。** Cal Newport 把 deep work 定义为 "focusing without distraction on a cognitively demanding task"。他的 Deep Work Hypothesis 认为，这种能力正变得越来越有价值，同时也越来越稀缺（[Cal Newport, Deep Work](https://calnewport.com/deep-work-rules-for-focused-success-in-a-distracted-world/)）。Paul Graham 则从组织层面补充：组织天然倾向于把人当成可以互换的零件，但"having ideas is not very parallelizable"（[Paul Graham](http://www.paulgraham.com/head.html)）。所以保持专注往往需要个人主动去对抗环境，而不只是靠自律。
 
-**Open Questions**
+**开放问题**
 
 1. **浅层想法和"孵化"怎样区分？** Paul Graham 也承认，休息之后回到问题上，有时会发现潜意识已经把答案准备好了。有些看似偏离主线的浅层想法，可能正是孵化过程的一部分，比如跨领域类比。能不能设计一种"受控漫游"机制，比如固定的探索时段或者想法收集箱，让偏离变得可回收，而不是一律当杂音隔离掉？
 

@@ -65,7 +65,7 @@ However, there is counter-evidence to note. Sigg studied three German divisions 
 {{% augmented %}}
 *以下内容由 LLM 生成，可能包含不准确之处。*
 
-**Context**
+**背景**
 
 这条笔记的核心观察是：Agents 的使用规模变大之后，系统在结构上越来越像一家公司的管理。笔记里引用了一位 CEO 的经历。公司小的时候，每个同事都熟悉，都叫得出名字。规模扩张以后，开始有叫不出名字的同事，有人脱离了自己的视线，有人在职期间可能从没见过面，甚至有些部门设立了自己都不知道。他说，负责人不仅要在自己的"射程范围"内影响运营，还要去控制和影响那些根本注意不到、甚至不知情的事情。这确实非常有挑战。
 
@@ -73,7 +73,7 @@ However, there is counter-evidence to note. Sigg studied three German divisions 
 
 ---
 
-**Key Insights**
+**关键洞见**
 
 **1. "叫不出名字"是认知容量的硬上限，不只是规模带来的不便**
 那位 CEO 的经历可以对应到 Dunbar's number。Robin Dunbar 从灵长类新皮层大小推算，人类能维持的稳定关系约 150 个，区间在 100–250。超过这个规模的群体，一般要靠更严格的规则、法律和强制规范来维持凝聚力。W. L. Gore 公司的做法是每栋楼不超过 150 人，满了就盖新楼（[Wikipedia, Dunbar's number](https://en.wikipedia.org/wiki/Dunbar%27s_number)）。这个数字有争议：Lindenfors 等人在 2021 年重新分析，得到的 95% 置信区间大到 4–520，作者因此认为用这种方法推不出一个确定的上限（同上）。
@@ -105,7 +105,7 @@ Berkeley 的 MAST 研究分析了 7 个框架的 1642 条执行轨迹，发现�
 
 ---
 
-**Open Questions**
+**开放问题**
 
 1. **Agent 组织的 Dunbar 数是多少，由什么决定？** 如果瓶颈是 orchestrator 的 context window 和"压缩–汇报"时的信息损失（Anthropic 说的"game of telephone"），那么随着上下文变长、模型变强，最优层级深度和管理幅度（span of control）是会变扁平，还是像人类组织一样不可避免地走向层级化和官僚化？能不能用 MAST 这样的数据实证测出这条曲线？
 

@@ -254,7 +254,7 @@ This also relates to **Semiosis** (meaning-generation in semiotics): code's "mea
 
 # AI 自开发系统的动力学崩溃
 
-## Context
+## 背景
 
 你描述的是**自主软件工程**（autonomous software engineering）中的一个核心困境：当 AI 系统被赋予从构思、实现到测试的完整闭环能力时，缺乏外部校准的动力学系统是否会陷入退化或崩溃。这触及了几个交叉领域的前沿问题：
 
@@ -266,7 +266,7 @@ This also relates to **Semiosis** (meaning-generation in semiotics): code's "mea
 
 ---
 
-## Key Insights
+## 关键洞见
 
 ### 1. 自主开发系统的实践与极限
 
@@ -343,7 +343,7 @@ AI 自开发系统的困境在于,它试图成为**封闭的自指系统**——
 
 ---
 
-## Open Questions
+## 开放问题
 
 1. **能否设计一个"元优化器"来监督 Ideation Agent 的健康度？** 例如,通过追踪"任务完成后是否真正减少了技术债"、"新功能是否被实际使用"等二阶指标,判断系统是否陷入虚假繁荣（形式上在运转,实质上在崩溃）。如果这个元优化器也是 AI,它是否会面临同样的递归问题？
 

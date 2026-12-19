@@ -58,11 +58,11 @@ This reflection touches on an energy sustainability paradox in AI safety researc
 {{% augmented %}}
 *以下内容由 LLM 生成，可能包含不准确之处。*
 
-**Context**
+**背景**
 
 这个思考触及人工智能安全研究中的能源可持续性悖论：优化效率与长期适应性的张力。它连接了Nassim Taleb的[反脆弱性理论](https://www.fooledbyrandomness.com/)（过度优化降低系统韧性）与AI对齐领域的资源消耗难题。当前大模型训练能耗呈指数增长（[GPT-3训练消耗1287 MWh](https://arxiv.org/abs/2104.10350)），使这个问题从哲学思辨转向工程现实。
 
-**Key Insights**
+**关键洞见**
 
 1. **历史类比的断裂点**：人类文明确实经历过局部崩溃（复活节岛森林耗竭、玛雅文明），但从未出现全球性"智能-能源死亡螺旋"。关键差异在于AI可能实现的优化速度远超生物演化——[Bostrom的智能爆炸理论](https://www.nickbostrom.com/superintelligence.html)指出递归自我改进可能在数月内完成人类百万年的智能跃迁，而能源基础设施响应周期以十年计。
 
@@ -72,7 +72,7 @@ This reflection touches on an energy sustainability paradox in AI safety researc
 
 3. **能源瓶颈的自我限制**：[Landauer极限](https://en.wikipedia.org/wiki/Landauer%27s_principle)定义了计算的热力学下界（每比特擦除至少耗散kT·ln2能量）。即使实现完美算法优化，物理定律也会强制智能体在能源-智能曲线上遭遇硬上限，可能自然产生"优化天花板"而非无限扩张。
 
-**Open Questions**
+**开放问题**
 
 - 是否存在"适度优化"的可操作定义——既获得智能红利又保留适应冗余？进化算法中的[exploration-exploitation平衡](https://lilianweng.github.io/posts/2018-01-23-multi-armed-bandit/)能否转化为AI治理原则？
 - 如果未来AI通过发现新物理学突破能源约束（如可控核聚变），原论证是否失效？这意味着问题本质是"优化速度 vs 资源获取创新速度"的竞赛？

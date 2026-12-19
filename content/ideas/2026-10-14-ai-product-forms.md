@@ -119,7 +119,7 @@ In this way, "verification after the fact" becomes "continuous, staged verificat
 
 # AI产品形态与落地路径
 
-## Context
+## 背景
 
 这个想法涉及 AI 产品战略、组织设计和人机协作。原文把 AI 最终的产品形态归为三类：
 
@@ -133,7 +133,7 @@ In this way, "verification after the fact" becomes "continuous, staged verificat
 
 ---
 
-## Key Insights
+## 关键洞见
 
 ### 1. 三种形态的真正区别：谁设定目标，谁承担责任
 
@@ -200,7 +200,7 @@ Anthropic 根据几十个团队的经验总结（[Building effective agents](htt
 
 ---
 
-## Open Questions
+## 开放问题
 
 1. **如果 agent 的任务时间跨度按 METR 的趋势继续翻倍，到能做“月级项目”时，三种形态的边界会不会坍缩成一个问题：谁是委托人、谁来担责？** 果真如此，真正的护城河可能不在模型能力，而在**问责机制、权限体系和审计链**这类“制度基础设施”上。
 2. **组织基础设施的“客户”到底是谁？** 它发现的重复工作往往对应某个部门的预算。一个不站在任何部门立场、却要改变部门行为的系统，在激励上能否成立？它是只能由 CEO 自上而下推动，还是能先作为个人助手被员工自发采用、再通过网络效应长成基础设施？

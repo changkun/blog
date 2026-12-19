@@ -118,7 +118,7 @@ Combining the points above, "reshaping division of labor in the Agent era" can b
 {{% augmented %}}
 *以下内容由 LLM 生成，可能包含不准确之处。*
 
-**Context**
+**背景**
 
 这篇笔记关注的是 **AI agent 时代人怎么监督机器、怎么重新分工**。起点是聊天时提到的一个问题：大量使用 AI agent 时，你怎样验证工作可行，而不是沦为 **meat proxy**？所谓 meat proxy，就是人把未经思考的内容从 AI agent 手里原样转给另一个人。
 
@@ -130,7 +130,7 @@ Combining the points above, "reshaping division of labor in the Agent era" can b
 
 ---
 
-**Key Insights**
+**关键洞见**
 
 **1. P/NP 类比有理论出处，而且还能往上推。**
 - Clay Mathematics Institute 对 P vs NP 的表述是："如果检查一个解是否正确很容易，那么解出这个问题是否也容易？" Cook 和 Levin 在 1971 年各自独立提出了这个问题（[Clay Mathematics Institute, P vs NP](https://www.claymath.org/millennium/p-vs-np/)）。你的类比正是借用了"easy to check"和"easy to find"的分离。
@@ -170,7 +170,7 @@ Combining the points above, "reshaping division of labor in the Agent era" can b
 
 ---
 
-**Open Questions**
+**开放问题**
 
 1. **验证能力本身会不会退化？** 芯片工程师能验证芯片，是因为他们曾经亲手设计过电路。如果下一代人从一开始就只做"P 时间的验证"、从未做过"NP 的生成"，他们的验证直觉从哪里来？在组织里，没在一线写过 if-else 的中层，是否终将变成 meat proxy？这可能意味着要刻意保留一部分"亲手做"的训练环节。
 2. **对验证更难的任务（Brandolini 型任务）怎么办？** 战略判断、科研假设、长文写作这类任务的验证成本高于生成成本，P/NP 杠杆在这里反而倒转：agent 越高产，人的验证负担越重。是否需要引入"验证成本预算"，即只允许 agent 产出人能负担得起验证的内容量？或者，debate 式的对抗 agent 能否把这类任务"拉回"可验证区间？
