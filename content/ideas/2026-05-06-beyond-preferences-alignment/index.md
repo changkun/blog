@@ -57,6 +57,8 @@ The authors first examine the limitations of rational choice theory as a descrip
 
 A scalar reward function is structurally incapable of representing preference incompleteness arising from pluralistic value systems. Empirical research shows that preference incompleteness is not merely possible, but is an actual phenomenon. This means a utility function at best is an approximate representation of human preferences, rather than a precise expression.
 
+![Left, incomplete preferences: D is better than A and B, which are both better than C, but A and B are joined by no line and marked with a question mark, no ranking. An arrow, compress to one number, leads to a scalar reward on the right, a single vertical line on which A and B must take different heights, marked forced order.](fig-1.en.svg "When values are plural, some options cannot be ranked against each other; a scalar reward must still give every option one number, and so forces an order the preferences do not contain.")
+
 The authors propose transitioning toward alternative frameworks that better handle "resource-limited human cognition," "incommensurable values," and the "constructed nature of preferences."
 
 As a partial technical alternative, several existing more promising representation methods are available: temporal logics and reward machines can avoid the limitations of traditional reward functions, thereby expressing values with temporal structure.
@@ -86,6 +88,8 @@ Within the framework of social choice theory, research since Condorcet has disco
 The authors' core alternative thesis is: AI systems should not be aligned to the preferences of users, developers, or "all humanity," but rather to **normative standards** appropriate to their social role, such as that of a general assistant. These standards should be determined through negotiation by all relevant stakeholders, enabling diverse AI systems to serve different purposes and promote mutual benefit while limiting harm against a background of value pluralism.
 
 As a concrete pathway, the authors advocate that contractualist and agreement-based approaches can better handle value disagreement while respecting individuality and pluralism of AI purposes. This reframes the alignment objective as: not aligning a single powerful AI system with "all humanity's preferences," but rather aligning diverse AI systems each to the normative systems endorsed by their respective stakeholders.
+
+![Two rows of three boxes. Preferentist approach: human preferences become a reward function, shown in red, which the AI maximizes. Role-based norms: stakeholders negotiate the norms of the AI’s role, shown in green, which the AI meets; a dashed arrow from below marks preferences as clues, not the target.](fig-2.en.svg "The alignment target moves from a reward built out of preferences to the norms of the AI’s social role, negotiated by stakeholders; preferences remain evidence about those norms.")
 
 ### 7. Important Precursors and Parallel Research on This Critique
 
@@ -159,6 +163,8 @@ This paper ultimately acknowledges that preferences can serve as **clues** to un
 
 标量 reward function 在结构上无法表示因多元价值体系导致的偏好不完备性。实证研究表明，偏好不完备不仅是可能的，更是实际存在的现象。这意味着 utility function 至多是人类偏好的近似表示，而非精确表达。
 
+![左侧是不完备的偏好：D 优于 A 和 B，A 和 B 都优于 C，但 A 与 B 之间没有连线，标着问号，表示无法排序。一个箭头（压缩成一个数）指向右侧的标量 reward：一条竖线上，A 和 B 必须处在不同高度，标注为被迫排序。](fig-1.zh.svg "价值多元时，有些选项彼此无法排序；标量 reward 仍要给每个选项一个数，于是强加了偏好本身没有的顺序。")
+
 作者提出，应转向能更好处理"资源受限认知（resource-limited human cognition）"、"不可通约价值（incommensurable values）"以及"偏好的建构性本质（constructed nature of preferences）"的替代框架。
 
 作为技术层面的部分替代方案，现有多种更有前景的表示方式：时序逻辑（temporal logics）和 reward machines 可以避免传统 reward function 的局限，从而表达具有时序结构的价值。
@@ -188,6 +194,8 @@ RLHF 面临大量技术挑战（从偏好引导、可扩展监督，到过度优
 作者的核心替代主张是：AI 系统不应对齐到用户、开发者或"全人类"的偏好，而应对齐到适合其社会角色的**规范标准**（normative standards），例如通用助手的角色。这些标准应由所有相关利益方协商确定，由此使多元 AI 系统能够服务不同目的，在价值多元分歧的背景下促进互利并限制伤害。
 
 作为具体路径，作者主张契约论（contractualist）与基于协议（agreement-based）的方法可以更好地处理价值争议，同时尊重个体性与 AI 用途的多元性。这将对齐目标重新定框为：不是将单一强大 AI 系统与"全人类偏好"对齐，而是将多元 AI 系统分别对齐到各利益方同意的规范体系。
+
+![两行，各三个方框。偏好主义路线：人类偏好变成红色的 reward function，AI 最大化它。角色规范与契约论协商：利益相关方协商出绿色的 AI 角色的规范标准，AI 符合这些规范；下方一条虚线箭头表示偏好只是线索，不是目标。](fig-2.zh.svg "对齐目标从由偏好构造的 reward，转向由利益相关方协商、适合 AI 社会角色的规范标准；偏好仍是理解这些规范的线索。")
 
 ### 7. 这一批评的重要先驱与平行研究
 
