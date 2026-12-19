@@ -26,6 +26,8 @@ Learning from human preferences has emerged as a critical bottleneck in deployin
 
 **Active learning can dramatically reduce labeling costs.** Recent work by [Zhao & Jun (2026)](https://www.arxiv.org/abs/2602.01581) provides the first instance-dependent complexity bounds for active preference learning in LLM alignment, demonstrating that query selection tailored to preference structure (rather than generic experimental design criteria like D-optimality) improves sample efficiency. This challenges the common practice of applying classical active learning objectives without adapting them to the comparative nature of preferences.
 
+![A loop of four boxes: the preference model, then choose the most informative pair, not a random one, then a person compares A or B, then update the model, and back to the preference model.](fig-1.en.svg "In active preference learning the model chooses which pair to ask about next, so each costly human comparison carries as much information as possible about the preference.")
+
 **Preferences are inherently contextual and heterogeneous.** [Wang et al. (2025)](https://www.arxiv.org/abs/2512.09481) show that personalized building climate control requires contextual preferential Bayesian optimization to account for both individual differences and environmental factors like outdoor temperature. Similarly, [Ozaki et al. (2023)](https://arxiv.org/abs/2311.13460) address multi-objective scenarios where decision-maker preferences over Pareto-optimal solutions must be learned interactively. Both works highlight that a single utility function rarely captures real-world complexity.
 
 **Preference aggregation introduces normative challenges.** The [Stanford CS329H curriculum](https://web.stanford.edu/class/cs329h/index.html) explicitly covers "preference heterogeneity and aggregation" and asks "whose preferences?" These aren't just technical questions—aggregating preferences involves value judgments about whose feedback counts and how disagreements are resolved, linking machine learning design to social choice theory.
@@ -58,6 +60,8 @@ MLHP/RLHF 讲座
 ## 关键洞见
 
 **主动学习可以显著降低标注成本。** [Zhao & Jun (2026)](https://www.arxiv.org/abs/2602.01581)的最新工作为大语言模型对齐中的主动偏好学习提供了首个实例相关的复杂度界，证明了针对偏好结构量身定制的查询选择（而非通用实验设计标准如D最优性）能改进样本效率。这挑战了在没有适应偏好比较性质的情况下应用经典主动学习目标的常见做法。
+
+![由四个方框组成的循环：偏好模型，接着选出信息量最大的一对而非随机挑选，再由人来比较 A 还是 B，然后更新偏好模型，再回到起点。](fig-1.zh.svg "在主动偏好学习中，模型自己决定下一次问哪一对，让每一次代价高昂的人类比较都尽可能多地揭示偏好。")
 
 **偏好本质上是上下文相关的且具有异质性。** [Wang et al. (2025)](https://www.arxiv.org/abs/2512.09481)表明个性化建筑气候控制需要上下文偏好贝叶斯优化，以考虑个体差异和户外温度等环保因素。类似地，[Ozaki et al. (2023)](https://arxiv.org/abs/2311.13460)处理多目标场景，其中决策者对帕累托最优解的偏好必须以交互方式学习。这两项工作都表明单一效用函数很少能捕捉现实世界的复杂性。
 
