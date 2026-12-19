@@ -46,6 +46,8 @@ The three forms may rest on the same underlying agent technology. The difference
 
 So these three are not just products with different features; they are three different **business models and trust models**. Part of the reason implementation paths are hard to generalize lies here.
 
+![Three panels. Virtual employee: a supervisor sets the goal for the AI and the AI reports back; the AI answers for its role’s output. Personal assistant: you set the goal and the AI extends your intent; you bear the outcome. Organizational infrastructure: teams A, B and C all connect to one AI that links teams and spots duplicated work, with no single principal and responsibility dispersed.](fig-1.en.svg "The same agent technology takes three forms that differ in who sets the goal and who answers for the result: a supervisor, the user, or no single principal at all.")
+
 ### 2. Virtual Employees: The Bottleneck Is "Reliability on Long Tasks," Not Single-Step Capability
 
 - METR found that the human time required for a task predicts model success well: for tasks humans complete within 4 minutes, model success rates approach 100%; for tasks over about 4 hours, success rates fall below 10%. The "task length completable at 50% success rate" has roughly doubled every 7 months over the past 6 years, and for Claude 3.7 Sonnet it is about 1 hour. METR argues that agents' shortcomings often lie in **chaining a long series of actions together**, rather than in lacking single-step skills ([METR, Measuring AI Ability to Complete Long Software Tasks](https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/)). Note that the page has marked some figures as outdated, and a later TH1.1 update exists.
@@ -61,6 +63,8 @@ The original text emphasizes "continuously adjusting based on real feedback." Bu
 
 - METR ran a randomized controlled trial: 16 experienced open-source developers worked on 246 real issues in repositories they were familiar with. When allowed to use AI (mainly Cursor Pro with Claude 3.5/3.7 Sonnet), task completion time actually **increased by 19%**. Developers predicted beforehand that AI would speed them up by 24%, and even afterward still believed it had sped them up by 20% ([METR, Early-2025 AI on Experienced OSS Developer Productivity](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/)). METR itself clarifies that this is only a snapshot of specific scenarios in early 2025, cannot be extrapolated to "AI is useless," and that updated data was published in February 2026.
 - This shows that the value of personal assistants is often measured by users' self-reports, and self-reports are systematically optimistic. **If adjustments rely on gut feeling, the entire iteration loop will converge in the wrong direction.**
+
+![A bar chart of AI’s effect on 16 experienced open-source developers. Before the study they predicted 24% faster and afterward they believed 20% faster, both bars rising; the measured result is a bar falling below the line: tasks took 19% longer.](fig-2.en.svg "Experienced developers expected AI to make them 24% faster and afterward believed it had made them 20% faster, yet their tasks took 19% longer. Source: METR, Early-2025 AI on Experienced OSS Developer Productivity.")
 
 **Implication for the path to adoption**: For personal assistants to scale, they must have built-in **objective outcome metrics**, such as task duration, rework rate, and adoption rate. Satisfaction scores and usage frequency alone are not enough.
 
@@ -147,6 +151,8 @@ In this way, "verification after the fact" becomes "continuous, staged verificat
 
 所以这三者不只是产品功能不同，而是三套不同的**商业模式和信任模型**。实现路径之所以难以通用，部分原因就在这里。
 
+![三个面板。虚拟员工：主管为 AI 设定目标，AI 向主管汇报，AI 对岗位产出负责。个人助手：你设定目标，AI 延伸你的意图，用户自己承担结果。组织基础设施：团队 A、B、C 都连到同一个 AI，由它连接团队、发现重复工作，没有单一委托人，责任分散。](fig-1.zh.svg "同一种 agent 技术有三种形态，区别在于谁设定目标、谁为结果负责：主管、用户本人，或者根本没有单一委托人。")
+
 ### 2. 虚拟员工：瓶颈是“长时间任务的可靠性”，不是单步能力
 
 - METR 发现，任务所需的人类耗时能很好地预测模型成败：人类 4 分钟以内的任务，模型成功率接近 100%；超过约 4 小时的任务，成功率低于 10%。“50% 成功率下能完成的任务长度”过去 6 年大约每 7 个月翻一倍，Claude 3.7 Sonnet 约为 1 小时。METR 认为，agent 的短板往往是**把一长串动作连起来**，而不是缺少单步技能（[METR, Measuring AI Ability to Complete Long Software Tasks](https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/)）。需要注意，该页面已注明部分数字过时，后来有 TH1.1 更新版。
@@ -162,6 +168,8 @@ In this way, "verification after the fact" becomes "continuous, staged verificat
 
 - METR 做了一项随机对照试验：16 名资深开源开发者在自己熟悉的仓库里处理 246 个真实 issue。允许用 AI（主要是 Cursor Pro 配合 Claude 3.5/3.7 Sonnet）时，完成时间反而**多了 19%**。开发者事前预期能提速 24%，事后仍然认为自己提速了 20%（[METR, Early-2025 AI on Experienced OSS Developer Productivity](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/)）。METR 自己说明，这只是早期 2025 年在特定场景下的一个快照，不能外推为“AI 没用”，且 2026 年 2 月已发布更新数据。
 - 这说明，个人助手的价值往往由用户自我报告来衡量，而自我报告会系统性地偏乐观。**如果调整靠的是体感，整个迭代循环就会朝错误方向收敛。**
+
+![AI 对 16 名资深开源开发者影响的柱状图。事前预期提速 24%，事后认为提速 20%，两根柱子向上；实测结果是一根向下的柱子：完成时间多了 19%。](fig-2.zh.svg "资深开发者事前预期 AI 能让他们提速 24%，事后仍认为提速了 20%，实际完成时间却多了 19%。来源：METR, Early-2025 AI on Experienced OSS Developer Productivity。")
 
 **对落地路径的启示**：个人助手要规模化，必须内置**客观的结果度量**，比如任务耗时、返工率、采纳率，不能只看满意度和使用频率。
 
