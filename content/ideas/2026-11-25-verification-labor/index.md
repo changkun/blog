@@ -51,12 +51,17 @@ This question matters now because the AI research community is working around th
 - Irving, Christiano, and Amodei state the same analogy very explicitly in [AI safety via debate](https://arxiv.org/abs/1805.00899). Humans directly giving answers corresponds to P (supervised learning); humans only judging the solutions an agent gives corresponds to NP (RL / human preference). Going further, having two agents debate adversarially, with a polynomial-time judge deciding who wins, could in principle answer any question in **PSPACE**. Their original wording is: "direct judging answers only NP questions."
 - This extends your argument in one respect: humans do not necessarily have to verify NP results themselves. By designing an adversarial structure between agents (one proposes, one finds errors), humans need only adjudicate the points of dispute. This is the same thing as your "designing work chains," except that the chain now includes an adversarial link. Their key assumption is that "it is harder to lie than to refute a lie."
 
+![Three nested boxes. The innermost, P, is where a human gives the answer directly. Around it, NP, a human judges one agent’s answer. The outermost, PSPACE, a human judges a debate between two agents.](fig-1.en.svg "A judge limited to polynomial time settles more as the structure around it grows: giving answers reaches P, judging an agent’s answer reaches NP, and judging a debate between two agents reaches PSPACE.")
+
 **2. Verification asymmetry is not universal, and this is what the analogy most needs to qualify.**
 - Jason Wei, in [Asymmetry of verification and verifier's rule](https://www.jasonwei.net/blog/asymmetry-of-verification-and-verifiers-law), divides tasks into three categories:
   - **Easy to verify**: Sudoku, "does this website work?";
   - **Roughly symmetric**: adding two 900-digit numbers, or reading someone else's data-processing code, where verification is as laborious as writing it yourself;
   - **Verification harder than generation**: checking every fact in an article (citing Brandolini's law: "the amount of energy needed to refute bullshit is an order of magnitude bigger than to produce it"), and dietary hypotheses like "eat only bison and broccoli."
 - This means the meat proxy phenomenon most readily occurs in the last two categories. An agent generates a plausible-looking long article or piece of code, the cost for a human to verify it approaches or exceeds the cost of doing it themselves, so they give up on verification and forward it directly. The framework of "humans verify in P time" holds only for the first category.
+
+![Schematic bar pairs comparing the cost to generate and the cost to verify for three kinds of task. Easy to verify, such as Sudoku or whether a website works: generating costs far more than verifying, so a human verifies in P time. Roughly symmetric, such as adding 900-digit numbers or reading someone’s code, and verification harder, such as fact-checking an article or a bison-and-broccoli diet: verifying costs as much or more, marked as meat proxy risk.](fig-2.en.svg "Checking is cheap only for the first kind of task; when verifying costs as much as generating, or more, people are tempted to forward an agent’s output unchecked (schematic).")
+
 - Wei also notes that the asymmetry can be improved through **front-loaded investment**, such as preparing answer keys or writing thorough test cases (as LeetCode does). This gives "reshaping division of labor" a concrete anchor: **the center of human work shifts from "doing" toward "reshaping the task in advance into a verifiable form"**, for example writing tests, defining acceptance criteria, and breaking out checkable intermediate artifacts.
 - He also proposes the verifier's rule: how easily an AI can be trained to solve a task is proportional to how verifiable the task is. An ideal verification should have objective truth, be fast, scalable, low noise, and provide continuous reward. These properties can be used directly to check whether a human-AI work chain is well designed.
 - He also explicitly cautions that the verifier's rule and P = NP are "related but different": the former makes no claim about the time needed for AI to solve a task, and it applies to non-computational tasks as well. So your analogy is better treated as a structural metaphor rather than a strict correspondence in complexity terms.
@@ -137,12 +142,17 @@ Combining the points above, "reshaping division of labor in the Agent era" can b
 - Irving、Christiano、Amodei 在 [AI safety via debate](https://arxiv.org/abs/1805.00899) 里把同一个类比说得很明确。人直接给出答案对应 P（监督学习）；人只判断 agent 给出的解对应 NP（RL / human preference）。更进一步，让两个 agent 对抗辩论，由多项式时间的裁判判输赢，理论上能回答 **PSPACE** 内的任何问题。他们原文的说法是："direct judging answers only NP questions"。
 - 这对你的论点有一层延伸：人不一定非要亲自验证 NP 结果。设计好 agent 之间的对抗结构（一个提出、一个挑错），人只需要裁决争议焦点。这和你说的"设计工作链"是同一件事，只是链条里多了 adversarial 一环。他们的关键假设是"说谎比戳穿谎言更难"（"it is harder to lie than to refute a lie"）。
 
+![三个嵌套的方框。最里面是 P：人直接给出答案。外面一层是 NP：人只判断 agent 给出的解。最外层是 PSPACE：人裁判两个 agent 之间的辩论。](fig-1.zh.svg "只有多项式时间的裁判，能裁决的问题随它周围的结构而扩大：直接给答案只到 P，判断 agent 的解到 NP，裁判两个 agent 的辩论到 PSPACE。")
+
 **2. 验证不对称并非普遍存在，这是类比最需要补充的地方。**
 - Jason Wei 在 [Asymmetry of verification and verifier's rule](https://www.jasonwei.net/blog/asymmetry-of-verification-and-verifiers-law) 里把任务分成三类：
   - **容易验证**：数独、"网站能不能用"；
   - **近似对称**：两个 900 位数相加，或者读别人的数据处理代码，验证和自己写一样费力；
   - **验证比生成更难**：核查一篇文章的所有事实（引用 Brandolini's law："驳斥胡扯所需的能量比制造它高一个数量级"），以及"只吃野牛和西兰花"这类饮食假说。
 - 这说明 meat proxy 现象最容易发生在后两类任务上。agent 生成一份看似合理的长文或代码，人验证的成本接近甚至超过自己做，于是放弃验证，直接转发。"人在 P 时间内验证"这个框架只在第一类任务上成立。
+
+![示意性的成对条形，比较三类任务的生成成本和验证成本。容易验证的任务，如数独、网站能不能用：生成远比验证费力，人可以在 P 时间内验证。近似对称的任务，如两个 900 位数相加、读别人的数据处理代码，以及验证比生成更难的任务，如核查一篇文章的所有事实、只吃野牛和西兰花的饮食：验证同样费力甚至更费力，标为 meat proxy 风险。](fig-2.zh.svg "只有第一类任务的验证是便宜的；当验证和生成一样费力甚至更费力时，人就容易不加检查地转发 agent 的产出（示意图）。")
+
 - Wei 同时指出，可以通过**前置投入**改善不对称，比如准备答案表、写覆盖充分的测试用例（LeetCode 就是这样做的）。这给"重塑分工"一个具体的落点：**人的工作重心从"做"移向"事先把任务改造成可验证的形态"**，例如写测试、定验收标准、拆出可检查的中间产物。
 - 他还提出了 verifier's rule：训练 AI 解决一个任务的难易，与任务的可验证程度成正比。理想的验证要有 objective truth、fast、scalable、low noise、continuous reward 这几个属性。这几条可以直接拿来检查一条人机工作链设计得好不好。
 - 他也明确提醒，verifier's rule 和 P = NP 是"related but different"：前者不对 AI 求解所需的时间做任何断言，而且适用于非计算类任务。所以你的类比更适合当作结构上的隐喻，而不是复杂度意义上的严格对应。
