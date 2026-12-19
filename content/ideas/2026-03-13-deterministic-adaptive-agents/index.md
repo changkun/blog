@@ -91,6 +91,8 @@ This observation touches on a core architectural divergence in current LLM-drive
 
 The two architectural designs you describe represent a classic tension in software engineering replayed under a new technological context. Deterministic agentic workflows use explicit, predefined rules or protocols to manage agent interactions, coordination, and task delegation. Operation sequences, agent responsibilities, and communication flows are predetermined. In contrast, decentralized (fully collaborative) architectures treat all agents as peers, typically using a shared blackboard or group chat where task allocation and solution synthesis emerge through negotiation or consensus. This divergence is particularly pronounced in current autonomous software development systems because it directly relates to maintaining a balance between controllability and adaptability in the presence of uncertain LLM reasoning processes.
 
+![Two designs side by side. Left, a fixed state machine: propose an idea, implement, run tests, submit, joined by arrows, with steps fixed in advance. Right, goal to goal: from goal A to goal B through a cluster of five agents linked in a mesh, where agents decide whom to talk to.](fig-1.en.svg "A deterministic pipeline constrains an uncertain system with fixed transitions between steps, while a goal-to-goal design only sets the start and end goals and trusts agents to find their own path by talking to each other.")
+
 ---
 
 ## Key Insights
@@ -264,6 +266,8 @@ Claude 的 artifacts、thinking、tool use 链路，本质上就是在"目标到
 这一观察触及了当前 LLM 驱动的自主软件开发系统中一个核心的架构分歧。在软件开发自动化领域,研究人员已经通过 LLM agents 推进了代码实现、测试和维护的自动化,但多智能体系统通过利用多个 agent 的协作和专业能力,能够实现自主问题解决、提高鲁棒性,并为管理现实世界软件项目的复杂性提供可扩展的解决方案。
 
 你所描述的两种架构设计代表了软件工程中一个经典的张力在新技术场景下的重演:确定性的 agentic workflow 使用明确的、预定义的规则或协议来管理 agent 的交互、协调和任务委派,操作序列、agent 责任和通信流程都是预先设定的;而去中心化(完全协作)的架构中,所有 agent 都是对等的,利用共享的黑板或群聊,任务分配和解决方案综合通过协商或共识涌现出来。这一分歧在当前自主软件开发系统的实践中尤其突出,因为它直接关系到如何在不确定的 LLM 推理过程中维持可控性与适应性之间的平衡。
+
+![两种设计并排。左边是确定性状态机：提出想法、自动实现、自动化测试、自动提交，由箭头依次相连，步骤预先固定。右边是目标到目标：从目标 A 经过五个相互连成网的 agent 到达目标 B，由 agent 自己决定跟谁聊。](fig-1.zh.svg "确定性管线用固定的步骤转换来约束不确定的系统；目标到目标的设计只规定起点和终点的目标，相信 agent 能通过彼此沟通自己找到路径。")
 
 **关键洞见**
 
