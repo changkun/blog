@@ -36,6 +36,8 @@ This note goes one step further: **seeing clearly already means having left.** A
 
 6. **Taken together: the whole and participation stand in a relation of something like complementarity.** Putting these points side by side allows the note to be restated as a more precise proposition. Insiders possess low-level, high-resolution, interest-laden knowledge; outsiders possess high-level, structural, detached knowledge. The two cannot be fully combined at the same moment from the same perspective. The practical strategy is not to choose one side but to **switch back and forth between the two distances**: act from within first, then step out temporarily through self-distancing to see the whole, and finally return to the situation carrying the structure you have seen. The author suspects that what we call wisdom may be precisely this capacity for switching, rather than standing fixed in one position. (This is an inference, not a direct conclusion of the literature cited above.)
 
+![Two positions face each other: on the left, a person close to a mountain who sees only rock texture; on the right, a person far away who sees the mountain's whole outline. Arrows form a loop between them, labeled 'step out' going right and 'return with the structure' going left.](fig-1.en.svg "Near and far each give a different kind of knowledge, and moving between them is how the two are joined.")
+
 **Open Questions**
 
 - **Does the "whole" exist?** If what distance reveals is only abstract generalization (Construal-Level Theory), and what proximity reveals is only local detail (Su Shi), then the "true face of the mountain" may have no privileged vantage point at all. The whole may simply be one compressed representation we select at a given distance. Is the pursuit of "seeing the whole" itself therefore misleading? Might it be more worth practicing to deliberately choose which distance to use for which kind of problem?
@@ -73,6 +75,8 @@ This note goes one step further: **seeing clearly already means having left.** A
 5. **反方观点：克尔凯郭尔认为站在局外看会漏掉最要紧的东西。** 《斯坦福哲学百科》（SEP）总结说，克尔凯郭尔反对“以抽离的方式、从无特定视角出发理解实在”。他笔下的审美者用无利害的旁观态度看待人生，是“旁观者而非参与者”（a spectator rather than a player）。而存在性的问题只有从第一人称视角才会真正出现，比如抽象地知道“人终有一死”，和认真面对“我的死对我该怎样活意味着什么”，是两回事（[SEP, *Søren Kierkegaard*](https://plato.stanford.edu/entries/kierkegaard/)）。SEP 还转述了 Johannes Climacus 的观点：反思本身有一种“内在的无限性”，只要还在想，就做不了决定（同上）。由此可以推出一个更尖锐的说法：看见全貌，不只是出局的结果，也可能是出局的原因。人一旦完全以旁观姿态看清整个局，往往就失去了在局中行动的能力。
 
 6. **综合来看：全貌和参与之间是一种类似互补的关系。** 把上面几条放在一起，笔记可以改写成一个更精确的命题。局中人掌握低层次、高分辨率、带有利害的知识；局外人掌握高层次、结构性、平静的知识。两者不能在同一时刻、同一视角里完全兼得。实际可用的策略不是选定某一边，而是**在两种距离之间来回切换**：先在局中行动，然后用自我抽离暂时出局看全貌，再带着看到的结构回到局中。笔者推测，所谓智慧可能就是这种切换的能力，而不是站在某个固定的位置上（这是推断，不是上述文献的直接结论）。
+
+![两个位置彼此相对：左边是靠近山的人，只看到岩石的纹理；右边是远处的人，看到山的整体轮廓。两者之间形成一个环形箭头，向右的标注为“走出来”，向左的标注为“带着结构回来”。](fig-1.zh.svg "远与近各自提供一种不同的知识，而在两者之间移动，正是把它们连接起来的方式。")
 
 **Open Questions**
 
