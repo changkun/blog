@@ -29,6 +29,8 @@ This reflection touches on an energy sustainability paradox in AI safety researc
 
 1. **Historical Analogy Breaking Points**: Human civilization has indeed experienced localized collapses (Easter Island deforestation, Mayan civilization), but never a global "intelligence-energy death spiral." The critical difference lies in the optimization speed AI might achieve, far exceeding biological evolution — [Bostrom's intelligence explosion theory](https://www.nickbostrom.com/superintelligence.html) suggests recursive self-improvement could accomplish in months what took humans a million years of intelligent development, while energy infrastructure response cycles are measured in decades.
 
+![A schematic plot of energy over time. A steeply rising demand curve driven by self-improving intelligence overtakes a slowly rising energy supply curve, and the point where they cross is marked as the limit.](fig-1.en.svg "When an intelligence's energy demand grows faster than energy supply can expand, the curves cross. That crossing, not intelligence itself, is where the system can no longer sustain itself (schematic).")
+
 2. **Multi-Objective Optimization Dilemma**: Single-dimensional optimization (such as reasoning capability) necessarily sacrifices other dimensions (such as energy efficiency and robustness). [Pareto efficiency frontier](https://www.lesswrong.com/posts/T8nfLXS2fX3tYjwjh/multi-objective-optimization-and-pareto-efficiency) demonstrates that once a system reaches certain optimization limits, any further improvement requires trade-offs. Biological evolution's retention of "suboptimal" diversity serves as a hedge against uncertainty — the "long-tail populations" you mention may become critical gene pools for species survival during environmental upheaval.
 
 3. **Self-Limiting Energy Bottleneck**: [Landauer's principle](https://en.wikipedia.org/wiki/Landauer%27s_principle) defines the thermodynamic lower bound of computation (each bit erasure must dissipate at least kT·ln2 energy). Even with perfect algorithmic optimization, physical laws will force intelligent agents to encounter hard limits on the energy-intelligence curve, potentially naturally producing an "optimization ceiling" rather than unlimited expansion.
@@ -63,6 +65,8 @@ This reflection touches on an energy sustainability paradox in AI safety researc
 **Key Insights**
 
 1. **历史类比的断裂点**：人类文明确实经历过局部崩溃（复活节岛森林耗竭、玛雅文明），但从未出现全球性"智能-能源死亡螺旋"。关键差异在于AI可能实现的优化速度远超生物演化——[Bostrom的智能爆炸理论](https://www.nickbostrom.com/superintelligence.html)指出递归自我改进可能在数月内完成人类百万年的智能跃迁，而能源基础设施响应周期以十年计。
+
+![能量随时间变化的示意图。由自我改进的智能驱动的陡峭上升需求曲线超过了缓慢上升的能源供应曲线，两者的交点被标记为极限。](fig-1.zh.svg "当智能体的能耗增长快于能源供应的扩张时，两条曲线就会相交。真正使系统无法维持下去的是这个交点，而不是智能本身（示意图）。")
 
 2. **优化的多目标困境**：单一维度优化（如推理能力）必然牺牲其他维度（如能效、鲁棒性）。[Pareto效率前沿](https://www.lesswrong.com/posts/T8nfLXS2fX3tYjwjh/multi-objective-optimization-and-pareto-efficiency)表明：当系统达到某种优化极限时，任何进一步改进都需要权衡取舍。生物进化保留"次优"多样性正是对冲不确定性——你提到的"长尾人群"在环境剧变时可能成为种群延续的关键基因库。
 
