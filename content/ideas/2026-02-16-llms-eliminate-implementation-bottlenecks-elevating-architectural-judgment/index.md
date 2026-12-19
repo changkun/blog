@@ -23,6 +23,8 @@ This observation sits at the intersection of software engineering productivity a
 
 **Externalized institutional memory**: Your experience mirrors findings from [GitHub's Copilot productivity study](https://github.blog/2022-09-07-research-quantifying-github-copilots-impact-on-developer-productivity-and-happiness/), where developers completed tasks 55% faster but with negligible quality differences. LLMs act as "crystallized expertise on demand," compensating for knowledge decay in legacy systems. This aligns with [Brooks' No Silver Bullet thesis](http://worrydream.com/refs/Brooks-NoSilverBullet.pdf)—accidental complexity (syntax, tooling) compresses, but essential complexity (what to build, how to structure) remains irreducible.
 
+![Two side-by-side stacked bars compare a system change before and with LLMs. In the first bar, a large 'Accidental complexity' block sits on a 'Essential complexity' block. In the second, the accidental block has shrunk to a sliver while the essential block stays the same size and is marked as the new bottleneck.](fig-1.en.svg "LLMs compress the accidental part of building software, so the essential part (what to build and how to structure it) becomes the bottleneck; schematic, not to scale.")
+
 **Architecture as moat**: When implementation commoditizes, competitive advantage concentrates in design taste. [Martin Fowler's "semantic diffusion" warning](https://martinfowler.com/bliki/SemanticDiffusion.html) becomes critical: knowing when *not* to automate, recognizing when generated code introduces conceptual debt, or choosing Postgres over MongoDB requires domain-specific judgment LLMs cannot reliably substitute. The risk is [premature abstraction at scale](https://www.sandimetz.com/blog/2016/1/20/the-wrong-abstraction)—fast code that solves the wrong problem beautifully.
 
 **Open Questions**
@@ -50,6 +52,8 @@ What new failure modes emerge when teams overfit to LLM-generated patterns? Coul
 **核心见解**
 
 **外化机构记忆**：你的经验与[GitHub Copilot生产力研究](https://github.blog/2022-09-07-research-quantifying-github-copilots-impact-on-developer-productivity-and-happiness/)的发现相呼应，开发者完成任务的速度快55%，但质量差异可以忽略不计。大型语言模型充当"按需结晶化的专业知识"，补偿了遗留系统中的知识衰减。这与[Brooks的《没有银弹》论文](http://worrydream.com/refs/Brooks-NoSilverBullet.pdf)相符——意外复杂性（语法、工具）被压缩了，但本质复杂性（构建什么、如何结构化）仍然不可约。
+
+![两个并排的堆叠柱状图比较 LLM 出现前后的系统变更。第一根柱中，一个大的“偶然复杂度”块位于“本质复杂度”块之上。第二根柱中，偶然块缩小为一条细线，而本质块大小不变，并标注为新的瓶颈。](fig-1.zh.svg "LLM 压缩了构建软件中的偶然部分，因此本质部分（构建什么以及如何组织）成为瓶颈；示意图，不按比例绘制。")
 
 **架构作为护城河**：当实现商品化时，竞争优势集中在设计品味。[Martin Fowler的"语义扩散"警告](https://martinfowler.com/bliki/SemanticDiffusion.html)变得至关重要：知道*何时不*自动化、识别生成代码何时引入概念债务，或在Postgres和MongoDB之间选择需要大型语言模型无法可靠替代的特定领域判断。风险在于[大规模过早抽象](https://www.sandimetz.com/blog/2016/1/20/the-wrong-abstraction)——优雅地解决错误问题的快速代码。
 
