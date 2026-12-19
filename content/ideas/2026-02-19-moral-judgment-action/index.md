@@ -23,9 +23,15 @@ The puzzle of moral motivation sits at the intersection of metaethics, moral psy
 
 1. **The judgment-action gap is empirically robust but theoretically contested.** Many students cheat even when they believe it is wrong, and motivational factors like perceived moral obligation and self-regulatory beliefs explain additional variance beyond attitudes in predicting cheating behavior. This empirical gap has prompted multi-component models: Rest's four-component model, formulated in 1983 and largely unquestioned since, proposes that moral action requires not only judgment but also moral sensitivity, motivation, and character. Yet meta-analyses show that moral identity and moral emotions overall fare only slightly better as predictors of moral action than moral judgment itself. Recent integrative proposals invoke [phronesis (practical wisdom)](https://doi.org/10.1159/000496518) to bridge judgment, motivation, and action, though critics note this risks collapsing distinct problems into one unwieldy construct.
 
+![Rest's four-component model from 1983. Four boxes, moral sensitivity, judgment, motivation and character, each send an arrow into one box, moral action. Judgment is highlighted in blue as one of the four.](fig-1.en.svg "In Rest’s four-component model, moral judgment is only one of four requirements for moral action, beside moral sensitivity, motivation and character.")
+
 2. **Dual-process theories offer mechanistic purchase but face normative and empirical challenges.** Joshua Greene's influential dual-process theory, grounded in fMRI studies cited over 2000 times, proposes that automatic-emotional processes drive deontological judgments while controlled-reasoning processes support utilitarian judgments. Greene argues we should rely less on automatic emotional responses for "unfamiliar problems" like climate change or global poverty, where we lack adequate evolutionary or cultural experience. However, critics point out that attributing normative correctness to deliberate rather than intuitive processes constitutes a "normative fallacy"—an unjustified generalization, and empirical evidence for the exact role of emotion in deontological judgment remains contested and unclear. The broader insight: descriptive theories of cognitive architecture do not straightforwardly yield normative recommendations about which processes to trust.
 
+![Greene's dual-process theory in two rows. Automatic, emotional processes, in amber, drive deontological judgments. Controlled reasoning, in blue, supports utilitarian judgments.](fig-2.en.svg "Greene’s dual-process theory ties deontological judgments to automatic emotional processes and utilitarian judgments to controlled reasoning.")
+
 3. **The amoralist poses a conceptual rather than merely empirical challenge.** Internalists insist the amoralist is a conceptual impossibility, typically arguing that no rational agent could competently employ moral concepts while remaining wholly unmoved. Yet externalists maintain that if we can conceive of amoralists, they are not conceptually impossible, and not all motivational failures can be explained away as irrationality or conceptual incompetence. Strikingly, recent experimental research reveals a "factivity effect": people's intuitions lean toward externalism when an amoralist is described as *knowing* X is wrong, but toward internalism when described as *believing* X is wrong. This suggests folk moral psychology may be more nuanced—or incoherent—than philosophers have assumed, and that the debate may hinge on implicit assumptions about the relationship between knowledge, belief, and motivation that deserve empirical scrutiny.
+
+![The factivity effect in two rows. When the amoralist is described as knowing X is wrong, people lean toward externalism: judgment need not motivate. When the amoralist is described as believing X is wrong, people lean toward internalism: judgment must motivate.](fig-3.en.svg "Changing one word in the description of the amoralist, from knows to believes, moves people’s intuitions from externalism to internalism.")
 
 **Open Questions**
 
@@ -53,9 +59,15 @@ https://plato.stanford.edu/entries/moral-motivation
 
 1. **判断-行动鸿沟在经验上是稳健的，但理论上存在争议。** 许多学生即使认为作弊是错误的，仍然会作弊，动机因素如感知到的道德义务和自我调节信念在预测作弊行为方面解释了超越态度的额外方差。这个经验性鸿沟促使人们提出多成分模型：雷斯特在1983年提出的四成分模型自此以来基本上没有被质疑，该模型主张道德行动不仅需要判断，还需要道德敏感性、动机和品格。然而，荟萃分析显示道德认同和道德情感作为道德行动预测因子的效果总体上只比道德判断本身略好。最近的综合提议引入[实践智慧（phronesis）](https://doi.org/10.1159/000496518)来桥接判断、动机和行动，尽管批评者指出这有将不同的问题混为一谈的危险。
 
+![雷斯特 1983 年的四成分模型。道德敏感性、判断、动机、品格四个方框各有一条箭头指向道德行动。判断用蓝色突出，表示它只是四者之一。](fig-1.zh.svg "在雷斯特的四成分模型中，道德判断只是道德行动的四个条件之一，另外三个是道德敏感性、动机和品格。")
+
 2. **双过程理论提供机制论的购买力，但面临规范性和经验性的挑战。** 约书亚·格林的有影响力的双过程理论以fMRI研究为基础，被引用超过2000次，该理论主张自动-情感过程驱动义务论判断，而控制-推理过程支持后果主义判断。格林主张对于"不熟悉的问题"（如气候变化或全球贫困），我们应该较少依赖自动情感反应，因为我们缺乏充分的进化或文化经验。然而，批评者指出，将规范正确性归因于审慎而非直觉过程构成"规范谬误"——一种不合理的推广，而且情感在义务论判断中的确切作用的经验证据仍然存在争议且不明确。更广泛的洞见是：认知架构的描述性理论不能直接得出关于应该信任哪些过程的规范建议。
 
+![格林的双过程理论，分两行。自动-情感过程（琥珀色）驱动义务论判断；控制-推理过程（蓝色）支持后果主义判断。](fig-2.zh.svg "格林的双过程理论把义务论判断归于自动-情感过程，把后果主义判断归于控制-推理过程。")
+
 3. **非道德者提出的是概念性而非仅仅经验性的挑战。** 内部主义者坚持非道德者在概念上是不可能的，通常论证没有理性代理能够胜任地使用道德概念同时保持完全不为所动。然而，外部主义者主张，如果我们能够想象非道德者的存在，他们在概念上并非不可能，而且并非所有的动机失败都能被解释为不理性或概念性的无能。令人惊讶的是，最近的实验研究揭示了一个"事实性效应"：当描述非道德者*知道*X是错误时，人们的直觉倾向于外部主义，但当描述为*相信*X是错误时，则倾向于内部主义。这表明民间道德心理学可能比哲学家假设的更为微妙——或更为不一致——并且该辩论可能取决于关于知识、信念和动机之间关系的隐含假设，这些假设值得进行经验审查。
+
+![事实性效应，分两行。当描述非道德者知道 X 是错误的，人们的直觉倾向于外部主义：判断与动机没有必然联系。当描述非道德者相信 X 是错误的，直觉倾向于内部主义：判断与动机必然相连。](fig-3.zh.svg "描述非道德者时只改一个词，把知道换成相信，人们的直觉就从外部主义转向内部主义。")
 
 **悬而未决的问题**
 
