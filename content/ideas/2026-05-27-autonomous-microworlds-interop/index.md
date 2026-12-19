@@ -50,6 +50,8 @@ The original assessment that "underlying capabilities will gradually standardize
 
 This precisely validates the original thesis: **the protocol layer is unifying, while the "worlds" running atop it remain fragmented**. These protocols offer a systematic alternative to the current fragmented, ad-hoc integration approaches prevalent in multi-agent system implementations.
 
+![Three boxes, worlds A, B and C, each keeping its own order, exchange through a violet band, one boundary language for translation, handoff, audit and governance. Below it a blue band holds the standardized capabilities: models, APIs, tools and agent runtimes.](fig-1.en.svg "Capabilities and protocols standardize underneath while each world keeps its own order; what is shared between worlds is the boundary language through which they exchange results.")
+
 ---
 
 ### 2. AI Fragmentation Is Not a Bug, but a Manifestation of Local Rationality
@@ -63,6 +65,8 @@ However, when regulatory fragmentation becomes extreme, enterprises may be force
 ### 3. The Core Challenge of the Interoperability Layer: Semantic Heterogeneity, Not Syntactic Heterogeneity
 
 The original states that the interoperability layer "does not make these worlds speak the same language, but enables the same action to be correctly understood in different contexts." This touches upon a fundamental problem in federated computing research. Data is not a neutral asset; local policies, contextual semantics, access controls, and organizational intent shape its meaning. Cross-boundary integration involves coordinating formats, interpretations, and permissions—what data is, what it means, and what it can be used for.
+
+![One decision on the left sends arrows across a dashed violet boundary to three worlds on the right. In world A it reads as an efficiency gain, in world B as risk exposure, in world C as resource reallocation; at the boundary it is translated, tracked and audited.](fig-2.en.svg "The same decision can mean an efficiency gain in one world, risk exposure in another and resource reallocation in a third; the boundary carries it across so that each reading is understood and tracked.")
 
 More profoundly, existing solutions like data lakes, interoperability standards, and federated learning typically assume shared infrastructure, standard semantic models, or centralized orchestration—assumptions that do not hold in high-stakes domains where organizations must retain sovereignty, comply with heterogeneous regulation, or protect strategic autonomy.
 
@@ -161,6 +165,8 @@ AI 的出现并不会把世界推向一个单一的统一系统。相反，它�
 
 这恰好印证了原文的核心论断：**协议层正在统一，而其上运行的"世界"仍然分化**。这些协议提供了一种系统性替代方案，以取代当前多 agent 系统实现中普遍存在的碎片化、临时性集成方式。
 
+![三个方框，小世界 A、B、C，各自保留自己的秩序，通过一条紫色的带子交换结果，即统一的边界语言，负责翻译、交接、审计和治理。下方一条蓝色的带子是标准化的底层能力：模型、API、工具调用和 agent 运行时。](fig-1.zh.svg "底层能力和协议趋于标准化，而每个小世界保留自己的秩序；小世界之间共享的，是它们交换结果所用的边界语言。")
+
 ---
 
 ### 2. AI 分化不是 bug，而是局部理性的体现
@@ -174,6 +180,8 @@ AI 的出现并不会把世界推向一个单一的统一系统。相反，它�
 ### 3. 互操作层的核心难题：语义异质性，而非语法异质性
 
 原文指出互操作层"不是让这些世界使用同一种语言，而是让同一个行动在不同语境中被正确理解"。这触及了联邦计算研究中一个根本性难题。数据并非中性资产，局部政策、情境语义、访问控制和组织意图塑造了它的含义；跨边界的整合涉及协调格式、解释与权限——即数据是什么、意味着什么、可以用来做什么。
+
+![左侧一个决策，箭头穿过一条紫色虚线边界，指向右侧三个小世界。在小世界 A 中它是效率提升，在小世界 B 中是风险暴露，在小世界 C 中是资源重新分配；在边界上它被翻译、追踪和审计。](fig-2.zh.svg "同一个决策在一个小世界里可能是效率提升，在另一个里是风险暴露，在第三个里是资源重新分配；边界负责把它带过去，让每一种理解都被看懂、被追踪。")
 
 更深刻的是，现有的数据湖、互操作标准和联邦学习等方案通常假定存在共享基础设施、标准语义模型或中心化编排，而这些假定在高风险领域并不成立——在这些领域，组织必须保留主权、遵守异构监管或保护战略自主性。
 
