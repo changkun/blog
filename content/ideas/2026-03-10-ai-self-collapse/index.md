@@ -123,7 +123,7 @@ In human-led development, "usability" is calibrated through multiple implicit me
 
 Your system uses "automatic test passage" as a quality gate, but this only validates **consistency** (whether code conforms to existing tests), not **relevance** (whether this feature is meaningful). This resembles a variant of Goodhart's Law: "When a measure becomes a target, it ceases to be a good measure."
 
-![A loop of six boxes: the Ideation Agent makes tasks, which go to a backlog ordered by priority, then to implementation with 3 to 4 tasks at a time, then auto test, auto commit and the repository, which the Ideation Agent scans again. The test gate checks consistency only. Below, in a dashed red frame marked missing from the loop, are the anchors that check relevance: user feedback, code review and product vision.](fig-1.en.svg "The loop runs from ideas to commits and back to the repository with no person in it; its only gate, the tests, checks consistency, and the anchors that would check relevance stay outside.")
+![A loop of six boxes: the Ideation Agent makes tasks, which go to a backlog ordered by priority, then to implementation with 3 to 4 tasks at a time, then auto test, auto commit and the repository, which the Ideation Agent scans again. The commit rules (tests pass, code quality is acceptable, no conflicts) check consistency only. Below, in a dashed red frame marked missing from the loop, are the anchors that check relevance: user feedback, code review and product vision.](fig-1.en.svg "The loop runs from ideas to commits and back to the repository with no person in it; its commit rules check only consistency, and the anchors that would check relevance stay outside.")
 
 **Entropy Increase and Semantic Drift**
 Even without bugs, codebases may become increasingly incomprehensible through "optimization":
@@ -295,7 +295,7 @@ This also relates to **Semiosis** (meaning-generation in semiotics): code's "mea
 
 你的系统通过"自动测试通过"作为质量门禁,但这只能验证**一致性**（代码是否符合已有测试）,无法验证**相关性**（这个功能是否有意义）。这类似于 Goodhart 定律的变体："当一个度量成为目标,它就不再是好的度量。"
 
-![六个方框组成一个回路：Ideation Agent 提出任务，任务进入按优先级排序的 backlog，再进入同时实现 3 到 4 个任务的实现队列，然后是自动测试、自动提交和仓库，仓库又被 Ideation Agent 再次扫描。测试门禁只验证一致性。下方红色虚线框内是回路中缺失、能验证相关性的负反馈锚点：用户反馈、代码审查和产品愿景。](fig-1.zh.svg "这个回路从想法到提交再回到仓库，全程无人参与；唯一的门禁是测试，只验证一致性，而能验证相关性的锚点都在回路之外。")
+![六个方框组成一个回路：Ideation Agent 提出任务，任务进入按优先级排序的 backlog，再进入同时实现 3 到 4 个任务的实现队列，然后是自动测试、自动提交和仓库，仓库又被 Ideation Agent 再次扫描。提交规则（测试通过、代码质量合格、没有冲突）只验证一致性。下方红色虚线框内是回路中缺失、能验证相关性的负反馈锚点：用户反馈、代码审查和产品愿景。](fig-1.zh.svg "这个回路从想法到提交再回到仓库，全程无人参与；提交规则只验证一致性，而能验证相关性的锚点都在回路之外。")
 
 **熵增与语义漂移**
 即使没有 bug,代码库也可能因"优化"而变得难以理解：
