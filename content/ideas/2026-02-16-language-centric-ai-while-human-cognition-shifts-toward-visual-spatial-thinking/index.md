@@ -31,6 +31,8 @@ This idea sits at the intersection of cognitive science, AI alignment, and gener
 
 2. **Divergence, Not Convergence**: Prensky's "[Digital Natives](https://www.emerald.com/oth/article-abstract/9/6/1/318200/Digital-Natives-Digital-Immigrants-Part-2-Do-They)" framework is dated but prescient here. Modern interfaces—TikTok, Figma, spatial canvases—privilege *configurational* over *sequential* reasoning. If cognition co-evolves with its media ([McLuhan, *Understanding Media*](https://en.wikipedia.org/wiki/Understanding_Media)), then LLMs optimizing for linguistic coherence may be solving yesterday's problem. This echoes concerns in HCI about [mode confusion](https://dl.acm.org/doi/10.1145/3313831.3376509) when tools embody outdated mental models.
 
+![Two halves separated by a dashed line. Left, under LLMs, linear and sequential: five blue blocks in one column, each with an arrow to the next. Right, under human cognition, compositional and spatial: five violet pieces of different sizes placed across the space and linked to one another in several directions, resting on a dashed box that reads software keeps order, memory and coherence.](fig-1.en.svg "LLMs model one line of language, each unit after the last, while a compositional, spatial way of thinking arranges pieces in space and leaves sequence, memory and coherence to software.")
+
 **Open Questions**
 
 - If younger users develop visual-spatial reasoning that LLMs cannot replicate, will human-AI collaboration require new interface paradigms—perhaps spatial or diagrammatic—that translate between modalities rather than defaulting to text?
@@ -63,6 +65,8 @@ This idea sits at the intersection of cognitive science, AI alignment, and gener
 1. **卸载vs.衰退**：认知卸载文献区分了*功能性*卸载（工具扩展能力）和*结构性*卸载（工具替代内部流程）。你的[短视频研究](https://arxiv.org/abs/2302.03714)将碎片化注意力记录为结构性卸载的症状，其中算法信流管理序列，而大语言模型处理连贯性。这与GPS依赖降低[海马体空间记忆](https://www.nature.com/articles/ncomms14652)的发现一致（Javadi等，*Nature Communications*, 2017）——不仅是便利，还有神经可塑性适应。你引用的[批判性思维关切](https://arxiv.org/abs/2506.08872)可能反映的不是缺陷，而是*不可通约性*：Gen Z的组合型、多模态问题解决不能清晰地对应到线性论文型评估。
 
 2. **分化，而非趋同**：Prensky的"[数字原住民](https://www.emerald.com/oth/article-abstract/9/6/1/318200/Digital-Natives-Digital-Immigrants-Part-2-Do-They)"框架已过时但具有预见性。现代界面——TikTok、Figma、空间画布——优先考虑*配置型*而非*序列型*推理。如果认知与其媒介共同进化（[麦克卢汉，《理解媒介》](https://en.wikipedia.org/wiki/Understanding_Media)），那么为语言连贯性优化的大语言模型可能在解决昨天的问题。这呼应了人机交互中的[模式混淆](https://dl.acm.org/doi/10.1145/3313831.3376509)关切——当工具体现过时的心智模型时。
+
+![左右两半由虚线分开。左边标为 LLM，线性、序列型：五个蓝色方块排成一列，每个都有箭头指向下一个。右边标为人类认知，组合性、空间性：五个大小不一的紫色块分布在平面上，彼此从多个方向相连，下方是一个虚线框，写着软件代为管理顺序、记忆和连贯性。](fig-1.zh.svg "LLM 模拟的是一条语言的线，一个单元接着一个单元；而组合性、空间性的思维把各个部分在空间中组合起来，把顺序、记忆和连贯性交给软件管理。")
 
 **开放问题**
 
