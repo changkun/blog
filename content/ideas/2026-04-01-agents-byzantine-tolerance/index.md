@@ -45,7 +45,11 @@ The practical implications are severe. Multi-agent LLM systems fail at 41-86.7% 
 
 **LLM consensus failures are primarily liveness problems, not safety problems.** Recent empirical work confirms the original hypothesis: researchers tested LLM agents on scalar consensus tasks and found that valid agreement is not reliable even in benign settings and degrades as group size grows. Specifically, valid consensus drops from 46.6% at N=4 to 33.3% at N=16. Crucially, Byzantine agents primarily harm liveness by preventing agreement rather than steering outcomes to corrupted values—agents fail to converge at all rather than converging on wrong answers. This is detailed in [Berdoz et al., "Can AI Agents Agree?"](https://arxiv.org/abs/2603.01213), which systematically evaluates LLM-based Byzantine consensus games.
 
+![A bar chart of valid consensus in a scalar consensus task: 46.6% with 4 agents and 33.3% with 16 agents.](fig-1.en.svg "Valid consensus among LLM agents falls from 46.6% with 4 agents to 33.3% with 16, even with no adversary in the group. Source: Berdoz et al., Can AI Agents Agree?")
+
 **Correlated failures break classical fault tolerance assumptions.** When every server runs the same exact software with the same limits and failure modes, a software bug or load-related failure that causes one server to fail can impact the rest of the fleet simultaneously. In AI systems, when multiple organizations deploy autonomous agents based on similar underlying models, the risk of correlated failure arises. Amazon's operational experience, documented in their [Builders' Library on minimizing correlated failures](https://aws.amazon.com/builders-library/minimizing-correlated-failures-in-distributed-systems/), shows that correlated failures eat away at availability gains from redundancy, including issues with power, network, cooling, and common infrastructure dependencies like DNS.
+
+![Two groups of four agents. Left, on different base models A, B, C and D, only D is faulty, shown in red: faults are independent and few fail at once. Right, all four run the same base model M and all four are red: one shared fault makes all fail at once.](fig-2.en.svg "Byzantine fault tolerance assumes faults are independent, so only a few nodes fail together; agents on one shared base model can all fail from the same fault, which voids the guarantee.")
 
 **Weighted consensus mechanisms show promise for LLM-agent reliability.** The research community has begun developing BFT-inspired protocols tailored to LLM characteristics. LLM-based agents demonstrate stronger skepticism when processing erroneous message flows, enabling them to outperform traditional agents across different topological structures. Building on this, [Zheng et al.](https://arxiv.org/abs/2511.10400) propose CP-WBFT (Confidence Probe-based Weighted Byzantine Fault Tolerant consensus), which leverages the inherent reflective and discriminative capabilities of LLMs, assigning higher transmission weights to more credible agents. Under extreme conditions, this approach achieved +85.71% Byzantine Fault Tolerance improvement on complete graphs while maintaining 100% round-level accuracy.
 
@@ -111,7 +115,11 @@ The practical implications are severe. Multi-agent LLM systems fail at 41-86.7% 
 
 **LLM共识故障主要是活性问题，而非安全问题。** 最近的实证工作证实了原始假设：研究人员在标量共识任务上测试了LLM代理，发现即使在良性设置中有效协议也不可靠，且随着群体规模增加而恶化。具体而言，有效共识从N=4时的46.6%下降到N=16时的33.3%。关键是，拜占庭代理主要通过阻止协议而非引导结果到损坏值来危害活性——代理无法完全收敛而不是收敛于错误答案。这在[Berdoz等人，"AI代理能达成一致吗？"](https://arxiv.org/abs/2603.01213)中有详细说明，该论文系统地评估了基于LLM的拜占庭共识博弈。
 
+![标量共识任务中有效共识比例的柱状图：4 个代理时为 46.6%，16 个代理时为 33.3%。](fig-1.zh.svg "即使群体中没有对手，LLM 代理的有效共识也从 4 个代理时的 46.6% 降到 16 个代理时的 33.3%。来源：Berdoz et al., Can AI Agents Agree?")
+
 **相关故障破坏经典容错假设。** 当每个服务器运行完全相同的软件并具有相同的限制和故障模式时，导致一个服务器故障的软件bug或与负载相关的故障可能同时影响整个舰队。在AI系统中，当多个组织部署基于相似底层模型的自主代理时，相关故障的风险就产生了。亚马逊的运营经验，记录在其[Builders库关于最小化相关故障](https://aws.amazon.com/builders-library/minimizing-correlated-failures-in-distributed-systems/)中，表明相关故障会削弱冗余带来的可用性收益，包括电源、网络、冷却和DNS等常见基础设施依赖的问题。
+
+![两组各四个代理。左侧使用不同的基础模型 A、B、C、D，只有 D 出错，标为红色：故障相互独立，很少同时出错。右侧四个代理都使用同一个基础模型 M，全部标为红色：一个共同的故障让它们全部同时出错。](fig-2.zh.svg "拜占庭容错假设故障相互独立，因此只有少数节点会同时出错；共享同一个基础模型的代理可能因同一个故障全部出错，这让容错保证失效。")
 
 **加权共识机制显示对LLM代理可靠性的承诺。** 研究社区已开始开发针对LLM特性定制的BFT启发协议。基于LLM的代理在处理错误消息流时表现出更强的怀疑态度，使其在不同拓扑结构上的表现优于传统代理。在此基础上，[Zheng等人](https://arxiv.org/abs/2511.10400)提出CP-WBFT（基于信心探测的加权拜占庭容错共识），它利用LLM固有的反思和判别能力，为更可信的代理分配更高的传输权重。在极端条件下，该方法在完全图上实现了+85.71%的拜占庭容错改进，同时保持100%的轮级准确度。
 
