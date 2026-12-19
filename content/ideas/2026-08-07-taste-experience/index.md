@@ -15,6 +15,8 @@ Tastes are accumulated from experience. Working on many different problems in th
 
 This idea sits at the intersection of research methodology, expertise development, and metacognition. It addresses a question rarely made explicit in scientific and creative training: *how does one develop taste* — the intuitive sense for which problems are worth pursuing and which combinations of ideas might yield something "magical or highly useful." The claim is that taste is not innate but **accumulated from experience** working on a diversity of problems. That accumulated base teaches you (a) what future problems might be interesting, and (b) what might be *just barely possible* by cobbling together previous approaches plus a handful of open problems you'd still have to solve. The core practical insight is a technique for accelerating this accumulation: **write down a list of things you think will be important in the next 12 months, work on one, and then return after 12 months to evaluate which predictions held** — including which ideas other people in the world went out and created, and which no one has tackled yet. This retrospective scoring gives you "more samples" for your own taste-creation capability.
 
+![A loop of steps: write down what might matter in the next 12 months, pick one and work on it, after 12 months revisit each item. The review asks three questions: which proved important, which did others build, and which is still not done, marked as the strongest signal. The answers give more samples for your taste and lead back to writing the next list.](fig-1.en.svg "A yearly prediction list turns into practice for taste: after 12 months each item is scored by whether it proved important, whether others built it, or whether it is still undone, the strongest signal of an uncrowded opportunity.")
+
 **Key Insights**
 
 - **Taste as pattern recognition over accumulated cases.** The framing that breadth of past problems teaches you what is "just barely possible" mirrors expertise research: expert intuition is compiled from a large library of encountered patterns, reliable only in domains with valid feedback structures. See Kahneman and Klein's joint work on the conditions under which expert intuition can be trusted ([Kahneman & Klein, "Conditions for Intuitive Expertise," *American Psychologist*, 2009](https://doi.org/10.1037/a0016755)).
@@ -46,6 +48,8 @@ This idea sits at the intersection of research methodology, expertise developmen
 **背景**
 
 这个想法处于研究方法论、专业知识发展和元认知的交叉点。它针对一个在科学和创意训练中很少被明确提出的问题：*人如何培养品味* — 一种直观的感觉，能够判断哪些问题值得追求，哪些想法的组合可能产生"魔法般的或高度有用的"结果。其主张是品味不是与生俱来的，而是**从解决多样化问题的经验中积累而来**。那些积累的基础教会你（a）未来哪些问题可能有趣，以及（b）通过拼凑之前的方法加上一些仍需解决的开放问题，什么是*刚好可能*的。核心实践洞察是加速这种积累的一种技术：**列出你认为在接下来的12个月内会很重要的事物，专注于其中一个，然后在12个月后返回评估哪些预测成立** — 包括世界上其他人创造了哪些想法，以及哪些还没有人解决。这种回顾性评分为你的品味培养能力提供了"更多样本"。
+
+![一个循环：列出未来 12 个月可能重要的事，选其中一个去做，12 个月后逐项回顾。回顾时问三个问题：哪些实际上很重要，哪些已被别人做出，哪些还没有人做，最后一项标为最有价值的信号。答案为品味积累更多样本，再回到列下一份清单。](fig-1.zh.svg "一份年度预测清单可以变成品味的练习：12 个月后，按是否真的重要、是否已被别人做出、是否仍无人去做来给每一项打分，最后一类是不拥挤机会最有价值的信号。")
 
 **关键洞察**
 
