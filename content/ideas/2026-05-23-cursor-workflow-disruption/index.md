@@ -57,6 +57,8 @@ The author makes a precise claim: generating more code moved the bottleneck from
 
 A METR randomized controlled trial conducted in July 2025 measured 16 experienced open-source developers completing 246 real-world issues across massive repositories. The data revealed that developers using AI tools were 19% *slower* than developers working without AI assistance. A significant perception gap emerged: participants believed AI tools made the coding process 20% faster, creating a 40 percentage point difference between perceived and actual performance. This matters for the author's narrative: silent drift back to VS Code may be the body's honest accounting, even when the mind still expects AI to help.
 
+![Diverging bar chart around zero. What developers believed: a blue bar to the right, 20% faster with AI tools. What was measured: a red bar to the left, 19% slower.](fig-1.en.svg "Experienced developers believed AI tools made them 20% faster, while the trial measured them 19% slower. Source: METR randomized controlled trial, July 2025.")
+
 **4. The trust–adoption divergence is structural, not individual**
 
 Developer trust in AI is declining even as adoption rises. In 2023 and 2024, more than 70% of developers expressed positive sentiment toward AI tools. By 2025, that number dropped to 60%. Only 33% trust AI-generated code for accuracy. 46% actively distrust it. This describes a population engaged in something they don't fully trust: 84% use the tools or plan to, while a third say they don't believe the output. This is not the profile of a satisfied customer base. It's the profile of a workforce that feels it has no choice.
@@ -148,6 +150,8 @@ Cursor 3 向以聊天为中心的体验的转变也改变了我对产品的评�
 **3. METR 随机对照试验：生产力认知差距**
 
 METR 在 2025 年 7 月进行的随机对照试验测量了 16 名经验丰富的开源开发者完成 246 个跨大型存储库的真实问题。数据显示，使用 AI 工具的开发者比不使用 AI 辅助的开发者**慢 19%**。出现了显著的认知差距：参与者认为 AI 工具使编码过程快 20%，造成了 40 个百分点的认知与实际性能差异。这对作者的叙述很重要：无声漂移回 VS Code 可能是身体的诚实记账，即使心智仍然期待 AI 能有帮助。
+
+![以零为中线的双向条形图。开发者的感觉：向右的蓝色条，使用 AI 工具快 20%。实际测量：向左的红色条，慢 19%。](fig-1.zh.svg "经验丰富的开发者觉得 AI 工具让自己快了 20%，试验测得的却是慢了 19%。来源：METR 随机对照试验，2025 年 7 月。")
 
 **4. 信任–采用背离是结构性的，不是个体的**
 
