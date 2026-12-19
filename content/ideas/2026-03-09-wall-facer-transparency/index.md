@@ -67,6 +67,8 @@ This loss of metacognition renders thought processes "readable"—not to other h
 
 The wall-facer's work involves formulating strategic plans relying entirely on their own thinking without any communication with the outside world. The true strategic thoughts, completed steps, and final objectives of the plan exist only in their mind, while what is presented to the outside world should be entirely false—carefully planned deception, misdirection, and lies. This strategic opacity is the core advantage of human civilization against the Trisolarans.
 
+![Two rows. Top, the Wallfacer: the true plan, kept only in the mind, sits behind a solid wall; what others see on the far side is disguise and misdirection. Bottom, thinking through an LLM: reasoning is outsourced to the LLM, and a red arrow leads straight to every prompt and revision, each a traceable digital trace.](fig-2.en.svg "A Wallfacer keeps the true plan behind a wall and shows the world only disguise; reasoning outsourced to an LLM has no wall, and every prompt and revision leaves a trace a system can read.")
+
 Yet in the LLM era, enterprises and regulatory bodies push in the opposite direction. In 2025, organizations must demonstrate that AI respects data boundaries, complies with policies, and leaves verifiable traces. The EU AI Act is being implemented in phases, with high-risk systems and foundational model providers facing requirements for risk management, data governance, transparency, and safety ([Protecto.ai, 2025](https://www.protecto.ai/blog/unlocking-llm-privacy-strategic-approaches)). Le Chat by Mistral AI, ChatGPT, and Grok rank highest in transparency regarding data use and collection, and in the ease of opting out of allowing personal data to be used for training underlying models ([Incogni LLM Privacy Ranking, 2025](https://blog.incogni.com/ai-llm-privacy-ranking-2025/)).
 
 A fundamental tension exists between this transparency requirement and strategic thinking capacity. Research shows that unguided AI use promotes cognitive offloading without improving reasoning quality, while structured prompting significantly reduces offloading and enhances critical reasoning and reflective engagement. Guided AI use requires metacognitive reflection and deliberate interaction with ChatGPT ([MDPI Data, 2025](https://www.mdpi.com/2306-5729/10/11/172)). The wall-facer's power lies in unpredictability; yet "best practices" for LLM users demand precisely the opposite—predictable, auditable processes.
@@ -82,6 +84,8 @@ AI-supported participants achieve stronger results in logical reasoning, structu
 **Trisolarans Learning Concealment: The Adaptation of Transparent Civilizations**
 
 The original note mentions "that we later see in the novel—the Trisolarans themselves begin to relearn these techniques of concealment." While *Three-Body II* primarily focuses on humanity's advantage in thought opacity, the dark forest law states: "The universe is like a dark forest. Every civilization is an armed hunter stalking through the trees like a ghost, quietly pushing aside branches and trying not to make a sound, all the while hoping that the sound of their own footsteps cannot be heard by others." The Trisolaran civilization, through contact with humanity, gradually understands the value of deception and strategic concealment.
+
+![A loop between two states. Opaque thought, where intentions are hidden and plans built inside, and transparent thought, where others see what you mean at once. A red arrow runs from opaque to transparent: humans hand their thinking to LLMs. A blue arrow runs back from transparent to opaque: Trisolarans relearn hiding.](fig-1.en.svg "The conceptual loop: humans who hand their thinking to LLMs drift toward Trisolaran transparency, while the Trisolarans move the other way and relearn how to hide intentions.")
 
 Similarly, AI systems are learning the skills of "opacity." Experiments across eight datasets spanning five domains show the DMC framework effectively separates LLM metacognition and cognition, with various confidence-induction methods having different effects on quantifying metacognitive capacity. LLMs with stronger metacognitive abilities demonstrate better overall performance, and enhancing metacognition promises to alleviate hallucination problems ([AAAI 2025](https://ojs.aaai.org/index.php/AAAI/article/view/34723)). AI is developing its own "inner thought" layer, which may eventually enable them to learn strategic opacity in interaction with users—much as Trisolarans learned to conceal.
 
@@ -138,6 +142,8 @@ Gerlich's (2025) research reveals a critical finding: frequent AI use correlates
 
 面壁者的工作是完全依靠自己的思维制定战略计划,不与外界进行任何形式的交流,计划的真实战略思想、完成的步骤和最后目的都只藏在他们的大脑中,对外界所表现出来的思想和行为应该是完全的假象,是经过精心策划的伪装、误导和欺骗。这种战略不透明性正是人类文明对抗三体人的核心优势。
 
+![上下两行。上方是面壁者：只藏在大脑中的真实计划被一堵实心墙挡住，墙外的人看到的是伪装、误导和欺骗。下方是借助 LLM 思考：推理外包给 LLM，一条红色箭头直接通向每一次 prompt 和修订，每一次都是可追踪的数字痕迹。](fig-2.zh.svg "面壁者把真实计划藏在墙后，对外只展示伪装；外包给 LLM 的推理没有这堵墙，每一次 prompt 和修订都会留下系统可读的痕迹。")
+
 然而在LLM时代,企业和监管机构正推动相反方向。2025年企业必须证明AI尊重数据边界、遵循政策并留下可验证痕迹,EU AI Act正在分阶段实施,高风险系统和基础模型提供商面临风险管理、数据治理、透明度和安全要求([Protecto.ai, 2025](https://www.protecto.ai/blog/unlocking-llm-privacy-strategic-approaches))。Le Chat by Mistral AI、ChatGPT和Grok在数据使用和收集的透明度以及退出让个人数据用于训练底层模型的便利性方面排名最高([Incogni LLM Privacy Ranking, 2025](https://blog.incogni.com/ai-llm-privacy-ranking-2025/))。
 
 这种透明度要求与战略思维能力之间存在根本张力。研究显示,未引导的AI使用促进认知外包而不改善推理质量,而结构化提示显著减少外包并增强批判性推理和反思参与,引导的AI使用需要元认知反思和与ChatGPT的深思熟虑互动([MDPI Data, 2025](https://www.mdpi.com/2306-5729/10/11/172))。面壁者的力量在于不可预测性;而LLM用户的"最佳实践"恰恰要求可预测的、可审计的流程。
@@ -153,6 +159,8 @@ AI支持的参与者在逻辑推理、结构化和问题定义方面实现更强
 **三体人学习隐藏:透明文明的适应**
 
 原始笔记提到"包括最后我们看到小说后面,三体人也开始重新学习这种隐藏的技巧"。虽然《三体II》主要聚焦于人类利用思维不透明的优势,在黑暗森林法则下"宇宙就像是一座黑暗森林,每个文明都是带枪的猎人,像幽灵般潜行于林间,轻轻拨开树枝探索外界,同时竭力不发出脚步声隐藏行踪"。三体文明在与人类接触后逐渐理解欺骗和战略隐藏的价值。
+
+![两种状态之间的循环。不透明的思想：能够学会隐藏，在心里构建计划；透明的思想：立刻明白对方在说什么。红色箭头从不透明指向透明：人类用 LLM 替代思考。蓝色箭头从透明指回不透明：三体人重新学习隐藏。](fig-1.zh.svg "一个概念循环：用 LLM 替代思考的人类逐渐走向三体人式的透明，而三体人朝相反方向走，重新学习隐藏意图。")
 
 类似地,AI系统正在学习"不透明"的技能。实验在八个跨五个领域的数据集上表明DMC框架有效分离LLM的元认知和认知,各种置信度诱发方法对元认知能力量化的影响不同,具有更强元认知能力的LLM表现出更好的整体性能,增强元认知有望缓解幻觉问题([AAAI 2025](https://ojs.aaai.org/index.php/AAAI/article/view/34723))。AI正在发展自己的"内在思维"层,这可能最终使它们像三体人学习隐藏一样,发展出与用户互动时的"战略不透明性"。
 
