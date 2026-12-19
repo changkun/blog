@@ -40,6 +40,8 @@ The conversation used two of **Hofstede's dimensions**:
 
 China is described as collectivist with high power distance; the US and Germany as individualist with low power distance. Germany's COVID lockdown, which some still see as government overreach, was the example. The colleague's conclusion: the three societies are not directly comparable, because each is shaped by history and culture that no one can shed easily. The product lesson is to ask **what the market rewards, not only what the technology can do.**
 
+![A schematic plot with individualism on the horizontal axis, from collectivist to individualist, and power distance on the vertical axis, from low to high. China sits in the collectivist, high power distance corner; the US and Germany sit together in the individualist, low power distance corner.](fig-1.en.svg "On two of Hofstede’s dimensions China is collectivist with high power distance, while the US and Germany are individualist with low power distance; positions are schematic, not scores.")
+
 **Key Insights**
 
 1. **The Hofstede framing holds up, with caveats.** The model came from a 1967–1973 survey of about 117,000 IBM employees. It defines power distance as "the extent to which the less powerful members of organizations and institutions … accept and expect that power is distributed unequally," and individualism as the "degree to which people in a society are integrated into groups" ([Wikipedia, Hofstede's cultural dimensions theory](https://en.wikipedia.org/wiki/Hofstede%27s_cultural_dimensions_theory)). Three caveats matter for this note:
@@ -59,6 +61,8 @@ China is described as collectivist with high power distance; the US and Germany 
    However, across countries, *higher*-use, richer countries lean toward **augmentation**: a 1% rise in per-capita use goes with about a 3% *drop* in automation. Coding is the top use in every country ([Anthropic, Economic Index](https://www.anthropic.com/research/economic-index-geography)). So "US = automation" may describe business API users more than American culture.
 
 5. **Treat the token-mix figure as a hypothesis.** I could not verify the 55/24/15 split or identify the company. The data is Claude-only, so it says nothing direct about China, but it shows how much a provider's user base distorts usage statistics. Anthropic's data skews toward coding everywhere ([Anthropic](https://www.anthropic.com/research/economic-index-geography)). A Chinese vendor with short-drama customers would skew toward video in the same way. The author's own caution about the source is justified for a second reason: *whose tokens* are counted decides the answer.
+
+![Horizontal bar chart of shares of China’s token consumption: AI short dramas and video generation 55%, e-commerce and marketing 24%, software development 15%.](fig-2.en.svg "Reported split of China’s token consumption, led by short dramas and video generation; the reporting company invests in short dramas itself. Source: a Chinese listed company, unverified.")
 
 6. **Paid data collection reflects institutions as much as culture.** Handing out free head-mounted devices to record cooking is easier where labor is cheap, the gig economy is flexible, and privacy rules are a weaker constraint. Under the EU's GDPR and AI Act, the same program would need consent processes and documentation. I could not find a verified source for the specific device-distribution practice, so it remains anecdotal here.
 
@@ -106,6 +110,8 @@ China is described as collectivist with high power distance; the US and Germany 
 
 中国被描述为集体主义、高权力距离；美国和德国则是个人主义、低权力距离。德国的新冠封锁（仍有人视其为政府越权）被作为例子。这位同事的结论是：三个社会不能直接比较，因为每个社会都受到历史与文化的塑造，而这些塑造无人能轻易摆脱。产品层面的启示是：要问**市场奖励什么，而不仅仅是技术能做什么。**
 
+![一张示意图，横轴为个人主义程度，从集体主义到个人主义；纵轴为权力距离，从低到高。中国位于集体主义、高权力距离的一角；美国和德国一同位于个人主义、低权力距离的一角。](fig-1.zh.svg "在 Hofstede 的两个维度上，中国是集体主义、高权力距离，美国和德国是个人主义、低权力距离；位置只是示意，并非分数。")
+
 **核心洞见**
 
 1. **Hofstede 框架站得住脚，但需附带保留。** 该模型源自 1967–1973 年对约 117,000 名 IBM 员工的调查。它将权力距离定义为"组织和机构中权力较小的成员接受并期望权力分配不平等的程度"，将个人主义定义为"一个社会中人们融入群体的程度"（[维基百科，Hofstede 文化维度理论](https://en.wikipedia.org/wiki/Hofstede%27s_cultural_dimensions_theory)）。对本文而言，有三点保留十分重要：
@@ -125,6 +131,8 @@ China is described as collectivist with high power distance; the US and Germany 
    然而，跨国来看，*使用量更高、更富裕*的国家更倾向于**增强**：人均使用量增加 1%，与自动化减少约 3% 相关。编程是每个国家的首要用途（[Anthropic，经济指数](https://www.anthropic.com/research/economic-index-geography)）。因此，"美国 = 自动化"或许更多描述的是商业 API 用户，而非美国文化。
 
 5. **将 token 构成数字视为一种假设。** 我无法核实 55/24/15 的比例，也无法确认是哪家公司。这些数据仅来自 Claude，因此并未直接说明中国的情况，但它表明，服务提供商的用户群体会如何扭曲使用统计。Anthropic 的数据在各地都偏向编程（[Anthropic](https://www.anthropic.com/research/economic-index-geography)）。一家拥有短剧客户的中国供应商，其数据也会同样偏向视频。作者对来源的谨慎态度有第二个理由：*统计的是谁的 token*，决定了结论。
+
+![中国 token 消耗占比的水平条形图：AI 短剧和视频生成 55%，电商与营销 24%，软件开发 15%。](fig-2.zh.svg "据报道的中国 token 消耗构成，以短剧和视频生成为首；发布数字的公司自身投资短剧。来源：一家中国上市公司，未经核实。")
 
 6. **付费数据收集反映的是制度，而不仅是文化。** 免费发放头戴设备录制烹饪，在劳动力廉价、零工经济灵活、隐私规则约束较弱的地方更容易实现。在欧盟《通用数据保护条例》（GDPR）和《人工智能法案》之下，同样的项目需要同意程序和文件记录。我未能找到关于该具体设备发放做法的可靠来源，因此此处仍属轶事性质。
 
