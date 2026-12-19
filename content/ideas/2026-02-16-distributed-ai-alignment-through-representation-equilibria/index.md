@@ -27,6 +27,8 @@ This idea bridges mechanistic interpretability and AI alignment by questioning a
 
 **Robustness through equilibria**: The moral licensing analogy suggests a subtle risk: locally suppressing unwanted behaviors (e.g., via activation steering) might trigger compensatory mechanisms elsewhere in the representation space, similar to how people who perform virtuous acts sometimes license themselves to transgress later. Durable alignment may require establishing stable attractors in representation space that resist such homeostatic pressures.
 
+![Two side-by-side schematic panels. On the left, a local edit pushes down one region of representation space and a bump rises in another region; on the right, a ball in a deep basin returns to the bottom after being nudged.](fig-1.en.svg "Schematic: suppressing a behavior at one point can push it out elsewhere, while a stable attractor pulls perturbed values back to the same place.")
+
 **Open Questions**
 
 Can we formalize what constitutes a "healthy" representation equilibrium versus a deceptively stable one that masks misalignment? What metrics would distinguish robust value integration from brittle compensatory balancing?
@@ -56,6 +58,8 @@ If models develop psychological-homeostasis-like mechanisms, could adversarial t
 **群体级控制机制**：[表示工程](https://arxiv.org/abs/2310.01405)表明，监测和操纵高级认知现象需要处理分布式激活模式而非单个神经元。如果价值从表示空间的相互作用中出现——类似于心理稳定如何通过补偿性调整维持行为一致性——那么对齐干预必须考虑系统反馈循环而非孤立编辑。
 
 **通过平衡实现稳健性**：道德许可的类比表明一个微妙的风险：局部压制不需要的行为（例如通过激活转向）可能在表示空间的其他地方触发补偿机制，类似于进行善行的人有时会许可自己后来越界。持久的对齐可能需要在表示空间中建立抵抗这些稳定压力的稳定吸引子。
+
+![两个并排的示意面板。左侧，局部编辑压低表示空间中的某一区域，另一区域随之隆起；右侧，一个处于深盆地中的小球在受到推动后回到底部。](fig-1.zh.svg "示意图：在某一点压制某种行为，可能把它挤到别处；而稳定吸引子会把受扰动的数值拉回同一位置。")
 
 **开放问题**
 
