@@ -109,6 +109,8 @@ The note's analogy comparing the fallback layer to Linux's OOM-killer—seeing o
 
 Agent workloads have their distinctive forms: they require long-lived execution, multi-step orchestration, model routing, cost control, sandboxed code execution, and anti-abuse mechanisms. This means the fallback layer must natively support cost control at the infrastructure level (token budgets, concurrency), not relying on upper-layer semantic logic.
 
+![A dashed red frame, the fallback layer, enforces hard limits on tokens, agents and time and kills without semantic judgment. Inside it, a cycle: a spec that survives rebuilds builds an ephemeral topology of agents; when its TTL expires the spec is snapshotted and the topology destroyed, and a new topology is rebuilt from the spec. Below, an optional learning layer turns post-mortems into a weak prior for the next topology, keeping randomness.](fig-1.en.svg "Topologies are never changed in place: each lives until its TTL expires and is rebuilt from the spec, while a fallback layer enforces hard resource limits and a learning layer only nudges the next choice.")
+
 ---
 
 ### 4. The "Legibility Trap" of External Observation: The Deeper Meaning of *Seeing Like a State*
@@ -288,6 +290,8 @@ The core assumption of the learning layer is: topology templates performing well
 笔记将兜底层类比为 Linux 的 OOM-killer——只看硬约束、不做语义判断——这个类比有精确的工程学支撑。不可变基础设施是一种模型，要求对生产工作负载不进行任何原地的更新、安全补丁或配置变更。当需要变更时，在新的基础设施上重新构建架构并部署到生产环境。同样，兜底层的"触碰即 kill"对应的是资源守恒律，而非对 agent 语义行为的任何判断。
 
 Agent 工作负载有其独特的形态：它需要长期存活的执行、多步骤的编排、模型路由、成本控制、沙盒代码执行，以及防滥用机制。这意味着兜底层必须在基础设施层级原生支持成本控制（token budget、并发数），而不能依赖上层的语义逻辑。
+
+![红色虚线框是兜底层，对 token、agent 数和时间窗口设硬上限，触碰即 kill，不做语义判断。框内是一个循环：跨重建存活的 spec 构建出临时的 agent 拓扑；TTL 到期时快照 spec、销毁拓扑，再用 spec 重建新拓扑。下方是可选的学习层，把事后分析记录作为下一个拓扑的弱先验，并保留随机性。](fig-1.zh.svg "拓扑从不在运行中改动：每个拓扑活到 TTL 到期，再由 spec 重建；兜底层执行硬性的资源上限，学习层只对下一次选择施加弱影响。")
 
 ---
 
