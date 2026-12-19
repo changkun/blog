@@ -25,6 +25,8 @@ The shift from expertise-as-threshold to expertise-as-risk-control aligns with e
 
 Framing expertise as calibration (knowing unknowns), error detection (spotting hallucinations), and sensemaking (grounding in reality) connects to Kahneman's distinction between System 1 and System 2 thinking: experts don't just *produce better solutions* — they maintain skeptical, iterative engagement with AI outputs, refusing premature closure. This reframes novice "satisfaction" not as success, but as potentially dangerous overconfidence in underexplored solution spaces.
 
+![A cycle diagram. An AI optimizer proposes a solution, a human judges it through three checks (calibration, error detection, sensemaking), and the loop either repeats or ends; a short early exit is marked 'satisfied, stops early' and a longer path is marked 'skeptical, keeps exploring'.](fig-1.en.svg "Expertise acts as a set of checks inside the human-AI optimization loop, and those checks decide whether to stop or keep exploring.")
+
 **Open Questions**
 
 How might we design interfaces that make expertise gaps *visible* rather than hidden — e.g., by exposing model uncertainty, alternative solutions, or iteration histories that prompt deeper exploration? Could we quantify the cost of premature optimization termination in domains where unexamined risks compound over time (e.g., medical diagnosis, policy design)?
@@ -50,6 +52,8 @@ How might we design interfaces that make expertise gaps *visible* rather than hi
 从专业知识作为阈值向专业知识作为风险控制的转变，与[人工智能校准和人类信任动态](https://arxiv.org/abs/2302.05665)的新兴研究相一致。在这类研究中，感知模型能力与实际能力之间的差距会导致系统性失败。大语言模型放大了这一点：它们产生流畅、自信的输出，掩盖了潜在的脆弱性，使[浅层能力看起来稳健](https://arxiv.org/abs/2302.05665)，削弱了用户检测模型幻觉或偏离现实时的能力。这呼应了关于自动化偏见的研究，即过度依赖人工智能工具会降低人类元认知监测能力。
 
 将专业知识界定为校准（认识未知）、错误检测（发现幻觉）和意义建构（植根于现实），与卡尼曼关于系统1和系统2思维的区分相联系：专家不仅*产生更好的解决方案*——他们对人工智能输出保持怀疑、迭代的参与，拒绝过早结束。这将新手"满意度"重新界定，不是成功，而是对欠探索解决方案空间的潜在危险过度自信。
+
+![循环示意图。AI优化器提出一个解决方案，人类通过三项检查（校准、错误检测、意义建构）进行判断，循环要么重复，要么结束；较短的提前退出路径标注为“满意，提前停止”，较长的路径标注为“怀疑，继续迭代”。](fig-1.zh.svg "专业知识在人机优化循环中充当一组检查机制，这些检查决定了是停止还是继续探索。")
 
 **开放性问题**
 
