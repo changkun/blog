@@ -41,11 +41,15 @@ This problem is particularly acute in the AI era because model release cycles ar
 
 Harness Engineering is not merely "what to ask" (prompt engineering) or "what context to provide" (context engineering), but rather the entire operational environment—tools, permissions, state, testing, logging, retry logic, checkpoints, and guardrails. This bears strong resemblance to feedback control systems in cybernetics: maintaining stability through continuous monitoring of output deviations and adjusting system parameters.
 
+![A feedback loop. The Harness, as controller, feeds the model, the controlled system, which produces outputs. A shortcoming benchmark, as sensor, measures the outputs and feeds back to adjust the Harness. A red arrow marks a new model version entering the model from outside.](fig-1.en.svg "Harness engineering works like a feedback controller around the model; when a new model version arrives, only a benchmark that measures its shortcomings tells how the Harness should change.")
+
 OpenAI's Harness Engineering practices demonstrate this point: they treat codebases as knowledge bases for agents, push all architectural decisions and specifications to repositories, and use customized linters and structural tests to enforce strict architectural constraints. However, this system was designed for specific Codex versions—when the underlying model updates, these constraints may become shackles.
 
 **2. The "Shortcoming Resolution-Shortcoming Emergence" Cycle: The Harness Paradox in Model Evolution**
 
 The empirical evidence supports your observation of the "shortcomings 1-2-3 disappear, shortcomings 4-5-6 emerge" phenomenon. GenEval benchmarks aligned highly with human judgment at release, but as T2I models evolved, the absolute error between it and human judgment reached 17.7%, indicating the benchmark had long saturated. This means evaluation systems designed around old model shortcomings cannot capture the true capability boundaries of new models.
+
+![Two rows. Model A has shortcomings 1, 2 and 3, covered by a Harness that patches them. Model B keeps the same Harness, but shortcomings 1 to 3 are gone, shown dashed, so the Harness is now a limitation, while new shortcomings 4, 5 and 6 sit uncovered, found only in use.](fig-2.en.svg "A Harness built to patch one model’s shortcomings outlives them: on the next model it constrains abilities that no longer need patching, while that model’s own new shortcomings go unnoticed until they show up in use.")
 
 When new models improve reasoning ability, middleware optimized for reasoning may become counterproductive. After each major model update, Harness components require review and revision. This demands a **meta-level observation system** that not only assesses task completion but also identifies whether Harness itself has become a bottleneck.
 
@@ -131,11 +135,15 @@ Harness Engineering 是近年来兴起的一个新兴学科，指围绕 AI 模�
 
 Harness Engineering 不仅是"问什么"(prompt engineering)或"给什么上下文"(context engineering),而是整个操作环境——工具、权限、状态、测试、日志、重试、检查点和护栏。这与控制论中的反馈控制系统高度类似：通过持续监测输出偏差并调整系统参数来维持稳定性。
 
+![一个反馈回路。Harness 作为控制器作用于模型这个被控系统，模型给出产出。短板 benchmark 作为传感器测量产出，再反馈去调整 Harness。一个红色箭头表示新的模型版本从外部进入模型。](fig-1.zh.svg "Harness 工程就像围绕模型的反馈控制器；新的模型版本到来时，只有能测出其短板的 benchmark 才能告诉我们 Harness 该怎么改。")
+
 [OpenAI 的 Harness Engineering 实践](https://openai.com/index/harness-engineering/)展示了这一点：他们将代码库视为智能体的知识库,推送所有架构决策和规范到仓库中,并使用定制化 linter 和结构测试来强制执行严格的架构约束。然而,这套系统是为 Codex 特定版本设计的——当底层模型更新时,这些约束可能变成枷锁。
 
 **2. "短板补齐-短板失效"循环：模型演化的 Harness 悖论**
 
 你提出的"1-2-3 短板消失,4-5-6 短板出现"现象已有实证支持。GenEval 基准在发布时与人类判断高度一致,但随着 T2I 模型演进,其与人类判断的绝对误差达到 17.7%,表明基准早已饱和。这意味着围绕旧模型短板设计的评估体系,无法捕捉新模型的真实能力边界。
+
+![上下两行。模型 A 有短板 1、2、3，由一个 Harness 补上。模型 B 沿用同一个 Harness，但短板 1 到 3 已经消失，以虚线表示，于是 Harness 反而成了限制；新的短板 4、5、6 没有被覆盖，用时才发现。](fig-2.zh.svg "为补某个模型短板而建的 Harness 会比这些短板活得更久：到了下一个模型，它限制了已不需要弥补的能力，而新模型自己的短板要到使用中才暴露出来。")
 
 当新模型改进了推理能力时,针对推理优化的中间件可能变得适得其反。每次重大模型更新后都需要审查和更新 Harness 组件。这要求一套**元级别的观测系统**,不仅评估任务完成度,还要识别 Harness 本身是否成为瓶颈。
 
