@@ -29,6 +29,8 @@ So the actual game in this agent economic model is to engineer the correct level
 
 - **The two failure modes are symmetric.** Under-autonomy keeps humans as the throughput bottleneck (defeating the point of automation); over-autonomy shifts the bottleneck to verification and trust (defeating accountability). The "game" is locating the point between them — and critically, that point *moves* as model capability improves, so it is a dynamic equilibrium, not a fixed setting.
 
+![Schematic plot of human effort against agent autonomy. A blue manual-effort curve falls as autonomy grows, and a red verification-cost curve rises sharply. Where they cross, a shaded band marks the autonomy affordance, with a note that it shifts as models improve. At the left humans are the bottleneck; at the right verification and trust are.](fig-1.en.svg "More autonomy cuts manual effort but drives up the cost of verifying and trusting the output; the workable level lies between the two bottlenecks and moves as models improve (schematic).")
+
 - **Organizational readiness as a co-requisite.** The note insists the model requires "people who can operate based on this model" — implying that the human operators' skill in interpreting, spot-checking, and trusting agent output is itself part of the affordance. Autonomy is not purely a property of the agent but a joint property of agent + organization.
 
 **Open Questions**
@@ -62,6 +64,8 @@ So the actual game in this agent economic model is to engineer the correct level
 - **计算分配作为治理杠杆。** 增加更多计算加速执行自主权，但不会自动为验证端的分类账提供资金。隐含的说法是，验证能力必须随之扩展——否则组织会积累不可审计的自主输出。这与可扩展监督提案相连接，如辩论和递归奖励建模（[Irving等人，*通过辩论进行AI安全*](https://arxiv.org/abs/1805.00899)；[Leike等人，*通过奖励建模进行可扩展的代理对齐*](https://arxiv.org/abs/1811.07871)）。
 
 - **两种失败模式是对称的。** 自主权不足使人类成为吞吐量瓶颈（违背自动化的目的）；自主权过度将瓶颈转移到验证和信任（违背问责制）。"游戏"是定位它们之间的点——更关键的是，该点*随着*模型能力改进而*移动*，所以它是一个动态均衡，而非固定设置。
+
+![人的投入随智能体自主权变化的示意图。蓝色的手工投入曲线随自主权增加而下降，红色的验证成本曲线急剧上升。两条曲线相交处有一条阴影带，标为自主权承载能力，并注明它随模型能力提升而移动。左侧人成为吞吐量瓶颈，右侧验证和信任成为瓶颈。](fig-1.zh.svg "自主权越高，手工投入越少，但验证和信任产出的成本越高；可行的自主权水平位于两种瓶颈之间，并随模型能力提升而移动（示意图）。")
 
 - **组织准备就绪作为共同前提。** 该笔记坚持模型需要"能够基于此模型运作的人"——隐示人类操作员在解释、抽样检查和信任代理输出方面的技能本身是承载能力的一部分。自主权不纯粹是代理的属性，而是代理+组织的联合属性。
 
