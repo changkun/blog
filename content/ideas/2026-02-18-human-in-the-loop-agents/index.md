@@ -124,9 +124,15 @@ This sits at the intersection of HCI, AI safety governance, and distributed syst
 
 **Confirmation fatigue is a threat vector, not UX friction.** [Rippling classifies "Overwhelming HITL" as threat T10](https://www.rippling.com/blog/agentic-ai-security-guide), paralleling [SOC teams facing 4,484 daily alerts with 67% ignored](https://www.vectra.ai/research/2023-soc-survey). The [ironies of automation](https://arxiv.org/abs/2502.15212) show increased automation degrades competence on critical edge cases, exactly when oversight matters. Per-action approval is not a safety mechanism; it is a liability that creates conditions for high-stakes failures.
 
+![A single bar for a SOC team that receives 4,484 alerts a day. The red part, 67% of the bar, is labelled 67% ignored, because of false-positive fatigue; the remaining part is the rest.](fig-1.en.svg "A SOC team receives 4,484 alerts a day and ignores 67% of them because of false-positive fatigue, the same pressure that per-call approval puts on agent users. Source: Vectra 2023.")
+
 **Risk-proportional architectures converge on multi-tier filtering.** [Feng et al.'s autonomy levels](https://arxiv.org/abs/2506.12469) show L4 "Approver" agents carry similar risk to L5 fully autonomous ones, undermining blanket approval. Implementations from [Galileo](https://www.rungalileo.io/blog/human-in-the-loop-ai) to [OpenAI](https://openai.com/index/introducing-the-agents-sdk/) adopt five-layer defense: deterministic gates → metadata screening → AI reviewer → human approval (~10–15%) → audit. [COMPASS](https://arxiv.org/abs/2601.04686) shows LLMs fail 80–83% on denied-edge queries, proving oversight cannot rely on model compliance.
 
+![Five layers stacked from top to bottom with arrows between them: deterministic gates, at zero LLM cost; metadata screening; AI reviewer; human approval, highlighted in amber and receiving about 10 to 15% of calls; and audit, after the fact.](fig-2.en.svg "The five-layer defense passes each tool call through cheap automatic filters first, so a human sees only about 10–15% of calls, and an audit reviews everything afterward.")
+
 **Protocol-level standardization is the critical gap.** Middleware like [FastMCP](https://github.com/jlowin/fastmcp), [Preloop](https://preloop.com/), and [HumanLayer](https://humanlayer.dev/) work, but MCP's [lack of `approval/request` primitives](https://github.com/modelcontextprotocol/specification/issues/711) forces fragmentation. [Claude Code](https://github.com/anthropics/claude-code), [Cline](https://github.com/cline/cline), and every third-party proxy implement incompatible approval semantics. Without a standard negotiation protocol, interoperability is impossible.
+
+![Three clients on the left, each with its own approval scheme: Claude Code with allow, deny and ask arrays; Cline with auto-approve and a YOLO mode; third-party proxies with their own rules. All three send calls to MCP servers on the right. Below, a dashed red box reads approval/request: not in the MCP spec.](fig-3.en.svg "Each MCP client builds its own approval scheme because the protocol defines no approval/request primitive they could share.")
 
 **Open Questions**
 
@@ -253,9 +259,15 @@ CHI 2025（"信任人类-AI团队中的自主队友"）发现，代理因素（�
 
 **确认疲劳是威胁向量，非体验问题。** [Rippling将"压倒性HITL"列为威胁T10](https://www.rippling.com/blog/agentic-ai-security-guide)，类比[日均4,484告警、67%被忽略的SOC团队](https://www.vectra.ai/research/2023-soc-survey)。[自动化悖论文献](https://arxiv.org/abs/2502.15212)表明自动化程度提高反而削弱人在关键边界情况的能力——恰是监督最重要之时。逐项审批不是安全机制，而是为高风险失败创造条件的负担。
 
+![一根横条代表日均收到 4,484 个告警的 SOC 团队。红色部分占横条的 67%，标为 67% 被忽略，原因是误报疲劳；其余部分标为其余。](fig-1.zh.svg "SOC 团队日均收到 4,484 个告警，其中 67% 因误报疲劳被忽略；逐次审批给代理用户带来的是同样的压力。来源：Vectra 2023。")
+
 **风险比例架构趋同于多层过滤。** [Feng等人的自主权等级](https://arxiv.org/abs/2506.12469)表明L4"批准者"代理与L5完全自主代理风险相似，笼统审批价值存疑。从[Galileo](https://www.rungalileo.io/blog/human-in-the-loop-ai)到[OpenAI](https://openai.com/index/introducing-the-agents-sdk/)的行业实现采用五层防御：确定性门控→元数据筛选→AI审查→人工审批（约10–15%）→审计。[COMPASS](https://arxiv.org/abs/2601.04686)表明LLM在策略拒绝查询上失败率80–83%——监督不能仅靠模型合规。
 
+![五层自上而下排列，层间有箭头：确定性门控，零 LLM 成本；元数据筛选；AI 审查；人工审批，用琥珀色突出，约承担 10 到 15% 的调用；审计，事后审查。](fig-2.zh.svg "五层防御让每次工具调用先经过廉价的自动过滤，人只需审批约 10–15% 的调用，最后由审计在事后复查全部记录。")
+
 **协议级标准化是关键缺口。** [FastMCP](https://github.com/jlowin/fastmcp)、[Preloop](https://preloop.com/)、[HumanLayer](https://humanlayer.dev/)等中间件可用，但MCP[缺乏`approval/request`原语](https://github.com/modelcontextprotocol/specification/issues/711)导致生态碎片化。[Claude Code](https://github.com/anthropics/claude-code)、[Cline](https://github.com/cline/cline)及各第三方代理实现不兼容的审批语义。无标准协商协议则无互操作性。
+
+![左侧三个客户端各有一套审批方式：Claude Code 用 allow、deny、ask 数组；Cline 用自动批准加 YOLO 模式；第三方代理用各自的审批规则。三者都向右侧的 MCP 服务器发起调用。下方一个红色虚线框写着 approval/request，MCP 规范中没有。](fig-3.zh.svg "每个 MCP 客户端都自建一套审批方式，因为协议没有定义可以共用的 approval/request 原语。")
 
 **未解决问题**
 
