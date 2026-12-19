@@ -33,6 +33,8 @@ The note's claim is that frontier AI changes variables all three fields take as 
    - Amazon's Dynamo shopping cart is a direct parallel. Adding items needs no coordination, but checkout does ([same source](https://arxiv.org/abs/1901.01930)). In the note's terms, experimentation is shopping and merging to main is checkout.
    - CALM adds an option the note doesn't mention: **compensation instead of coordination** ("apologize" rather than prevent). For some shared states, a group could allow conflicting commits and repair them afterward, keeping coordination off the critical path.
 
+![Four green boxes, option A to D, are tried in parallel; this is marked monotonic, only adds, no coordination. Their arrows converge on a red box, choose what to keep, marked non-monotonic, needs coordination, and one arrow leads from it to a box, shared state with one version, such as a main branch, a budget or a law.](fig-1.en.svg "Trying options in parallel only adds results and needs no coordination, like adding items to a cart; committing one of them to a shared state that holds one version rejects the rest and needs agreement, like checkout.")
+
 2. **Attention as the bottleneck turns the "keep" step into an evaluation problem, and evaluation by models is biased.** The point that attention becomes scarcest echoes Herbert Simon's line that a wealth of information creates a poverty of attention (cited from memory, no link). If humans can't review every parallel result, they hand the selection step to model judges. Those judges are compromised by correlated errors: a judge model systematically overrates models less accurate than itself, especially models from the same provider or family ([Kim et al., Correlated Errors in LLMs](https://arxiv.org/abs/2506.07962)). So shifts 1 and 3 interact. The gate that decides what enters the single-version state may favor outputs that resemble the gatekeeper.
 
 3. **The fact that machines don't care which value wins is what separates them from human groups.** Once execution is cheap, people who are indifferent about the outcome are no longer the bottleneck. The bottleneck becomes the selection step, which is a preference-aggregation problem. Arrow-style impossibility results (Arrow, *Social Choice and Individual Values*, 1951, no link verified) apply exactly there. The keep-decision therefore inherits both distributed-systems problems (who commits, and when) and social-choice problems (by what rule).
@@ -44,11 +46,15 @@ The note's claim is that frontier AI changes variables all three fields take as 
    - In a simulated hiring market, firms ranking applicants with randomly chosen LLMs still screened out about **20%** of applicants from every job, even with 20 firms. With truly independent rankings that share falls toward zero, as (0.75)^n ([same source](https://arxiv.org/abs/2506.07962)).
    - Correlated *human* judgment shows the same pattern. In Doshi & Hauser's experiment, access to GPT-4 story ideas made individual stories more creative but made the stories more similar to each other. The authors call this a social dilemma: each person is better off, but the group produces a narrower range of new content ([Doshi & Hauser, Science Advances 2024](https://www.science.org/doi/10.1126/sciadv.adn5290)).
 
+![A plot of the share of applicants screened out by every firm against the number of firms, from 1 to 20. A blue curve for independent rankings, (0.75) to the power n, falls from 75% toward zero; a red point at 20 firms marks about 20% for rankings by randomly chosen LLMs.](fig-2.en.svg "With independent rankings the share of applicants every firm rejects shrinks as (0.75)ⁿ, but firms ranking with randomly chosen LLMs still screen out about 20% of applicants from every job at 20 firms. Source: Kim et al.")
+
 6. **Even a more accurate shared model can make group outcomes worse.** Kleinberg & Raghavan prove a Braess-paradox result. When every decision-maker adopts the same algorithm, even one more accurate than each would manage alone, overall decision quality can fall under normal conditions, with no external shock needed ([Algorithmic monoculture and social welfare, PNAS 2021](https://www.pnas.org/doi/10.1073/pnas.2018340118)). They add that the harm "might be difficult to notice … even while [it is] occurring." That is a warning for groups that feel aligned simply because everyone used the same model.
 
 7. **There is a counterargument: diversity is not a free win.** Kim et al. found that firms using the *latest* LLMs, the most accurate and also more correlated with each other, achieved the best firm welfare, better than firms picking random LLMs. Individual accuracy and diversity compete with each other ([Kim et al.](https://arxiv.org/abs/2506.07962), building on Raghavan 2024). Designed-in diversity has to be weighed against accuracy, not maximized.
 
 8. **"Form your own judgment before you consult a model" has experimental support.** In Lorenz et al., even mild social influence (just seeing the average of other people's estimates) reduced group diversity without improving collective accuracy. It also moved the true answer toward the edges of the group's range of estimates and **raised individual confidence** ([Lorenz et al., PNAS 2011](https://www.pnas.org/doi/10.1073/pnas.1008636108)). Their framework uses Page's diversity prediction theorem: collective error equals average individual error minus group diversity. Under that identity, a shared model that reduces diversity raises collective error unless individual errors fall by more. The note's prescription matches the study's control condition: collect independent estimates first, then share.
+
+![A schematic of two bars of the same height, each the average individual error, split into diversity on top and collective error below. With own judgment first the diversity part is large and the collective error small; with one shared model the diversity part is thin and the collective error large.](fig-3.en.svg "Collective error equals average individual error minus diversity, so a shared model that narrows the spread of judgments raises collective error unless individual errors fall by more.")
 
 **Open Questions**
 
@@ -85,6 +91,8 @@ The note's claim is that frontier AI changes variables all three fields take as 
    - Amazon 的 Dynamo 购物车是一个直接的类比：添加商品无需协调，但结账需要。用本文的术语说，实验相当于购物，合并到主分支相当于结账（[同一来源](https://arxiv.org/abs/1901.01930)）。
    - CALM 还提供了本文未提及的另一选项：**以补偿代替协调**（事后"道歉"，而非事先阻止）。对于某些共享状态，群体可以允许冲突的提交，事后再加以修复，从而使协调不必位于关键路径上。
 
+![四个绿色方框，选项 A 到 D，并行尝试，标注为单调：只增加信息，无需协调。它们的箭头汇入一个红色方框，决定保留什么，标注为非单调：需要协调；再由一个箭头通向只能容纳一个版本的共享状态，例如主分支、预算或法律。](fig-1.zh.svg "并行尝试选项只会增加结果，无需协调，好比往购物车里添加商品；把其中一个提交进只能容纳一个版本的共享状态，就要拒绝其余版本，需要协调，好比结账。")
+
 2. **注意力作为瓶颈，使"保留"这一步变成评估问题，而模型所做的评估存在偏差。** 注意力成为最稀缺资源的观点，呼应了赫伯特·西蒙的论断：信息的富足造成了注意力的贫乏（系凭记忆引用，未附链接）。如果人类无法审查每一个并行结果，他们就会把筛选步骤交给模型裁判。而这些裁判受到相关误差的影响：裁判模型会系统性地高估准确率低于自身的模型，尤其是来自同一提供商或同一系列的模型（[Kim et al., Correlated Errors in LLMs](https://arxiv.org/abs/2506.07962)）。因此，第 1 项与第 3 项转变相互作用。决定哪些内容进入单一版本状态的把关机制，可能会偏袒与把关者相似的输出。
 
 3. **机器不关心哪个值胜出，这一点正是它们与人类群体的区别所在。** 一旦执行变得廉价，对结果漠不关心的人便不再是瓶颈。瓶颈转而成为筛选步骤，而这是一个偏好汇总问题。阿罗式的不可能性结果（Arrow, *Social Choice and Individual Values*, 1951，未核实链接）恰好适用于此。因此，保留决策既继承了分布式系统的问题（谁来提交、何时提交），也继承了社会选择的问题（依据什么规则）。
@@ -96,11 +104,15 @@ The note's claim is that frontier AI changes variables all three fields take as 
    - 在一个模拟的招聘市场中，即使有 20 家企业，使用随机选取的大语言模型对求职者进行排序的企业，仍然在每个岗位上淘汰了约 **20%** 的求职者。若排序真正独立，这一比例会以 (0.75)^n 的速度趋近于零（[同一来源](https://arxiv.org/abs/2506.07962)）。
    - 相关的*人类*判断也呈现出相同的模式。在 Doshi & Hauser 的实验中，获得 GPT-4 故事创意的人，其个人故事更具创造性，但故事之间也更加相似。作者将此称为社会困境：每个人的处境都更好，但群体产出的新内容范围却更窄（[Doshi & Hauser, Science Advances 2024](https://www.science.org/doi/10.1126/sciadv.adn5290)）。
 
+![被所有企业淘汰的求职者比例随企业数量（1 到 20）变化的图。蓝色曲线表示真正独立的排序，即 0.75 的 n 次方，从 75% 降向零；在 20 家企业处，一个红点标出随机选取的大语言模型所做的排序约为 20%。](fig-2.zh.svg "排序真正独立时，被所有企业淘汰的求职者比例按 (0.75)ⁿ 缩小；而用随机选取的大语言模型排序的企业，即使有 20 家，仍在每个岗位上淘汰约 20% 的求职者。来源：Kim et al.")
+
 6. **即使是更准确的共享模型，也可能使群体结果变差。** Kleinberg 与 Raghavan 证明了一个类似 Braess 悖论的结果。当每个决策者都采用同一算法时，即使该算法比每个人单独所能达到的准确率都高，在正常条件下，整体决策质量仍可能下降，无需任何外部冲击（[Algorithmic monoculture and social welfare, PNAS 2021](https://www.pnas.org/doi/10.1073/pnas.2018340118)）。他们还补充说，这种损害"可能很难被察觉……即使它正在发生"。这对那些仅因为大家使用同一模型而感到意见一致的群体，是一个警示。
 
 7. **也有一种反方观点：多样性并非免费的收益。** Kim et al. 发现，使用*最新*大语言模型的企业（这些模型最准确，但彼此之间的相关性也更高）取得了最好的企业福利，优于随机选择大语言模型的企业。个体准确性与多样性之间存在相互竞争（[Kim et al.](https://arxiv.org/abs/2506.07962)，建立在 Raghavan 2024 的基础上）。人为设计的多样性必须与准确性加以权衡，而不能一味最大化。
 
 8. **"在咨询模型之前先形成自己的判断"有实验支持。** 在 Lorenz 等人的研究中，即使是轻微的社会影响（仅仅看到他人估计的平均值），也会降低群体多样性，同时并未提高集体准确性。它还使真实答案更靠近群体估计范围的边缘，并**提高了个人信心**（[Lorenz et al., PNAS 2011](https://www.pnas.org/doi/10.1073/pnas.1008636108)）。他们的框架采用了佩奇的多样性预测定理：集体误差等于个体平均误差减去群体多样性。依据这一恒等式，一个降低多样性的共享模型会提高集体误差，除非个体误差的下降幅度更大。本文的建议与该研究的对照条件相吻合：先收集独立的估计，然后再分享。
+
+![示意图：两根同样高的柱子，高度都是个体平均误差，上段为群体多样性，下段为集体误差。先形成自己的判断时，多样性一段长，集体误差小；共用同一个模型时，多样性一段很薄，集体误差大。](fig-3.zh.svg "集体误差等于个体平均误差减去群体多样性；一个让判断趋同的共享模型会提高集体误差，除非个体误差下降得更多。")
 
 **开放问题**
 
