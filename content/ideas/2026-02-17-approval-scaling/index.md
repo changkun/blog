@@ -25,9 +25,13 @@ Human-in-the-loop (HITL) approval for agentic systems addresses a fundamental te
 
 **Hierarchical approval boundaries**: Rather than uniform gating, systems could implement *trust tiers* based on reversibility and blast radius. [Anthropic's Constitutional AI work](https://www.anthropic.com/index/constitutional-ai-harmlessness-from-ai-feedback) suggests learned policies can classify actions by consequence severity. Read operations and idempotent writes might auto-approve, while irreversible operations (deletions, external API calls) trigger review. This mirrors [capability-based security](https://en.wikipedia.org/wiki/Capability-based_security) patterns where permissions are granular rather than binary.
 
+![An agent action is sorted by reversibility and blast radius into two tiers. Reads and idempotent writes lead to auto-approved; irreversible actions such as deletions or external API calls lead to human review.](fig-1.en.svg "Trust tiers send only the irreversible actions to a person, so approvals stay rare enough to be read with care.")
+
 **Semantic compression for review**: The 10k-line diff problem isn't unique to agents—code review research tackles this via [change impact analysis](https://ieeexplore.ieee.org/document/8952463). Agents could pre-compute *intent summaries* using formal specifications or property-based testing. Instead of reviewing raw diffs, humans approve high-level invariants ("maintains API compatibility," "preserves data integrity"). [Microsoft's Copilot Workspace](https://githubnext.com/projects/copilot-workspace) experiments with this by generating editable task plans before execution.
 
 **Auditable sandboxing with rollback**: Non-determinism makes pre-approval contracts fragile, but post-hoc auditing with cheap rollback changes the calculus. Systems like [Deno's permission model](https://docs.deno.com/runtime/fundamentals/security/) prove that runtime permission prompts can work when paired with clear scope boundaries. For agents, execution in isolated environments with [speculative checkpointing](https://dl.acm.org/doi/10.1145/3385412.3386030) lets humans review *outcomes* rather than *intentions*, then commit or revert atomically.
+
+![A loop of boxes: checkpoint, then agent runs in a sandbox, then human reviews the outcome. From the review, one arrow leads to commit and another to revert, which rolls back to the checkpoint.](fig-2.en.svg "With an isolated sandbox and cheap rollback, a person approves what the agent actually did and can undo it as one unit, instead of approving a plan that may not match the run.")
 
 **Open Questions**
 
@@ -56,9 +60,13 @@ Human-in-the-loop (HITL) approval for agentic systems addresses a fundamental te
 
 **分层批准边界**：与其采用统一的门控，系统可以基于可逆性和影响范围实现*信任层级*。[Anthropic的宪法AI工作](https://www.anthropic.com/index/constitutional-ai-harmlessness-from-ai-feedback)表明，学习策略可以按后果严重程度对操作进行分类。读取操作和幂等写入可能会自动批准，而不可逆操作（删除、外部API调用）会触发审查。这反映了[基于能力的安全](https://en.wikipedia.org/wiki/Capability-based_security)模式，其中权限是精细化而非二进制的。
 
+![agent 的操作按可逆性和影响范围分成两层。读取和幂等写入通向自动批准；删除、外部 API 调用这类不可逆操作通向人工审查。](fig-1.zh.svg "信任层级只把不可逆的操作交给人，批准请求少了，人才会认真去看每一次。")
+
 **用于审查的语义压缩**：万行代码差异问题不仅限于代理——代码审查研究通过[变更影响分析](https://ieeexplore.ieee.org/document/8952463)来解决这个问题。代理可以使用形式化规范或基于属性的测试预先计算*意图摘要*。与其审查原始差异，人类可以批准高级不变量（"维护API兼容性"、"保留数据完整性"）。[微软的Copilot工作区](https://githubnext.com/projects/copilot-workspace)通过在执行前生成可编辑的任务计划来尝试这种方法。
 
 **具有回滚功能的可审计沙箱**：非确定性使得预批准合同变得脆弱，但带有廉价回滚的事后审计改变了成本效益计算。[Deno的权限模型](https://docs.deno.com/runtime/fundamentals/security/)等系统证明，当与清晰的作用域边界配对时，运行时权限提示可以有效。对于代理，在隔离环境中执行并结合[推测性检查点](https://dl.acm.org/doi/10.1145/3385412.3386030)让人类审查*结果*而非*意图*，然后原子性地提交或回滚。
+
+![一组方框构成的循环：检查点，接着 agent 在沙箱中执行，再由人类审查结果。审查之后一条箭头通向提交，另一条通向回滚，回滚回到检查点。](fig-2.zh.svg "有了隔离的沙箱和廉价的回滚，人批准的是 agent 实际做了什么，并且可以整体撤销，而不必事先批准一份未必与执行一致的计划。")
 
 **开放问题**
 
