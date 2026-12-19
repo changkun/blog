@@ -95,6 +95,8 @@ This piece captures a structural shift in tech labor markets circa 2024–2025, 
 
 **The K-curve is a compounding divergence problem.** Unlike previous tech cycles where skills depreciated gradually, [generative AI tools create exponential productivity gaps](https://www.nber.org/papers/w31161) between early adopters and laggards. Research from MIT and Stanford shows consultants using GPT-4 completed tasks 25% faster with 40% higher quality—but the variance *between* users widened over time. Those developing "judgment about AI outputs" compound that advantage quarterly; those executing manually fall behind non-linearly. The piece's insight about research startups outrunning labs 50× their size reflects [Coase's theory of firm boundaries](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1468-0335.1937.tb00002.x) inverting: coordination costs collapsed faster than resource advantages matter.
 
+![A schematic K-shaped plot of career value over time. One line rises gently to a point marked the shift, then splits: a green upper arm, judgment, moved early, curves steeply up, while a dashed gray lower arm, execution, still weighing, drifts down. A red double arrow between the arms marks the gap that compounds.](fig-1.en.svg "After the shift from execution to judgment, careers split like the arms of a K: those who moved early compound their advantage while those still weighing fall further behind; schematic.")
+
 **Academia's compute gap is a resource curse in reverse.** The observation about weekend experiments versus semester timelines maps onto [Brown et al.'s analysis](https://arxiv.org/abs/2204.05862) of compute inequality in AI research. Universities can't compete on infrastructure, but the piece misses that top labs are [increasingly restricting publication](https://www.science.org/doi/10.1126/science.adk3489) to protect competitive moats—academic freedom still trades at a premium for reproducible, open work. The real cost: PhD students now optimize for "access to compute" over "intellectual community," potentially sacrificing the collaborative serendipity that historically generated breakthrough ideas.
 
 **Open Questions**
@@ -194,6 +196,8 @@ Prime Intellect、SSI、Humans&——10-30人进行真正的前沿研究，与�
 **关键洞见**
 
 **K形曲线是一个复合性分化问题。** 与以往科技周期中技能逐步贬值不同，[生成式人工智能工具在早期采用者和落后者之间创造了指数级的生产力差距](https://www.nber.org/papers/w31161)。麻省理工学院和斯坦福大学的研究表明，使用GPT-4的顾问完成任务的速度快25%，质量高40%——但用户*之间*的差异随时间扩大。那些开发出"关于人工智能输出判断力"的人每季度都在复合优势；那些手动执行的人落后的速度是非线性的。这篇文章关于研究初创企业超越其规模50倍实验室的观点反映了[科斯的企业边界理论](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1468-0335.1937.tb00002.x)的反转：协调成本的下降速度比资源优势重要得多。
+
+![一张职业价值随时间变化的 K 形示意图。一条线缓缓上升到标为转变的点，然后分叉：绿色的上臂代表判断力、早早转身，陡然上扬；灰色虚线的下臂代表执行力、还在权衡，缓缓下滑。两臂之间的红色双向箭头标出不断复合的分化。](fig-1.zh.svg "从执行力转向判断力之后，职业像 K 的两臂一样分开：早早转身的人优势不断复合，还在权衡的人越落越远；示意图。")
 
 **学术界的计算能力差距是反向的资源诅咒。** 关于周末实验对比学期时间表的观察映射到[Brown等人对人工智能研究中计算不平等的分析](https://arxiv.org/abs/2204.05862)。大学无法在基础设施上竞争，但这篇文章没有注意到顶级实验室[越来越限制出版](https://www.science.org/doi/10.1126/science.adk3489)以保护竞争优势——学术自由仍然对可复现的开放工作享有溢价。真正的代价：博士生现在为"获取计算能力"而不是"知识社群"进行优化，可能牺牲了历史上产生突破性想法的协作意外收获。
 
