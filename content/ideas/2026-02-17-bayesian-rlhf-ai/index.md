@@ -24,6 +24,8 @@ This collection spans foundational epistemology, modern alignment techniques, an
 
 **Epistemological foundations matter for alignment.** The Chinese work on [Bayesian methods and scientific rationality](https://book.douban.com/subject/4472081/) revisits Hume's problem of induction—how we justify inferring general principles from finite observations. This isn't purely academic: RLHF implicitly makes Bayesian updates about human preferences from limited feedback. [Nathan Lambert's RLHF book](https://rlhfbook.com/) describes how post-training uses reward models trained on human comparisons to steer base models, but rarely interrogates the epistemological validity of learning "values" from sparse signals. The gap matters: if we can't justify ordinary induction, justifying value alignment from few-shot preference data becomes even more precarious.
 
+![Two parallel rows of three boxes linked by arrows. The top row shows Bayesian inference (prior, evidence, posterior), and the bottom row shows RLHF (base model, human preference comparisons through a reward model, aligned model), with dashed lines pairing each step.](fig-1.en.svg "RLHF can be read as a Bayesian update: a pretrained model plays the prior, sparse human comparisons play the evidence, and the aligned model plays the posterior.")
+
 **From-scratch implementations reveal architectural commitments.** [Raschka's LLM book](https://www.manning.com/books/build-a-large-language-model-from-scratch) and its [reasoning model companion](https://www.manning.com/books/build-a-reasoning-model-from-scratch) emphasize implementing attention mechanisms and transformers without abstraction layers. This pedagogical approach exposes design choices often hidden in frameworks: why scaled dot-product attention, why layer normalization placement matters, how positional encodings shape what's learnable. Understanding these details illuminates why certain alignment interventions (like RLHF fine-tuning) work—they exploit specific inductive biases already present in the architecture.
 
 **Open Questions**
@@ -50,6 +52,8 @@ Can we formalize RLHF's relationship to Bayesian belief updating in a way that m
 **关键见解**
 
 **认识论基础对对齐很重要。** 中文关于[贝叶斯方法和科学理性的著作](https://book.douban.com/subject/4472081/)重新审视了休谟的归纳问题——我们如何从有限的观察中证明推断一般原则的合理性。这不是纯学术问题：RLHF隐含地从有限反馈中对人类偏好进行贝叶斯更新。[Nathan Lambert的RLHF书籍](https://rlhfbook.com/)描述了训练后如何使用基于人类比较训练的奖励模型来引导基础模型，但很少质疑从稀疏信号学习"价值观"的认识论有效性。这个差距很重要：如果我们无法证明普通归纳的合理性，那么从少量偏好数据中证明价值对齐的合理性就变得更加危险。
+
+![两排平行的三个方框，由箭头相连。上排表示贝叶斯推断（先验、证据、后验），下排表示 RLHF（基础模型、经奖励模型的人类偏好比较、对齐模型），虚线将各步骤一一对应。](fig-1.zh.svg "RLHF 可以理解为一次贝叶斯更新：预训练模型充当先验，稀疏的人类比较充当证据，对齐后的模型充当后验。")
 
 **从零开始的实现揭示了架构承诺。** [Raschka的大语言模型书籍](https://www.manning.com/books/build-a-large-language-model-from-scratch)及其[推理模型伴读书](https://www.manning.com/books/build-a-reasoning-model-from-scratch)强调在没有抽象层的情况下实现注意力机制和Transformer。这种教学方法暴露了通常隐藏在框架中的设计选择：为什么使用缩放点积注意力、为什么层归一化的位置很重要、位置编码如何塑造可学习的内容。理解这些细节阐明了为什么某些对齐干预（如RLHF微调）有效——它们利用了架构中已经存在的特定归纳偏差。
 
