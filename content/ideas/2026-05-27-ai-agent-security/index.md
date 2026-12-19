@@ -63,6 +63,8 @@ Thaler and Sunstein's complementary point is precise: "people are most likely to
 
 In 2001, a 401(k) plan at a mid-sized U.S. company flipped one setting — the default for new hires went from "opt in to save for retirement" to "opt out if you don't want to." Nothing else changed: same plan, same match, same paperwork. Participation jumped from around 37% to over 85% in the first three months.
 
+![Bar chart of participation in a 401(k) retirement plan: 37% when the default was to opt in, 85% when the default was to opt out.](fig-1.en.svg "Flipping one default in a 401(k) plan, from opting in to opting out, raised participation from 37% to 85%. Source: Thaler & Sunstein, Nudge, 2008.")
+
 The deeper implication for AI products: Nudge theory is "libertarian" because no option is removed — the user remains free to choose anything. It is "paternalistic" because the designer explicitly picks which option they believe is in the user's interest and tilts the choice architecture toward it. Every default in an AI agent product is therefore a **value judgment** embedded in code. The question of who has the authority to make that judgment — platform, enterprise operator, or end user — is not a technical question.
 
 #### 4. The Anthropic Attack: Why "Least Action by Default" Became Urgent
@@ -96,6 +98,8 @@ ATF uses human role titles — Intern through Principal — deliberately. The fr
 This aligns with emerging decentralized approaches: the ERC-8004 Trustless Agents Protocol proposes trust models that are "pluggable and tiered, with security proportional to value at risk — from low-stake tasks like ordering pizza to high-stake tasks like medical diagnosis." Developers can choose from reputation-based systems, stake-secured inference validation, or attestations for agents running in trusted execution environments.
 
 The note's key orthogonality claim — that **risk tier** (how heavy is this action) and **progressive autonomy** (how much has this agent been trusted here) are independent axes that can be stacked — is not yet addressed in any published framework as a combined model. This is the genuinely novel contribution.
+
+![A plane with how heavy the action is on the horizontal axis, from routine to irreversible, and how much the agent is trusted here on the vertical axis, from low to high. A staircase boundary moves right as trust grows: to its left the agent acts on its own, to its right it asks for confirmation. A dashed vertical line, the static default, makes the same cut at every level of trust.](fig-2.en.svg "Stacking risk tiers with earned trust lets the line between acting alone and asking for confirmation move toward heavier actions as an agent is trusted more, a growth path a static default cannot give.")
 
 #### 8. The Responsibility Vacuum Is Not Hypothetical
 
@@ -175,6 +179,8 @@ Thaler 和 Sunstein 的补充观点很精确："人们在面对困难、复杂�
 
 2001 年，一家中型美国公司的 401(k) 计划改变了一项设置 — 新员工的默认从"选择加入退休储蓄"变为"如果不想储蓄则选择退出"。其他一切都没变：相同的计划、相同的配额、相同的文书工作。前三个月内参与率从约 37% 跃升到超过 85%。
 
+![401(k) 退休计划参与率的条形图：默认选择加入时为 37%，默认选择退出时为 85%。](fig-1.zh.svg "401(k) 计划只改了一个默认值，从选择加入变为选择退出，参与率就从 37% 升到 85%。来源：Thaler & Sunstein,《助推》, 2008。")
+
 对 AI 产品的深层含义：助推理论是"自由主义的"，因为没有选项被移除 — 用户仍自由选择任何内容。它是"家长式的"，因为设计者明确选择了他们认为符合用户利益的选项，并将选择框架朝向它倾斜。AI 代理产品中的每一个默认值因此都是**嵌入在代码中的价值判断**。谁有权力做出这一判断 — 平台、企业运营者还是最终用户 — 不是技术问题。
 
 #### 4. Anthropic 攻击：为什么"最少行动默认值"变得紧迫
@@ -208,6 +214,8 @@ ATF 有意使用人类角色标题 — 从实习生到主管。该框架将 AI �
 这与新兴的去中心化方法一致：ERC-8004 无信任代理协议提议了"可插拔和分层的信任模型，安全性与风险价值成比例 — 从订披萨这类低风险任务到医学诊断这类高风险任务。"开发者可从基于声誉的系统、质押担保的推理验证或运行在可信执行环境中的代理的证明中选择。
 
 该文的关键正交性声称 — **风险层级**（这个行为有多重）和**渐进自主性**（这个代理在这里被信任了多少）是可以堆叠的独立轴 — 在任何已发布的框架中都尚未作为综合模型被解决。这是真正的新颖贡献。
+
+![一个平面，横轴为这个行为有多重，从日常到不可逆转；纵轴为这个代理在这里被信任了多少，从低到高。一条阶梯状的边界随信任升高向右移：左边代理自主行动，右边需要确认。一条竖直虚线代表静态默认值，在每个信任水平上都切在同一处。](fig-2.zh.svg "把风险层级和赢得的信任叠加起来，“自主行动”与“需要确认”之间的界线会随着代理获得更多信任而移向更重的行为，这是静态默认值给不了的成长路径。")
 
 #### 8. 责任真空不是假设
 
