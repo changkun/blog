@@ -30,6 +30,8 @@ The paper's title is *Escaping the tyranny of timeouts in consensus* ([Tennage, 
 - **When the leader fails**: the underlying core is a randomized asynchronous consensus protocol that "allows multiple proposers to propose at the same time without destructive interference." Under DoS attacks, misconfiguration, or a slow leader, the system stays live, with a median WAN latency under 380 ms.
 - **A short hedging delay replaces a conservative timeout**: instead of waiting until it is "confirmed that the leader is dead," a proposer waits only briefly before proposing in parallel. This caps redundant work and avoids the risk of "a false timeout triggering an expensive leader change."
 
+![Two columns of steps running down a time axis. Raft and Multi-Paxos: leader commits, leader fails, a long dashed wait for timeout during which the system stalls, elect a new leader, commits resume. QuePaxa: leader commits, leader fails, a short hedging delay, other proposers propose in parallel, commits continue, finishing well before the left column.](fig-1.en.svg "When a leader fails, leader-based protocols stall until a timeout fires and a new leader is elected; QuePaxa waits only a short hedging delay before other proposers go ahead in parallel.")
+
 In an organization, the leader does not have to be abolished. What should be abolished is the dependency where "nobody dares to act without the leader's approval." The leader becomes a fast lane, not the only lane. This is more pragmatic than a "leaderless organization," and closer to what you described: not letting the existence of a leader create a bottleneck.
 
 **2. The leader is not appointed but selected through "online learning"**
@@ -42,6 +44,8 @@ QuePaxa's randomized core derives from the same team's earlier Que Sera Consensu
 - Each node uses a **private random number** to assign its proposal a priority, then broadcasts in two rounds, and finally **adopts the highest-priority history it has seen, even if it is not its own**. The paper compares this to Bitcoin's longest-chain rule, with "highest priority" in place of "longest chain."
 - No leader election, view change, or common random coin is needed. The core pseudocode is 13 lines, plus under 30 lines of TLA+ and 37 lines of Erlang.
 - Each round commits with probability at least t_b/n − p_t. When n ≥ 3f, the success probability per round is at least 1/3, so consensus is reached in an expected 3 rounds. With TLCF, where n = 2f+1, the success probability is at least 1/2.
+
+![Three nodes, A, B and C, each start with their own proposal and a private random priority: low, high and mid. After two rounds of broadcast, all three nodes hold proposal B, the one with the highest priority.](fig-2.en.svg "In Que Sera Consensus each node gives its proposal a private random priority, and after two broadcast rounds every node adopts the highest-priority proposal it has seen, even when it is someone else’s.")
 
 This offers two lessons for your question:
 - **Cooperation depends on "being willing to give up your own proposal."** QSC's safety comes from all nodes unconditionally adopting the highest-priority history. If organizational members do not accept "this time it isn't mine," the mechanism fails.
@@ -113,6 +117,8 @@ QuePaxa 是一个很有意思的想法，它能让大量可能彼此冲突的想
 - **leader 出问题时**：底层是一个随机化的异步共识核心，"允许多个提案者同时提案，而不会相互破坏（without destructive interference）"。在 DoS 攻击、配置错误、leader 变慢等情况下，系统始终保持 live，WAN 中位延迟低于 380ms。
 - **用短的 hedging delay 代替保守的超时**：别人不用等到"确认 leader 死了"才行动，只需稍等片刻就可以并行提案。这样冗余工作有上限，也没有"误判超时引发昂贵换届"的风险。
 
+![沿时间轴向下排列的两列步骤。Raft、Multi-Paxos：leader 提交，leader 出问题，一段很长的虚线框表示等待超时、系统停下来，然后重新选 leader，恢复提交。QuePaxa：leader 提交，leader 出问题，短暂的 hedging delay，多个提案者同时提案，继续提交，比左列早得多结束。](fig-1.zh.svg "leader 出问题时，依赖 leader 的协议要等超时触发、重新选出 leader 才能继续；QuePaxa 只稍等一个短暂的 hedging delay，其他提案者就并行推进。")
+
 换到组织里，leader 不必取消。真正要取消的是"leader 不点头就没人敢动"的依赖关系：leader 是一条快速通道，而不是唯一通道。这比"无 leader 组织"更务实，也更接近你说的"不因 leader 存在而导致瓶颈"。
 
 **2. leader 不是任命的，是"在线学习"选出来的**
@@ -125,6 +131,8 @@ QuePaxa 的随机化核心源于同一团队更早的 Que Sera Consensus（QSC�
 - 每个节点用**私有随机数**给自己的提案定一个优先级，然后两轮广播，最后**采纳见到的优先级最高的历史**，哪怕那不是自己的。论文把这比作 Bitcoin 的最长链规则，只是换成了"最高优先级"规则。
 - 不需要 leader 选举、view change 或公共随机币。核心伪代码 13 行，加上 TLC 不到 30 行，Erlang 实现 37 行。
 - 每轮至少有 t_b/n − p_t 的概率提交。n ≥ 3f 时每轮成功概率不低于 1/3，期望 3 轮达成一次共识；用 TLCF 时 n = 2f+1，成功概率不低于 1/2。
+
+![三个节点 A、B、C 各自带着自己的提案和一个私有随机优先级：低、高、中。经过两轮广播后，三个节点都持有提案 B，也就是优先级最高的那个。](fig-2.zh.svg "在 Que Sera Consensus 中，每个节点给自己的提案定一个私有随机优先级，两轮广播之后，所有节点都采纳见到的优先级最高的提案，哪怕那是别人的。")
 
 这对你的问题有两点启示：
 - **合作的前提是"愿意丢弃自己的提案"**。QSC 的安全性来自所有节点无条件采纳最高优先级的历史。组织成员如果不接受"这次不是我的"，机制就会失效。
