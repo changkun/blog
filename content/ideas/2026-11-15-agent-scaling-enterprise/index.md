@@ -29,6 +29,8 @@ For Agents, the corresponding bottleneck is the orchestrator's context window. A
 Ashby's Law of Requisite Variety states that the degree to which a regulator can reduce the variety of outcomes depends on its own variety, in the sense that "only variety can destroy variety." Ashby himself pointed out the implications for management: an individual's capacity to process information is limited, and beyond that limit, what decides matters is how the individuals are organized. His original words were: "the limitation which holds over a team of n men may be much higher, perhaps n times as high... the team must be efficiently organized" ([Wikipedia, Variety (cybernetics)](https://en.wikipedia.org/wiki/Variety_(cybernetics))).
 Stafford Beer developed this law into the Viable System Model in management cybernetics. Its algedonic alert mechanism allows small but critical signals to bypass the hierarchy and be reported directly upward. His example was a feverish patient in a hospital ward: if you look only at average body temperature, this signal gets averaged away (ibid.). The CEO managing "things he doesn't know about" relies not on more attention but on well-designed "variety attenuators" and "amplifiers": standardized processes filter out noise, and exception channels carry critical signals upward.
 
+![A hierarchy: a leader or orchestrator at the top, middle layers below, and a row of units at the bottom, some of them dashed as out of sight. A gray arrow carries routine reports up from the middle layers, filtered by standard process. A red dashed path runs from an unseen unit around the side straight to the top: a critical signal that bypasses the hierarchy.](fig-1.en.svg "A leader steers what they cannot see through two channels: standard processes filter routine reports on the way up, and an exception channel carries critical signals straight to the top.")
+
 **3. Agent systems are already replaying the early management mistakes of companies**
 Anthropic reported several early failures: generating 50 subagents for a simple query, endlessly searching for sources that did not exist, and agents interfering with one another through excessive updates. When delegation instructions were too vague, subagents duplicated work or left gaps. One example was "research the semiconductor shortage": one subagent investigated the 2021 automotive chip crisis, while two others duplicated research on the 2025 supply chain. Their solutions closely resemble a management handbook: each subagent needs an objective, an output format, tool guidance, and clear task boundaries; resource allocation is tiered by complexity, with simple queries using 1 agent and 3–10 tool calls, and complex research using more than 10 subagents ([Anthropic](https://www.anthropic.com/engineering/multi-agent-research-system)).
 
@@ -47,6 +49,9 @@ However, there is counter-evidence to note. Sigg studied three German divisions 
 - **Different cost structures**: A multi-agent system consumes roughly 15 times as many tokens as ordinary chat, and a single agent about 4 times. On BrowseComp, token usage alone explains 80% of the variance in performance ([Anthropic](https://www.anthropic.com/engineering/multi-agent-research-system)). The main cost of company expansion is coordination, whereas Agent expansion is largely about directly "buying compute."
 - **Task parallelizability determines whether an organization is worthwhile**: For most coding tasks, fewer parts can truly be parallelized than in research tasks, and LLMs are currently poor at real-time coordination and delegation (ibid.). This is the same logic as "not every business suits a divisional structure."
 - **Absence of individual motives**: Agents lack the ambition and rivalry of German generals. The "violating role specifications" failure mode (FM-1.2, 1.5%) that MAST observed occurs far less often than "repeating steps" (FM-1.3, 15.7%) and "not knowing the task is complete" (FM-1.5, 12.4%) ([Cemri et al.](https://arxiv.org/abs/2503.13657)). The main ailments of Agent organizations look more like bureaucratic idling than political struggle.
+
+![Horizontal bar chart of three failure modes observed by MAST: repeating steps (FM-1.3) 15.7%, not knowing the task is complete (FM-1.5) 12.4%, and violating role specifications (FM-1.2) 1.5%.](fig-2.en.svg "Agent teams fail far more often by repeating steps or not knowing they are done than by overstepping their roles. Source: Cemri et al., Why Do Multi-Agent LLM Systems Fail?")
+
 - **Replicable and replayable**: Human organizations cannot be rolled back, whereas Agent organizations can replay traces and run A/B tests. "Organizational experiments," which are very hard in management science, become inexpensive here. In addition, Conway's law (system structure mirrors the communication structure of the organization that designed it) may work in reverse: your agent topology may replicate your own team's communication patterns. This point has no verified source and is offered as a hypothesis to be tested.
 
 ---
@@ -83,6 +88,8 @@ However, there is counter-evidence to note. Sigg studied three German divisions 
 Ashby 的必要多样性定律（Law of Requisite Variety）说，调节者能把结果的多样性压到多低，取决于它自身的多样性，即"only variety can destroy variety"。Ashby 自己就指出了这对管理的含义：个人处理信息的能力有限，超过这个限度，起决定作用的是个体之间的组织方式。原话是："the limitation which holds over a team of n men may be much higher, perhaps n times as high... the team must be efficiently organized"（[Wikipedia, Variety (cybernetics)](https://en.wikipedia.org/wiki/Variety_(cybernetics))）。
 Stafford Beer 把这条定律发展成管理控制论里的 Viable System Model。其中的 algedonic alerts 机制，是让微小但致命的信号能绕过层级直接上报。他的例子是病房里一个发烧的病人：只看平均体温，这种信号就被平均掉了（同上）。CEO 管"不知情的事"，靠的不是更多注意力，而是设计好"多样性衰减器"和"放大器"：标准化流程负责过滤噪音，例外通道负责把关键信号送上来。
 
+![一个层级结构：最上面是负责人或 orchestrator，下面是中间层，最底下是一排单元，其中两个用虚线表示在视线之外。一个灰色箭头把中间层的例行汇报向上传，由标准化流程过滤噪音。一条红色虚线从一个看不见的单元绕到侧面，直达最上层：关键信号绕过层级直接上报。](fig-1.zh.svg "负责人通过两条通道影响看不见的部分：标准化流程在向上汇报时过滤噪音，例外通道把关键信号直接送到最上层。")
+
 **3. Agent 系统已经在重演公司早期的管理失误**
 Anthropic 报告过几种早期失败：为简单查询生成 50 个 subagents，没完没了地搜索根本不存在的来源，agents 之间用过多的更新互相干扰。委派指令太模糊时，subagents 会重复劳动或留下缺口。例子是"research the semiconductor shortage"：一个 subagent 去查 2021 年的汽车芯片危机，另外两个重复调查 2025 年的供应链。他们的解决办法很像管理手册：每个 subagent 都要有目标、输出格式、工具指引和清晰的任务边界；资源投入按复杂度分档，简单查询 1 个 agent、3–10 次调用，复杂研究用 10 个以上 subagents（[Anthropic](https://www.anthropic.com/engineering/multi-agent-research-system)）。
 
@@ -101,6 +108,9 @@ Berkeley 的 MAST 研究分析了 7 个框架的 1642 条执行轨迹，发现�
 - **成本结构不同**：多智能体系统消耗的 tokens 约为普通聊天的 15 倍，单个 agent 约为 4 倍。在 BrowseComp 上，token 用量一项就解释了 80% 的性能方差（[Anthropic](https://www.anthropic.com/engineering/multi-agent-research-system)）。公司扩张的主要成本是协调，而 Agent 扩张很大程度上是在直接"买算力"。
 - **任务可并行度决定组织是否值得**：大多数编码任务可以真正并行的部分比研究任务少，LLM 目前也不擅长实时协调和委派（同上）。这和"不是所有业务都适合做事业部制"是一个道理。
 - **个体动机缺失**：agents 没有德军将领那样的野心和竞争。MAST 观察到的"违反角色规范"（FM-1.2，1.5%）出现的频率远低于"重复步骤"（FM-1.3，15.7%）和"不知道任务已经完成"（FM-1.5，12.4%）（[Cemri et al.](https://arxiv.org/abs/2503.13657)）。Agent 组织的主要病症更像官僚主义式的空转，而不是政治斗争。
+
+![MAST 观察到的三种失败模式的横向条形图：重复步骤（FM-1.3）15.7%，不知道任务已经完成（FM-1.5）12.4%，违反角色规范（FM-1.2）1.5%。](fig-2.zh.svg "Agent 团队因重复步骤或不知道任务已完成而失败的频率，远高于越出角色规范。来源：Cemri et al., Why Do Multi-Agent LLM Systems Fail?")
+
 - **可复制、可回放**：人类组织不能回滚，Agent 组织可以重放 trace、做 A/B 测试，管理学里很难做的"组织实验"在这里成本很低。另外，Conway's law（系统结构会映射出设计它的组织的沟通结构）可能会反过来起作用：你的 agent 拓扑会复制你自己团队的沟通方式。这一条没有核实来源，作为待验证的假设。
 
 ---
