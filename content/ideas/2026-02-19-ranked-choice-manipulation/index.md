@@ -19,6 +19,8 @@ The Gibbard-Satterthwaite theorem sits at the intersection of social choice theo
 
 The theorem applies specifically to deterministic ordinal electoral systems that choose a single winner—systems where voters submit ranked preferences and one candidate is selected. Its stark conclusion: every such system with three or more possible outcomes must be either dictatorial (one voter controls the outcome), trivial (only two alternatives can win), or strategically manipulable (voters can sometimes benefit from lying about their preferences). This impossibility parallels [Arrow's impossibility theorem](https://plato.stanford.edu/entries/arrows-theorem/) from 1951, which concerns social welfare functions rather than voting rules. Gibbard's original proof exploited Arrow's theorem, and Philip Reny (2001) later provided a unified approach demonstrating the essentially identical nature of both results.
 
+![A flowchart for a deterministic ranked voting rule that picks one winner. Does one voter pick the winner? If yes, the rule is dictatorial. If no: can only two options win? If yes, the rule is trivial. If no, the rule is manipulable, shown in red: a voter can gain by lying.](fig-1.en.svg "Every deterministic ranked voting rule with one winner ends in one of three places: a dictator decides, only two options can win, or some voter can gain by misreporting a ranking.")
+
 The theorem matters now because voting reform movements worldwide—from ranked-choice voting adoption in U.S. municipalities to proportional representation debates in Europe—must grapple with this mathematical constraint. As [Noam Nisan notes](http://www.cs.cmu.edu/~sandholm/cs15-892F13/algorithmic-game-theory.pdf), "The GS theorem seems to quash any hope of designing incentive-compatible social-choice functions. The whole field of Mechanism Design attempts escaping from this impossibility result using various modifications in the model."
 
 ---
@@ -53,6 +55,8 @@ Range voting (score voting) offers a particularly interesting case. For three-ca
 
 The Gibbard–Satterthwaite theorem relies on the fact that voters' preferences over candidates can be arbitrary. Under a natural restriction on the preferences, it can be overcome. In fact, as it turns out, under the same restriction, we can also overcome the impossibility of Condorcet voting. When preferences are single-peaked (candidates can be placed on a one-dimensional spectrum and each voter has one peak), a natural voting rule (selecting the median voter's top choice) is both strategy-proof and always selects a Condorcet winner.
 
+![A schematic of five voters on a left-right spectrum with positions A to E. Each voter has one peak, at A, B, C, D and E, and likes positions less the farther they are from it. The voter peaking at C is the median voter, drawn in blue, and C is marked as the winner.](fig-2.en.svg "With single-peaked preferences on one spectrum, electing the median voter’s top choice is strategy-proof and always picks the Condorcet winner.")
+
 This insight has practical importance: many political issues naturally fall on a left-right spectrum where single-peaked preferences are plausible, making manipulation-resistant voting feasible in those contexts.
 
 **Empirical Frequency of Manipulation**
@@ -82,6 +86,8 @@ https://en.wikipedia.org/wiki/Gibbard%E2%80%93Satterthwaite_theorem
 吉巴德-萨特斯韦特定理位于社会选择理论、博弈论和机制设计的交叉点，代表民主理论中的一个基础性不可能性结果。首先由哲学家迈克尔·达美特（Michael Dummett）和数学家罗宾·法夸森（Robin Farquharson）在1961年推测，随后分别由艾伦·吉巴德（Allan Gibbard）在1973年和经济学家马克·萨特斯韦特（Mark Satterthwaite）在1975年独立证明，该定理涉及一个根本性的张力：我们能否设计一个投票系统，使选民没有动机虚报自己的偏好？
 
 该定理特别适用于选择单一获胜者的确定性序数选举系统——选民提交排名偏好而选出一名候选人的系统。其刺眼的结论是：每一个具有三个或以上可能结果的此类系统，要么是独裁的（一名选民控制结果），要么是平凡的（仅两个候选人可能获胜），要么是策略上可操纵的（选民有时可能通过谎报偏好而受益）。这种不可能性与[阿罗不可能性定理](https://plato.stanford.edu/entries/arrows-theorem/)（1951年）相似，后者涉及社会福利函数而非投票规则。吉巴德的原始证明利用了阿罗定理，菲利普·雷尼（Philip Reny）在2001年后来提供了一个统一的方法，证明了这两个结果本质上相同。
+
+![一张流程图，起点是选出一名获胜者的确定性序数投票规则。是否由一名选民决定获胜者？是，则规则是独裁的。否，则问：是否只有两个可能的获胜者？是，则规则是平凡的。否，则规则是可操纵的，标为红色：选民可通过谎报偏好而受益。](fig-1.zh.svg "每一个选出单一获胜者的确定性序数投票规则，结局只有三种：由一名选民独裁，只有两个选项可能获胜，或者某位选民可以通过谎报排名而受益。")
 
 该定理现在很重要，因为全世界的投票改革运动——从美国市县采纳排序选择制投票到欧洲比例代表制辩论——都必须应对这种数学上的约束。如[诺姆·尼桑（Noam Nisan）所指出的](http://www.cs.cmu.edu/~sandholm/cs15-892F13/algorithmic-game-theory.pdf)，"吉巴德-萨特斯韦特定理似乎断绝了设计激励相容的社会选择函数的任何希望。整个机制设计领域都试图通过各种模型修改来逃脱这个不可能性结果。"
 
@@ -116,6 +122,8 @@ https://en.wikipedia.org/wiki/Gibbard%E2%80%93Satterthwaite_theorem
 **限制定义域作为另一条逃脱路线**
 
 吉巴德-萨特斯韦特定理依赖于选民对候选人的偏好可以是任意的这一事实。在对偏好的自然限制下，它是可以被克服的。事实上，正如它所证实的那样，在相同的限制下，我们也可以克服孔多塞投票的不可能性。当偏好是单峰的时（候选人可以放在一维频谱上，每个选民有一个峰值），一个自然的投票规则（选择中位数选民的首选）既是策略证明的，又总是选出孔多塞获胜者。
+
+![五位选民在左右光谱上的示意图，位置为 A 到 E。每位选民只有一个峰值，分别在 A、B、C、D、E，离峰值越远越不喜欢。峰值在 C 的是中位数选民，用蓝色画出，C 被标为获胜者。](fig-2.zh.svg "当偏好在一维光谱上呈单峰时，选出中位数选民的首选既是策略证明的，又总能选出孔多塞获胜者。")
 
 这个见解具有实际重要性：许多政治议题自然落在左右光谱上，其中单峰偏好是合理的，使得操纵阻力投票在这些背景下是可行的。
 
