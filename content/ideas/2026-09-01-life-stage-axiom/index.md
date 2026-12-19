@@ -29,7 +29,11 @@ This note attempts to distill a self-consistent set of decision axioms for "my c
 
 - **Axiom Two (No Single Gatekeeper) avoids single-point veto power.** "Feedback need not pass through one specific person's confirmation" directly corresponds to **gatekeeper risk** and principal-agent problems in organizational theory ([Jensen & Meckling, "Theory of the Firm", *Journal of Financial Economics* 1976](https://doi.org/10.1016/0304-405X(76)90026-X)). When feedback loops depend on a single decision-maker, individuals become exposed to that person's preferences, moods, and presence—aligned with the **permissionless** attribute sought by decentralized systems. By analogy: market prices need no one's "approval" of your success, while bureaucratic promotion requires your superior's signature. This axiom actually favors **objective feedback systems** (markets, code functionality, reader engagement) over **subjective judgment systems** (boss evaluations, committee scores).
 
+![Two flows. One gatekeeper: your work passes through a superior’s signature, shown in red, before any feedback comes back. No single gatekeeper: your work reaches market prices, code that runs and reader engagement, shown in green, and each of them returns feedback on its own.](fig-1.en.svg "When feedback must pass through one person, it depends on that person’s preferences, moods and presence; markets, working code and readers give feedback that needs no one’s approval.")
+
 - **Axiom Three (Invest Where It's Unclear) inverts intuitive resource allocation.** Common sense tilts toward "the clearer the goal, the more investment warranted"; the author proposes "investment intensity is proportional to goal ambiguity." This echoes the **exploration-exploitation tradeoff**'s emphasis on exploration: in information-scarce, high-variance domains, marginal investment's expected information value is higher ([Sutton & Barto, *Reinforcement Learning*](http://incompleteideas.net/book/the-book-2nd.html)). It resonates with startup wisdom—the largest opportunities often exist in unclefined "blanks"; clear goals mean competition is saturated, excess returns arbitraged away. Understand this as a form of **information arbitrage**: ambiguity is mispricing, mispricing is opportunity. The counterargument: ambiguity may be mere noise rather than opportunity, requiring a discrimination mechanism between "unexploited vacancies" and "phantom illusions."
+
+![A schematic plot of investment against how unclear the goal is, from clear to vague. A grey dashed line for common sense falls: the clearer the goal, the more is invested. A blue line for Axiom Three rises: the vaguer the goal, the more is invested.](fig-2.en.svg "Common sense puts more into clearer goals; Axiom Three reverses the slope and puts more into vaguer ones, where exploration carries more information and less competition.")
 
 - **Internal synergy of three axioms.** These are not isolated: Axiom One reserves exit rights, Axiom Two ensures feedback isn't monopolized, Axiom Three drives investment toward ambiguous terrain—together they form a **low lock-in, high autonomy, exploration-biased** action profile. This precisely describes the ideal ecological niche of independent creators, researchers, or early-stage founders, explaining why this axiom system appears in a researcher's blog context.
 
@@ -63,7 +67,11 @@ This note attempts to distill a self-consistent set of decision axioms for "my c
 
 - **公理二（不依赖单一评判者）是对单点否决权的规避。** "反馈不需要经过某个特定的人确认"直接对应组织理论中的**gatekeeper 风险**与代理问题（[Jensen & Meckling, "Theory of the Firm", *Journal of Financial Economics* 1976](https://doi.org/10.1016/0304-405X(76)90026-X)）。当反馈回路必须经由单一裁决者，个体就暴露于该裁决者的偏好、情绪与在场与否——这与去中心化系统追求的**permissionless（无需许可）**属性一脉相承。类比市场机制：公开市场的价格信号不需要任何人"批准"你的成功，而科层组织的晋升则依赖上级签字。这条公理实际上是在偏好**客观反馈系统**（市场、代码是否运行、读者是否阅读）而非**主观裁决系统**（老板评价、评委打分）。
 
+![两条流程。单一评判者：你的工作要先经过红色的上级签字，才能得到反馈。不依赖单一评判者：你的工作同时接触绿色的市场价格、代码是否运行、读者是否阅读，每一条都各自给出反馈。](fig-1.zh.svg "反馈必须经由一个人时，就取决于此人的偏好、情绪与在场与否；市场、能运行的代码和读者给出的反馈，不需要任何人批准。")
+
 - **公理三（向模糊处投入）颠倒了直觉的投入分配。** 常识倾向于"目标越清晰越值得投入"，而作者主张"投入强度正比于目标的模糊程度"。这与**探索-利用权衡**中对探索的偏重相呼应：在信息稀缺、结果方差大的模糊领域，边际投入的期望信息价值更高（[Sutton & Barto, *Reinforcement Learning*](http://incompleteideas.net/book/the-book-2nd.html)）。它也与创业领域的观点共鸣——最大的机会往往存在于尚未被清晰定义的"空白"处，清晰的目标意味着竞争已充分、超额收益已被套利。可将其理解为一种**信息套利**：模糊即定价错误，定价错误即机会。潜在的反论是，模糊性也可能只是噪声而非机会，需要一个判别机制区分"未被开发的空缺"与"本就不存在的幻象"。
+
+![投入与目标模糊程度关系的示意图，横轴从清晰到模糊。灰色虚线代表常识，向下倾斜：目标越清晰越投入。蓝色实线代表公理三，向上倾斜：目标越模糊投入越多。](fig-2.zh.svg "常识把更多投入给清晰的目标；公理三把斜率反过来，向更模糊的目标投入更多，因为那里探索的信息价值更高、竞争更少。")
 
 - **三条公理的内在协同。** 三者并非孤立：公理一保留退出权，公理二保证反馈不被单点垄断，公理三驱动向模糊地带投入——组合起来构成一个**低锁定、高自主、偏探索**的行动画像。这恰好描述了独立创作者、研究者或早期创业者的理想生态位，也解释了为何这套公理会出现在一位研究者的博客语境中。
 
