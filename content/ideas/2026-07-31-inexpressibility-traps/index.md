@@ -25,6 +25,8 @@ This idea sits at the intersection of proof theory, algorithmic information theo
 
 - **Provable equivalence vs. speed-up is a real theorem, not a metaphor.** Gödel's speed-up phenomenon shows that adding an axiom (or moving to a stronger system) can shorten proofs of statements provable in both systems by a non-elementary amount — the shortest proof in the weaker system can be astronomically longer. This is the rigorous core of "same theorems, different discovery cost." See Gödel's 1936 note *"Über die Länge von Beweisen"* and its modern treatment in proof complexity (Buss, *Handbook of Proof Theory*). The asymmetry is genuinely about representation, not provability.
 
+![A schematic of four theorems, each provable in both frame A and frame B, with a bar for the length of its shortest proof in each frame. The bars differ: some proofs that are long in frame A are short in frame B.](fig-1.en.svg "Two frames can prove exactly the same theorems while the shortest proof of a given theorem is far longer in one than in the other, so they differ in discovery cost, not in power.")
+
 - **The resource-bounded framing is the right one.** Plain Kolmogorov complexity is uncomputable, so an unbounded "cost of saying" would be undefined for the wrong reason. Time-bounded Kolmogorov complexity ($K^t$) and Levin's notion of complexity ($Kt = K + \log t$) build the resource bound in directly, which matches the note's insistence that "the whole point is that cost is bounded." See [Li & Vitányi, *An Introduction to Kolmogorov Complexity*](https://link.springer.com/book/10.1007/978-3-030-11298-1) and Levin's *Universal search* (1973). This is the natural home for pricing "what is cheap to say" in a frame.
 
 - **The exponential-lock-in dynamic has an economic analogue.** The claim that "even after the alternative frame has genuinely become better, if the switching cost dwarfs the gain, the expected time to switch grows exponentially" mirrors **path dependence and technological lock-in**: QWERTY, VHS, and network-effect standards persist despite known superior alternatives. See W. Brian Arthur, *"Competing Technologies, Increasing Returns, and Lock-In by Historical Events"* ([Economic Journal, 1989](https://doi.org/10.2307/2234208)) and David's QWERTY study. A community "knowing it's in the worse frame and still never moving" is exactly a coordination equilibrium that is Pareto-dominated but individually stable.
@@ -32,6 +34,8 @@ This idea sits at the intersection of proof theory, algorithmic information theo
 - **This generalizes Kuhn without requiring incommensurability of *truth*.** Kuhn's paradigms differ in what problems are even *seen*; here the twist is sharper — the frames prove the same theorems, so there is no truth-level disagreement, only a cost-level one. This is closer to Kuhn's *"On the essential tension"* between tradition and innovation than to full incommensurability. See Thomas Kuhn, *The Structure of Scientific Revolutions* (1962).
 
 - **The punchline is the genuinely new move: undefined, not high, switching cost.** If frame A cannot even *express* the object that names frame B's advantage, then the gain term in the switch-decision is not a large number — it has no value in A's vocabulary. "You can't price a move you can't describe." This is a self-referential inexpressibility, adjacent to Tarski's undefinability of truth (a language cannot express its own truth predicate) — [Tarski, *The Concept of Truth in Formalized Languages*](https://plato.stanford.edu/entries/tarski-truth/). The relevant deficit is not deductive incompleteness (Gödel) but **expressive** incompleteness: some concepts require an extension of the language before they can be reasoned about at all.
+
+![A grey box, what frame A can state, holds frame A and a nearby frame; the move between them is priced: switch if gain > cost. A better frame lies outside the box, reached only by a dashed red arrow marked cost undefined. A larger dashed green outline, after extending the vocabulary, encloses all three.](fig-2.en.svg "A move within what frame A can state can be priced against its gain; a better frame outside that range has no price at all until the vocabulary is extended to name it.")
 
 - **Search under undefined objectives is the operational crux.** The closing question — "how do you find a better frame if a better frame is undefined?" — is the same structural problem faced in open-ended search and novelty-driven exploration, where the target cannot be specified in advance. Lehman & Stanley's *"Abandoning Objectives: Evolution Through the Search for Novelty Alone"* ([Evolutionary Computation, 2011](https://doi.org/10.1162/EVCO_a_00025)) argues that when the objective is deceptive or unstateable, objective-driven search fails and only novelty/diversity pressure discovers stepping stones. This suggests the escape route is not optimization within the frame but *exploratory expansion* of the frame's vocabulary.
 
@@ -63,6 +67,8 @@ This idea sits at the intersection of proof theory, algorithmic information theo
 
 - **可证等价性与加速是实实在在的定理，而非比喻。** 哥德尔的加速现象表明，添加公理（或转向更强的系统）可以将在两个系统中都可证的陈述的证明缩短非初等级别的量——较弱系统中最短的证明可能是天文数字般长的。这是"相同定理、不同发现成本"的严格核心。参见哥德尔1936年的论文《关于证明的长度》和其在证明复杂性中的现代处理（Buss，《证明论手册》）。这种不对称性确实关乎表示，而非可证性。
 
+![示意图：四条定理在框架 A 和框架 B 中都可证，每条定理在每个框架中各有一根柱子，表示最短证明的长度。柱子长短不一：有些在框架 A 中很长的证明，在框架 B 中很短。](fig-1.zh.svg "两个框架可以证明完全相同的定理，而同一条定理的最短证明在其中一个框架里可能长得多；二者的区别在于发现成本，而不在能力。")
+
 - **资源受限框架是正确的。** 平白的Kolmogorov复杂性是不可计算的，所以未受限的"说的成本"会因错误的原因而未定义。时间受限Kolmogorov复杂性（$K^t$）和Levin的复杂性概念（$Kt = K + \log t$）直接将资源受限内置其中，这与该论述坚持"整个要点是成本是受限的"相符。参见[Li & Vitányi，《Kolmogorov复杂性导论》](https://link.springer.com/book/10.1007/978-3-030-11298-1)和Levin的《通用搜索》（1973）。这是为框架中"说起来便宜的事"定价的自然位置。
 
 - **指数锁定动态有一个经济学类似物。** "即使替代框架确实变得更好，若切换成本远超收益，切换的预期时间呈指数增长"的主张反映了**路径依赖和技术锁定**：QWERTY、VHS和网络效应标准尽管有已知的更优替代方案却依然存在。参见W. Brian Arthur，《竞争技术、递增收益和历史事件锁定》（《经济学杂志》，1989）和David关于QWERTY的研究。一个共同体"知道自己处于更差框架而仍然永不移动"正是一个Pareto次优但个体上稳定的协调均衡。
@@ -70,6 +76,8 @@ This idea sits at the intersection of proof theory, algorithmic information theo
 - **这概括了Kuhn而无需*真理*的不可公度性。** Kuhn的范式在看到的问题上有所不同；这里的转折更尖锐——框架证明相同的定理，所以没有真理层面的分歧，仅有成本层面的。这更接近Kuhn的《论本质张力》（传统与创新之间）而非完全的不可公度性。参见Thomas Kuhn，《科学革命的结构》（1962）。
 
 - **决定性的新颖之处是：未定义而非高切换成本。** 如果框架A甚至无法*表述*命名框架B优势的对象，那么切换决策中的收益项不是一个大数字——它在A的词汇中没有价值。"你无法为一个你无法描述的举动定价。"这是一种自指的不可表述性，与Tarski的真理不可定义性相邻（一种语言无法表述自身的真理谓词）——[Tarski，《形式化语言中真理的概念》](https://plato.stanford.edu/entries/tarski-truth/)。相关的缺陷不是演绎不完全性（哥德尔），而是**表达**不完全性：某些概念在语言被扩展之前根本无法被推理。
+
+![灰色方框表示框架 A 能表述的范围，其中有框架 A 和一个邻近框架，二者之间的切换可以定价：收益大于成本就切换。更好的框架在方框之外，只有一条红色虚线箭头通向它，标注为切换成本未定义。更大的绿色虚线框表示扩展词汇之后，把三者都包含在内。](fig-2.zh.svg "在框架 A 能表述的范围内，切换可以按收益定价；范围之外更好的框架根本没有价格，直到扩展词汇、能够说出它为止。")
 
 - **未定义目标下的搜索是操作上的关键。** 结尾问题——"如果一个更好的框架是未定义的，你如何找到它"——与开放式搜索和新颖性驱动探索面临的结构性问题相同，其中目标无法提前指定。Lehman & Stanley的《放弃目标：通过独自寻求新颖性的进化》（《进化计算》，2011）论证当目标具有欺骗性或无法陈述时，目标驱动搜索失败，仅新颖性/多样性压力才能发现踏脚石。这表明逃脱路线不是框架内的优化，而是框架词汇的*探索性扩展*。
 
