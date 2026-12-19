@@ -24,6 +24,8 @@ Amanda Askell's thesis addresses a fundamental tension in [population ethics](ht
 
 **Incomparability as inevitable, not defective.** Askell proves that accepting four seemingly minimal axioms—Pareto, transitivity, permutation invariance, and qualitative invariance—forces "ubiquitous incomparability" between infinite worlds. This isn't a bug to be fixed through cleverer aggregation, but a structural feature of infinite ethics. The result parallels [impossibility theorems in social choice](https://plato.stanford.edu/entries/arrows-theorem/): we cannot have all desirable properties simultaneously. Rather than abandoning comparability entirely, we must accept that some world-pairs lack ordinal rankings.
 
+![Four boxes on the left name the axioms: the Pareto principle (same agents, some better off and none worse off means a better world), marked non-negotiable for Askell; transitivity; permutation invariance (the population of a world can be permuted); and qualitative invariance (A at least as good as B carries over to qualitative duplicates of the pair). Lines from all four join into one arrow pointing to a box on the right: ubiquitous incomparability between infinite worlds.](fig-1.en.svg "Taken together, four axioms that each look minimal leave many pairs of infinite worlds without a ranking; Askell keeps Pareto and accepts the incomparability.")
+
 **Pareto remains non-negotiable.** Unlike other axioms that might be weakened, [Askell defends Pareto as foundational](https://askell.io/files/Askell-PhD-Thesis.pdf): if world A is identical to world B except some individuals fare better in A and none fare worse, A must be better. Rejecting Pareto permits rankings that ignore individual welfare entirely—a violation of welfarism's core commitment. This constrains which infinite-ethics frameworks remain viable; approaches that violate Pareto (like some overtaking criteria) lose moral standing even if they avoid incomparability.
 
 **Practical implications for decision-making.** If incomparability is ubiquitous, how do we act? Askell's framework suggests adopting [permissibility frameworks](https://arxiv.org/abs/2104.11146) rather than maximization: multiple infinite futures may be permissible if incomparable. This aligns with recent work on [maximality](https://onlinelibrary.wiley.com/doi/abs/10.1111/phpe.12134) in decision theory under incomplete preferences.
@@ -52,6 +54,8 @@ How should we prioritize between finite and infinite considerations when they co
 **核心洞察**
 
 **不可比性是必然的，而非缺陷。** 阿斯凯尔证明了接受四个看似最小化的公理——帕累托原则、传递性、排列不变性和定性不变性——会导致无限世界之间的"普遍不可比性"。这不是可以通过更巧妙的聚合方法来修复的bug，而是无限伦理学的结构特征。该结果与[社会选择中的不可能性定理](https://plato.stanford.edu/entries/arrows-theorem/)相似：我们不能同时具备所有理想属性。与其完全放弃可比性，我们必须接受某些世界对缺乏序数排名的事实。
+
+![左边四个方框列出四条公理：帕累托原则（主体相同，有人更好、无人更差，则该世界更好），标注为阿斯凯尔视之为不可协商；传递性；人口的排列不变性；定性不变性（A 至少与 B 同样好，这一关系在该世界对的定性副本之间同样成立）。四条线汇成一个箭头，指向右边的方框：无限世界之间普遍不可比。](fig-1.zh.svg "四条各自看似最小化的公理合在一起，使许多无限世界对无法排序；阿斯凯尔保留帕累托原则，接受这种不可比性。")
 
 **帕累托原则不可协商。** 与其他可能被削弱的公理不同，[阿斯凯尔将帕累托原则视为基础性的](https://askell.io/files/Askell-PhD-Thesis.pdf)：如果世界A与世界B相同，只是某些个体在A中状况更好，在B中没有人状况更差，那么A必定更优。拒绝帕累托原则会允许完全忽视个人福利的排名——这违反了福利主义的核心承诺。这限制了哪些无限伦理学框架仍然可行；违反帕累托原则的方法（如某些超越标准）即使避免了不可比性，也失去了道德上的立足点。
 
