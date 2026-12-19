@@ -21,6 +21,8 @@ This sits at the intersection of automated machine learning (AutoML), Bayesian o
 
 - **LLMs as surrogate priors**: The core innovation is using LLMs to propose promising regions of the search space by leveraging scientific literature, API documentation, or past optimization logs. [Papagiannopoulou's LLAMBO](https://arxiv.org/pdf/2309.03409) demonstrates that GPT-4 can recommend hyperparameters competitive with Gaussian process surrogates, especially when search spaces are semantically structured (e.g., learning rates, architectural choices). However, LLMs hallucinate numerical relationships—they excel at categorical/ordinal decisions but need guardrails when suggesting continuous values.
 
+![A loop diagram of Bayesian optimization: observations feed a surrogate model, an acquisition function picks the next point, the point is evaluated, and the result is added to the observations. An LLM box beside the loop takes domain knowledge and past results, and feeds candidate proposals into the acquisition step, with a dashed check marked 'uncertainty guardrail' between them.](fig-1.en.svg "An LLM can sit inside the Bayesian optimization loop, proposing candidate points from domain knowledge while the surrogate model and acquisition function keep track of uncertainty.")
+
 - **Self-referential optimization loops**: Your observation about "LLMs writing for LLMs" connects to recent prompt optimization frameworks like [DSPy](https://github.com/stanfordnlp/dspy) and [Textgrad](https://arxiv.org/abs/2406.07496), which differentiate through LLM calls to optimize prompts. Extending this to BO means the LLM doesn't just suggest parameters—it iteratively refines its own suggestion strategy based on observed outcomes. The risk: LLMs lack calibrated uncertainty estimates, so integrating them into BO's exploration-exploitation tradeoff remains fragile without explicit uncertainty quantification (e.g., ensembles or conformal prediction wrappers).
 
 - **Where heuristics beat surrogates**: LLMs shine in high-dimensional discrete spaces where Gaussian processes fail (e.g., code generation hyperparameters, graph neural network architectures). But standard BO already converges fast in low-dimensional continuous problems—LLM overhead may not justify gains there. The sweet spot is mixed discrete-continuous spaces with interpretable parameters.
@@ -47,6 +49,8 @@ This sits at the intersection of automated machine learning (AutoML), Bayesian o
 **核心洞察**
 
 - **LLM作为先验代理**：核心创新在于使用LLM通过利用科学文献、API文档或历史优化日志来提议搜索空间中有前景的区域。[Papagiannopoulou的LLAMBO](https://arxiv.org/pdf/2309.03409)表明GPT-4可以推荐与高斯过程代理相竞争的超参数，尤其是在搜索空间具有语义结构的情况下（例如学习率、架构选择）。然而，LLM会在数值关系上出现幻觉——它们在分类/序数决策上表现出色，但在建议连续值时需要安全机制。
+
+![贝叶斯优化的循环示意图：观测数据输入代理模型，采集函数选出下一个点，对该点进行评估，结果再加入观测数据。循环旁的大语言模型方框接收领域知识和历史结果，将候选方案输入采集步骤，两者之间有一个标注为“不确定性防护”的虚线检查框。](fig-1.zh.svg "大语言模型可以置于贝叶斯优化循环之中，依据领域知识提出候选点，同时由代理模型和采集函数持续追踪不确定性。")
 
 - **自指优化循环**：你关于"LLM为LLM而写"的观察与最近的提示优化框架相连，如[DSPy](https://github.com/stanfordnlp/dspy)和[Textgrad](https://arxiv.org/abs/2406.07496)，它们通过LLM调用进行微分以优化提示。将其扩展到BO意味着LLM不仅仅建议参数——它根据观察到的结果迭代地精化自己的建议策略。风险在于：LLM缺乏校准的不确定性估计，因此在没有明确的不确定性量化（例如集成或保形预测包装器）的情况下，将它们整合到BO的探索-开发权衡中仍然脆弱。
 
