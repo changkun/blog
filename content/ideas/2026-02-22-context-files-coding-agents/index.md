@@ -25,6 +25,8 @@ Despite strong industry encouragement from model providers like OpenAI and Anthr
 
 *Differential impact by provenance:* Developer-provided files only marginally improve performance compared to omitting them entirely (an increase of 4% on average), while LLM-generated context files have a small negative effect on agent performance (a decrease of 3% on average). This pattern held across different LLMs and prompts used to generate the context files.
 
+![Horizontal bar chart. Compared with no context file, developer-written context files change task success by +4% on average and LLM-generated ones by −3%. A second bar shows that either kind raises inference cost by over 20%.](fig-1.en.svg "Developer-written context files raise task success by 4% on average and LLM-generated ones lower it by 3%, while either kind raises inference cost by over 20%. Source: Gloaguen et al., Evaluating AGENTS.md.")
+
 *Behavioral mechanism:* Both LLM-generated and developer-provided context files encourage broader exploration (e.g., more thorough testing and file traversal), and coding agents tend to respect their instructions. The problem is not agent non-compliance but rather that unnecessary requirements from context files make tasks harder. Context files lead to increased exploration, testing, and reasoning by coding agents, and, as a result, increase costs by over 20%.
 
 *Content analysis of existing files:* One recommendation for context files is to include a codebase overview. Across the 12 developer-provided context files in AGENTbench, 8 include a dedicated codebase overview, with 4 explicitly enumerating and describing the directories and subdirectories in the repository. Functional directives (build, test, implementation detail, architecture) dominate, while guidance on non-functional requirements (security, performance, usability) is relatively uncommon. These files exhibit a median update interval of 22 hours, with most changes involving the addition or minor modification of 50 words or fewer.
@@ -64,6 +66,8 @@ https://arxiv.org/abs/2602.11988
 *基准创新：* 作者构建了AGENTbench，一个新型基准，包含来自12个最近和小众代码库的Python软件工程任务，这些代码库都具有开发者编写的上下文文件。这补充了现有评估：SWE-bench任务来自热门代码库，使用按照代理开发者建议生成的LLM生成的上下文文件进行评估，而AGENTbench提供了包含开发者提交的上下文文件的代码库中的问题的新集合。这一区别很重要，因为上下文文件仅在2025年8月正式确立，行业采用并不均匀。
 
 *按来源划分的差异化影响：* 开发者提供的文件相比完全省略它们仅略微改善性能（平均增幅4%），而LLM生成的上下文文件对代理性能有小幅负面影响（平均下降3%）。这种模式在不同LLM和用于生成上下文文件的提示中保持一致。
+
+![水平条形图。与不提供上下文文件相比，开发者提供的上下文文件使任务成功率平均变化 +4%，LLM 生成的为 −3%。第二根条形表示两种文件都使推理成本增加 20% 以上。](fig-1.zh.svg "开发者提供的上下文文件平均使任务成功率提高 4%，LLM 生成的则平均降低 3%；两种文件都使推理成本增加 20% 以上。来源：Gloaguen 等人，Evaluating AGENTS.md。")
 
 *行为机制：* LLM生成和开发者提供的上下文文件都会鼓励更广泛的探索（例如，更彻底的测试和文件遍历），编码代理倾向于遵守其指令。问题不在于代理不遵守要求，而在于上下文文件中不必要的要求使任务变得更难。上下文文件导致编码代理增加探索、测试和推理，因此成本增加20%以上。
 
