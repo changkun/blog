@@ -21,9 +21,13 @@ In finite networks (as in any real-world model), fluctuations inevitably cause t
 
 The voter model sits at the intersection of statistical physics, social dynamics, and network science. Originally developed to study magnetization in [Ising-type systems](https://doi.org/10.1103/PhysRev.65.117), it has become a canonical example of how local interactions produce emergent collective behavior. Its relevance today stems from modeling social influence on platforms, consensus formation in distributed systems, and understanding polarization dynamics. The core tension: simple microscopic rules generate complex macroscopic outcomes, yet finite systems inevitably collapse to consensus—seemingly at odds with persistent real-world disagreement.
 
+![A small network of seven nodes, some white (opinion 0) and some black (opinion 1), shown before and after one update. In the after panel, a highlighted node that was white has turned black, copying the black neighbor it picked.](fig-1.en.svg "In one update, a randomly chosen voter copies the opinion of one randomly chosen neighbor.")
+
 **Key Insights**
 
 **Dimension-dependent consensus times**: On infinite lattices, the voter model exhibits a [phase transition based on spatial dimension](https://doi.org/10.1214/aop/1176995541)—1D and 2D systems reach consensus, while dimensions ≥3 allow coexistence. For finite networks, consensus is guaranteed, but time-to-absorption scales dramatically with topology: [mean-field networks reach consensus in O(N) steps, while low-dimensional lattices require O(N²)](https://doi.org/10.1103/PhysRevE.71.046115). This explains why tightly clustered communities resist opinion shifts longer than well-mixed populations.
+
+![A schematic plot of the fraction of voters holding opinion 1 against time. Two jagged random paths start at 0.5, and one ends flat at 1 while the other ends flat at 0, along shaded boundary lines labeled absorbing state.](fig-2.en.svg "In a finite network, the share holding an opinion drifts at random until it hits 0 or 1, and once there it stays: consensus is absorbing (schematic).")
 
 **Breaking absorbing states**: Real opinion systems rarely reach homogeneity because the basic voter model omits crucial mechanisms. Extensions incorporating [zealots (inflexible agents)](https://doi.org/10.1103/PhysRevE.81.066120) or [spontaneous opinion changes](https://doi.org/10.1088/1742-5468/2007/07/P07023) (modeling external media) prevent absorption and sustain fragmentation. The [Deffuant-Weisbuch bounded confidence model](https://doi.org/10.1142/S0219525900000078) adds realism by limiting influence to similar opinions, producing stable pluralism rather than consensus.
 
@@ -51,9 +55,13 @@ How do temporally varying networks (e.g., evolving social ties) alter absorption
 
 投票者模型处于统计物理学、社会动力学和网络科学的交叉点。最初为研究[Ising型系统](https://doi.org/10.1103/PhysRev.65.117)中的磁化而开发，它已成为展示局部相互作用如何产生涌现集体行为的典范例子。它今天的相关性源于对平台上社会影响的建模、分布式系统中共识形成的研究，以及对极化动力学的理解。其核心张力在于：简单的微观规则产生复杂的宏观结果，然而有限系统必然坍缩到共识——这似乎与持久的现实世界分歧相悖。
 
+![一个由七个节点组成的小网络，有些节点为白色（观点 0），有些为黑色（观点 1），展示了一次更新前后的情况。在更新后的图中，一个高亮的节点原本是白色，现已变为黑色，复制了它所选中的黑色邻居。](fig-1.zh.svg "在一次更新中，随机选取的一名选民会复制一名随机选取的邻居的观点。")
+
 **关键见解**
 
 **维度相关的共识时间**：在无限格点上，投票者模型表现出[基于空间维度的相变](https://doi.org/10.1214/aop/1176995541)——1维和2维系统达到共识，而维度≥3允许共存。对于有限网络，共识是保证的，但时间吸收尺度随拓扑结构急剧变化：[平均场网络在O(N)步内达到共识，而低维格点需要O(N²)](https://doi.org/10.1103/PhysRevE.71.046115)。这解释了为什么紧密聚集的社区比良好混合的种群更能抵抗意见转变。
+
+![持有观点 1 的选民比例随时间变化的示意图。两条锯齿状的随机路径都从 0.5 出发，一条以平线终止于 1，另一条以平线终止于 0，沿着标注为吸收态的阴影边界线。](fig-2.zh.svg "在有限网络中，持有某一观点的比例会随机漂移，直至达到 0 或 1，一旦到达便保持不变：共识是吸收态（示意图）。")
 
 **破坏吸收态**：真实意见系统很少达到同质性，因为基本投票者模型省略了关键机制。纳入[狂热者（不灵活的代理人）](https://doi.org/10.1103/PhysRevE.81.066120)或[自发意见变化](https://doi.org/10.1088/1742-5468/2007/07/P07023)（模拟外部媒体）的扩展可防止吸收并维持分裂。[Deffuant-Weisbuch有界信心模型](https://doi.org/10.1142/S0219525900000078)通过将影响限制在相似意见范围内来增加现实性，产生稳定的多元主义而非共识。
 
