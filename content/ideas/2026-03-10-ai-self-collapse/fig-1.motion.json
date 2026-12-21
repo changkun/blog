@@ -1,0 +1,366 @@
+{
+  "control": "play",
+  "duration": 1,
+  "hold": 1.9,
+  "frames": [
+    {
+      "label": {
+        "en": "An agent scans the repository and makes tasks.",
+        "zh": "Ideation Agent 扫描仓库，提出任务。"
+      },
+      "set": {
+        "box-auto-commit": {
+          "stroke-width": "2"
+        },
+        "box-auto-test": {
+          "stroke-width": "2"
+        },
+        "box-backlog": {
+          "stroke-width": "2"
+        },
+        "box-ideation": {
+          "stroke-width": "5"
+        },
+        "box-implementing": {
+          "stroke-width": "2"
+        },
+        "box-repository": {
+          "stroke-width": "2"
+        },
+        "missing-anchors": {
+          "opacity": "0.25"
+        },
+        "on-auto-commit": {
+          "opacity": "0"
+        },
+        "on-auto-test": {
+          "opacity": "0"
+        },
+        "on-backlog": {
+          "opacity": "0"
+        },
+        "on-ideation": {
+          "opacity": "0"
+        },
+        "on-implementing": {
+          "opacity": "0"
+        },
+        "on-repository": {
+          "opacity": "0"
+        },
+        "review": {
+          "opacity": "0.25"
+        },
+        "task-auto-commit": {
+          "cx": "386",
+          "cy": "190"
+        },
+        "task-auto-test": {
+          "cx": "462",
+          "cy": "104"
+        },
+        "task-backlog": {
+          "cx": "174",
+          "cy": "64"
+        },
+        "task-ideation": {
+          "cx": "98",
+          "cy": "150"
+        },
+        "task-implementing": {
+          "cx": "356",
+          "cy": "64"
+        },
+        "task-repository": {
+          "cx": "204",
+          "cy": "190"
+        },
+        "users": {
+          "opacity": "0.25"
+        },
+        "vision": {
+          "opacity": "0.25"
+        }
+      },
+      "jump": [
+        "on-auto-commit",
+        "on-auto-test",
+        "on-backlog",
+        "on-ideation",
+        "on-implementing",
+        "on-repository",
+        "task-auto-commit",
+        "task-auto-test",
+        "task-backlog",
+        "task-ideation",
+        "task-implementing",
+        "task-repository"
+      ]
+    },
+    {
+      "label": {
+        "en": "A task joins the backlog, ordered by priority.",
+        "zh": "任务进入 backlog，按优先级排序。"
+      },
+      "set": {
+        "box-auto-commit": {
+          "stroke-width": "2"
+        },
+        "box-auto-test": {
+          "stroke-width": "2"
+        },
+        "box-backlog": {
+          "stroke-width": "5"
+        },
+        "box-ideation": {
+          "stroke-width": "2"
+        },
+        "box-implementing": {
+          "stroke-width": "2"
+        },
+        "box-repository": {
+          "stroke-width": "2"
+        },
+        "on-backlog": {
+          "opacity": "1"
+        },
+        "task-backlog": {
+          "cx": "204",
+          "cy": "64"
+        }
+      },
+      "jump": [
+        "on-backlog"
+      ]
+    },
+    {
+      "label": {
+        "en": "The task with top priority starts by itself.",
+        "zh": "优先级最高的任务自动开始实现。"
+      },
+      "set": {
+        "box-auto-commit": {
+          "stroke-width": "2"
+        },
+        "box-auto-test": {
+          "stroke-width": "2"
+        },
+        "box-backlog": {
+          "stroke-width": "2"
+        },
+        "box-ideation": {
+          "stroke-width": "2"
+        },
+        "box-implementing": {
+          "stroke-width": "5"
+        },
+        "box-repository": {
+          "stroke-width": "2"
+        },
+        "on-backlog": {
+          "opacity": "0"
+        },
+        "on-implementing": {
+          "opacity": "1"
+        },
+        "task-implementing": {
+          "cx": "386",
+          "cy": "64"
+        }
+      },
+      "jump": [
+        "on-backlog",
+        "on-implementing"
+      ]
+    },
+    {
+      "label": {
+        "en": "Tests run by themselves.",
+        "zh": "系统自动去跑测试。"
+      },
+      "set": {
+        "box-auto-commit": {
+          "stroke-width": "2"
+        },
+        "box-auto-test": {
+          "stroke-width": "5"
+        },
+        "box-backlog": {
+          "stroke-width": "2"
+        },
+        "box-ideation": {
+          "stroke-width": "2"
+        },
+        "box-implementing": {
+          "stroke-width": "2"
+        },
+        "box-repository": {
+          "stroke-width": "2"
+        },
+        "on-auto-test": {
+          "opacity": "1"
+        },
+        "on-implementing": {
+          "opacity": "0"
+        },
+        "task-auto-test": {
+          "cx": "462",
+          "cy": "150"
+        }
+      },
+      "jump": [
+        "on-auto-test",
+        "on-implementing"
+      ]
+    },
+    {
+      "label": {
+        "en": "If the commit rules are met, it is committed.",
+        "zh": "符合提交规则，就自动提交。"
+      },
+      "set": {
+        "box-auto-commit": {
+          "stroke-width": "5"
+        },
+        "box-auto-test": {
+          "stroke-width": "2"
+        },
+        "box-backlog": {
+          "stroke-width": "2"
+        },
+        "box-ideation": {
+          "stroke-width": "2"
+        },
+        "box-implementing": {
+          "stroke-width": "2"
+        },
+        "box-repository": {
+          "stroke-width": "2"
+        },
+        "on-auto-commit": {
+          "opacity": "1"
+        },
+        "on-auto-test": {
+          "opacity": "0"
+        },
+        "task-auto-commit": {
+          "cx": "356",
+          "cy": "190"
+        }
+      },
+      "jump": [
+        "on-auto-commit",
+        "on-auto-test"
+      ]
+    },
+    {
+      "label": {
+        "en": "The change is now part of the repository.",
+        "zh": "改动进入了仓库。"
+      },
+      "set": {
+        "box-auto-commit": {
+          "stroke-width": "2"
+        },
+        "box-auto-test": {
+          "stroke-width": "2"
+        },
+        "box-backlog": {
+          "stroke-width": "2"
+        },
+        "box-ideation": {
+          "stroke-width": "2"
+        },
+        "box-implementing": {
+          "stroke-width": "2"
+        },
+        "box-repository": {
+          "stroke-width": "5"
+        },
+        "on-auto-commit": {
+          "opacity": "0"
+        },
+        "on-repository": {
+          "opacity": "1"
+        },
+        "task-repository": {
+          "cx": "174",
+          "cy": "190"
+        }
+      },
+      "jump": [
+        "on-auto-commit",
+        "on-repository"
+      ]
+    },
+    {
+      "label": {
+        "en": "The agent scans it again. No person took part.",
+        "zh": "仓库再次被扫描，全程没有人参与。"
+      },
+      "set": {
+        "box-auto-commit": {
+          "stroke-width": "2"
+        },
+        "box-auto-test": {
+          "stroke-width": "2"
+        },
+        "box-backlog": {
+          "stroke-width": "2"
+        },
+        "box-ideation": {
+          "stroke-width": "5"
+        },
+        "box-implementing": {
+          "stroke-width": "2"
+        },
+        "box-repository": {
+          "stroke-width": "2"
+        },
+        "on-ideation": {
+          "opacity": "1"
+        },
+        "on-repository": {
+          "opacity": "0"
+        },
+        "task-ideation": {
+          "cx": "98",
+          "cy": "104"
+        }
+      },
+      "jump": [
+        "on-ideation",
+        "on-repository"
+      ]
+    },
+    {
+      "label": {
+        "en": "Nothing in the loop checks if the work is relevant.",
+        "zh": "回路里没有任何东西验证相关性。"
+      },
+      "set": {
+        "box-ideation": {
+          "stroke-width": "2"
+        },
+        "missing-anchors": {
+          "opacity": "1"
+        },
+        "on-ideation": {
+          "opacity": "0"
+        },
+        "review": {
+          "opacity": "1"
+        },
+        "users": {
+          "opacity": "1"
+        },
+        "vision": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "on-ideation"
+      ]
+    }
+  ]
+}
