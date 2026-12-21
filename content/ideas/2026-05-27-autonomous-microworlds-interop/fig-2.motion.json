@@ -1,0 +1,154 @@
+{
+  "control": "play",
+  "duration": 1,
+  "hold": 1.9,
+  "frames": [
+    {
+      "label": {
+        "en": "There is one decision to pass on.",
+        "zh": "这里有一个要传出去的决策。"
+      },
+      "set": {
+        "handled": {
+          "opacity": "0"
+        },
+        "means-a": {
+          "opacity": "0"
+        },
+        "means-b": {
+          "opacity": "0"
+        },
+        "means-c": {
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The same decision goes out to three worlds.",
+        "zh": "同一个决策传向三个小世界。"
+      },
+      "set": {
+        "go-a": {
+          "cx": "252",
+          "cy": "156.73"
+        },
+        "go-a-on": {
+          "opacity": "1"
+        },
+        "go-b": {
+          "cx": "252",
+          "cy": "210"
+        },
+        "go-b-on": {
+          "opacity": "1"
+        },
+        "go-c": {
+          "cx": "252",
+          "cy": "263.27"
+        },
+        "go-c-on": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "go-a-on",
+        "go-b-on",
+        "go-c-on"
+      ]
+    },
+    {
+      "label": {
+        "en": "At the boundary it is translated and tracked.",
+        "zh": "在边界上，它被翻译、追踪。"
+      },
+      "set": {
+        "handled": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "World A reads it as an efficiency gain.",
+        "zh": "小世界 A 把它理解为效率提升。"
+      },
+      "set": {
+        "go-a": {
+          "cx": "304",
+          "cy": "126.7"
+        },
+        "means-a": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "World B reads it as risk exposure.",
+        "zh": "小世界 B 把它理解为风险暴露。"
+      },
+      "set": {
+        "go-b": {
+          "cx": "304",
+          "cy": "210"
+        },
+        "means-b": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "World C reads it as resource reallocation.",
+        "zh": "小世界 C 把它理解为资源重新分配。"
+      },
+      "set": {
+        "go-c": {
+          "cx": "304",
+          "cy": "293.3"
+        },
+        "means-c": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "One decision, three readings, each understood.",
+        "zh": "一个决策，三种理解，都能看懂。"
+      },
+      "set": {
+        "go-a": {
+          "cx": "190",
+          "cy": "192.54"
+        },
+        "go-a-on": {
+          "opacity": "0"
+        },
+        "go-b": {
+          "cx": "190",
+          "cy": "210"
+        },
+        "go-b-on": {
+          "opacity": "0"
+        },
+        "go-c": {
+          "cx": "190",
+          "cy": "227.46"
+        },
+        "go-c-on": {
+          "opacity": "0"
+        }
+      },
+      "jump": [
+        "go-a",
+        "go-a-on",
+        "go-b",
+        "go-b-on",
+        "go-c",
+        "go-c-on"
+      ]
+    }
+  ]
+}
