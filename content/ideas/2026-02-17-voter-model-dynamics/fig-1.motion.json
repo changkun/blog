@@ -1,0 +1,663 @@
+{
+  "control": "play",
+  "duration": 0.9,
+  "hold": 2.2,
+  "frames": [
+    {
+      "label": {
+        "en": "A chosen voter copies its neighbor's opinion 1.",
+        "zh": "被选中的选民复制了邻居的观点 1。"
+      },
+      "set": {
+        "l-a": {
+          "fill": "#1a1a1a"
+        },
+        "l-b": {
+          "fill": "#ffffff"
+        },
+        "l-c": {
+          "fill": "#ffffff"
+        },
+        "l-d": {
+          "fill": "#ffffff"
+        },
+        "l-e": {
+          "fill": "#1a1a1a"
+        },
+        "l-f": {
+          "fill": "#ffffff"
+        },
+        "l-g": {
+          "fill": "#1a1a1a"
+        },
+        "l-h": {
+          "fill": "#ffffff"
+        },
+        "neighbor-label": {
+          "opacity": "1",
+          "x": "250",
+          "y": "324"
+        },
+        "pick": {
+          "opacity": "1",
+          "x1": "40",
+          "x2": "200",
+          "y1": "280",
+          "y2": "280"
+        },
+        "r-a": {
+          "fill": "#1a1a1a"
+        },
+        "r-b": {
+          "fill": "#ffffff"
+        },
+        "r-c": {
+          "fill": "#ffffff"
+        },
+        "r-d": {
+          "fill": "#ffffff"
+        },
+        "r-e": {
+          "fill": "#1a1a1a"
+        },
+        "r-f": {
+          "fill": "#ffffff"
+        },
+        "r-g": {
+          "fill": "#1a1a1a"
+        },
+        "r-h": {
+          "fill": "#1a1a1a"
+        },
+        "ring-l": {
+          "cx": "40",
+          "cy": "280",
+          "opacity": "1"
+        },
+        "ring-r": {
+          "cx": "330",
+          "cy": "280",
+          "opacity": "1"
+        },
+        "voter-label": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Another voter copies a neighbor holding opinion 1.",
+        "zh": "另一名选民复制了持观点 1 的邻居。"
+      },
+      "set": {
+        "l-a": {
+          "fill": "#1a1a1a"
+        },
+        "l-b": {
+          "fill": "#ffffff"
+        },
+        "l-c": {
+          "fill": "#ffffff"
+        },
+        "l-d": {
+          "fill": "#ffffff"
+        },
+        "l-e": {
+          "fill": "#1a1a1a"
+        },
+        "l-f": {
+          "fill": "#ffffff"
+        },
+        "l-g": {
+          "fill": "#1a1a1a"
+        },
+        "l-h": {
+          "fill": "#1a1a1a"
+        },
+        "neighbor-label": {
+          "opacity": "1"
+        },
+        "pick": {
+          "opacity": "1",
+          "x1": "100",
+          "x2": "210",
+          "y1": "190",
+          "y2": "140"
+        },
+        "r-a": {
+          "fill": "#1a1a1a"
+        },
+        "r-b": {
+          "fill": "#ffffff"
+        },
+        "r-c": {
+          "fill": "#1a1a1a"
+        },
+        "r-d": {
+          "fill": "#ffffff"
+        },
+        "r-e": {
+          "fill": "#1a1a1a"
+        },
+        "r-f": {
+          "fill": "#ffffff"
+        },
+        "r-g": {
+          "fill": "#1a1a1a"
+        },
+        "r-h": {
+          "fill": "#1a1a1a"
+        },
+        "ring-l": {
+          "cx": "100",
+          "cy": "190",
+          "opacity": "1"
+        },
+        "ring-r": {
+          "cx": "390",
+          "cy": "190",
+          "opacity": "1"
+        },
+        "voter-label": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "pick",
+        "ring-l",
+        "ring-r"
+      ]
+    },
+    {
+      "label": {
+        "en": "A voter can also copy opinion 0 and switch back.",
+        "zh": "选民也可能复制观点 0，又变回去。"
+      },
+      "set": {
+        "l-a": {
+          "fill": "#1a1a1a"
+        },
+        "l-b": {
+          "fill": "#ffffff"
+        },
+        "l-c": {
+          "fill": "#1a1a1a"
+        },
+        "l-d": {
+          "fill": "#ffffff"
+        },
+        "l-e": {
+          "fill": "#1a1a1a"
+        },
+        "l-f": {
+          "fill": "#ffffff"
+        },
+        "l-g": {
+          "fill": "#1a1a1a"
+        },
+        "l-h": {
+          "fill": "#1a1a1a"
+        },
+        "neighbor-label": {
+          "opacity": "1"
+        },
+        "pick": {
+          "opacity": "1",
+          "x1": "210",
+          "x2": "130",
+          "y1": "140",
+          "y2": "110"
+        },
+        "r-a": {
+          "fill": "#1a1a1a"
+        },
+        "r-b": {
+          "fill": "#ffffff"
+        },
+        "r-c": {
+          "fill": "#1a1a1a"
+        },
+        "r-d": {
+          "fill": "#ffffff"
+        },
+        "r-e": {
+          "fill": "#ffffff"
+        },
+        "r-f": {
+          "fill": "#ffffff"
+        },
+        "r-g": {
+          "fill": "#1a1a1a"
+        },
+        "r-h": {
+          "fill": "#1a1a1a"
+        },
+        "ring-l": {
+          "cx": "210",
+          "cy": "140",
+          "opacity": "1"
+        },
+        "ring-r": {
+          "cx": "500",
+          "cy": "140",
+          "opacity": "1"
+        },
+        "voter-label": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "pick",
+        "ring-l",
+        "ring-r"
+      ]
+    },
+    {
+      "label": {
+        "en": "A voter holding 0 copies a neighbor holding 1.",
+        "zh": "一名持观点 0 的选民复制了持观点 1 的邻居。"
+      },
+      "set": {
+        "l-a": {
+          "fill": "#1a1a1a"
+        },
+        "l-b": {
+          "fill": "#ffffff"
+        },
+        "l-c": {
+          "fill": "#1a1a1a"
+        },
+        "l-d": {
+          "fill": "#ffffff"
+        },
+        "l-e": {
+          "fill": "#ffffff"
+        },
+        "l-f": {
+          "fill": "#ffffff"
+        },
+        "l-g": {
+          "fill": "#1a1a1a"
+        },
+        "l-h": {
+          "fill": "#1a1a1a"
+        },
+        "neighbor-label": {
+          "opacity": "1"
+        },
+        "pick": {
+          "opacity": "1",
+          "x1": "130",
+          "x2": "40",
+          "y1": "110",
+          "y2": "120"
+        },
+        "r-a": {
+          "fill": "#1a1a1a"
+        },
+        "r-b": {
+          "fill": "#1a1a1a"
+        },
+        "r-c": {
+          "fill": "#1a1a1a"
+        },
+        "r-d": {
+          "fill": "#ffffff"
+        },
+        "r-e": {
+          "fill": "#ffffff"
+        },
+        "r-f": {
+          "fill": "#ffffff"
+        },
+        "r-g": {
+          "fill": "#1a1a1a"
+        },
+        "r-h": {
+          "fill": "#1a1a1a"
+        },
+        "ring-l": {
+          "cx": "130",
+          "cy": "110",
+          "opacity": "1"
+        },
+        "ring-r": {
+          "cx": "420",
+          "cy": "110",
+          "opacity": "1"
+        },
+        "voter-label": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "pick",
+        "ring-l",
+        "ring-r"
+      ]
+    },
+    {
+      "label": {
+        "en": "The voter that switched back copies opinion 1 again.",
+        "zh": "刚变回的选民再次复制了观点 1。"
+      },
+      "set": {
+        "l-a": {
+          "fill": "#1a1a1a"
+        },
+        "l-b": {
+          "fill": "#1a1a1a"
+        },
+        "l-c": {
+          "fill": "#1a1a1a"
+        },
+        "l-d": {
+          "fill": "#ffffff"
+        },
+        "l-e": {
+          "fill": "#ffffff"
+        },
+        "l-f": {
+          "fill": "#ffffff"
+        },
+        "l-g": {
+          "fill": "#1a1a1a"
+        },
+        "l-h": {
+          "fill": "#1a1a1a"
+        },
+        "neighbor-label": {
+          "opacity": "1"
+        },
+        "pick": {
+          "opacity": "1",
+          "x1": "210",
+          "x2": "100",
+          "y1": "140",
+          "y2": "190"
+        },
+        "r-a": {
+          "fill": "#1a1a1a"
+        },
+        "r-b": {
+          "fill": "#1a1a1a"
+        },
+        "r-c": {
+          "fill": "#1a1a1a"
+        },
+        "r-d": {
+          "fill": "#ffffff"
+        },
+        "r-e": {
+          "fill": "#1a1a1a"
+        },
+        "r-f": {
+          "fill": "#ffffff"
+        },
+        "r-g": {
+          "fill": "#1a1a1a"
+        },
+        "r-h": {
+          "fill": "#1a1a1a"
+        },
+        "ring-l": {
+          "cx": "210",
+          "cy": "140",
+          "opacity": "1"
+        },
+        "ring-r": {
+          "cx": "500",
+          "cy": "140",
+          "opacity": "1"
+        },
+        "voter-label": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "pick",
+        "ring-l",
+        "ring-r"
+      ]
+    },
+    {
+      "label": {
+        "en": "Another voter switches to opinion 1.",
+        "zh": "又一名选民改持观点 1。"
+      },
+      "set": {
+        "l-a": {
+          "fill": "#1a1a1a"
+        },
+        "l-b": {
+          "fill": "#1a1a1a"
+        },
+        "l-c": {
+          "fill": "#1a1a1a"
+        },
+        "l-d": {
+          "fill": "#ffffff"
+        },
+        "l-e": {
+          "fill": "#1a1a1a"
+        },
+        "l-f": {
+          "fill": "#ffffff"
+        },
+        "l-g": {
+          "fill": "#1a1a1a"
+        },
+        "l-h": {
+          "fill": "#1a1a1a"
+        },
+        "neighbor-label": {
+          "opacity": "1"
+        },
+        "pick": {
+          "opacity": "1",
+          "x1": "230",
+          "x2": "210",
+          "y1": "215",
+          "y2": "140"
+        },
+        "r-a": {
+          "fill": "#1a1a1a"
+        },
+        "r-b": {
+          "fill": "#1a1a1a"
+        },
+        "r-c": {
+          "fill": "#1a1a1a"
+        },
+        "r-d": {
+          "fill": "#ffffff"
+        },
+        "r-e": {
+          "fill": "#1a1a1a"
+        },
+        "r-f": {
+          "fill": "#1a1a1a"
+        },
+        "r-g": {
+          "fill": "#1a1a1a"
+        },
+        "r-h": {
+          "fill": "#1a1a1a"
+        },
+        "ring-l": {
+          "cx": "230",
+          "cy": "215",
+          "opacity": "1"
+        },
+        "ring-r": {
+          "cx": "520",
+          "cy": "215",
+          "opacity": "1"
+        },
+        "voter-label": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "pick",
+        "ring-l",
+        "ring-r"
+      ]
+    },
+    {
+      "label": {
+        "en": "The last voter holding 0 switches to 1.",
+        "zh": "最后一名持观点 0 的选民改持观点 1。"
+      },
+      "set": {
+        "l-a": {
+          "fill": "#1a1a1a"
+        },
+        "l-b": {
+          "fill": "#1a1a1a"
+        },
+        "l-c": {
+          "fill": "#1a1a1a"
+        },
+        "l-d": {
+          "fill": "#ffffff"
+        },
+        "l-e": {
+          "fill": "#1a1a1a"
+        },
+        "l-f": {
+          "fill": "#1a1a1a"
+        },
+        "l-g": {
+          "fill": "#1a1a1a"
+        },
+        "l-h": {
+          "fill": "#1a1a1a"
+        },
+        "neighbor-label": {
+          "opacity": "1"
+        },
+        "pick": {
+          "opacity": "1",
+          "x1": "170",
+          "x2": "230",
+          "y1": "215",
+          "y2": "215"
+        },
+        "r-a": {
+          "fill": "#1a1a1a"
+        },
+        "r-b": {
+          "fill": "#1a1a1a"
+        },
+        "r-c": {
+          "fill": "#1a1a1a"
+        },
+        "r-d": {
+          "fill": "#1a1a1a"
+        },
+        "r-e": {
+          "fill": "#1a1a1a"
+        },
+        "r-f": {
+          "fill": "#1a1a1a"
+        },
+        "r-g": {
+          "fill": "#1a1a1a"
+        },
+        "r-h": {
+          "fill": "#1a1a1a"
+        },
+        "ring-l": {
+          "cx": "170",
+          "cy": "215",
+          "opacity": "1"
+        },
+        "ring-r": {
+          "cx": "460",
+          "cy": "215",
+          "opacity": "1"
+        },
+        "voter-label": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "pick",
+        "ring-l",
+        "ring-r"
+      ]
+    },
+    {
+      "label": {
+        "en": "Consensus: every neighbor agrees, so no update can change an opinion.",
+        "zh": "达成共识：邻居意见全都一致，再没有更新能改变观点。"
+      },
+      "set": {
+        "l-a": {
+          "fill": "#1a1a1a"
+        },
+        "l-b": {
+          "fill": "#1a1a1a"
+        },
+        "l-c": {
+          "fill": "#1a1a1a"
+        },
+        "l-d": {
+          "fill": "#1a1a1a"
+        },
+        "l-e": {
+          "fill": "#1a1a1a"
+        },
+        "l-f": {
+          "fill": "#1a1a1a"
+        },
+        "l-g": {
+          "fill": "#1a1a1a"
+        },
+        "l-h": {
+          "fill": "#1a1a1a"
+        },
+        "neighbor-label": {
+          "opacity": "0"
+        },
+        "pick": {
+          "opacity": "0"
+        },
+        "r-a": {
+          "fill": "#1a1a1a"
+        },
+        "r-b": {
+          "fill": "#1a1a1a"
+        },
+        "r-c": {
+          "fill": "#1a1a1a"
+        },
+        "r-d": {
+          "fill": "#1a1a1a"
+        },
+        "r-e": {
+          "fill": "#1a1a1a"
+        },
+        "r-f": {
+          "fill": "#1a1a1a"
+        },
+        "r-g": {
+          "fill": "#1a1a1a"
+        },
+        "r-h": {
+          "fill": "#1a1a1a"
+        },
+        "ring-l": {
+          "opacity": "0"
+        },
+        "ring-r": {
+          "opacity": "0"
+        },
+        "voter-label": {
+          "opacity": "0"
+        }
+      }
+    }
+  ]
+}
