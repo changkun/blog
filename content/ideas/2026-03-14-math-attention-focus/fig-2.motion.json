@@ -1,0 +1,186 @@
+{
+  "control": "play",
+  "duration": 1,
+  "hold": 1.7,
+  "frames": [
+    {
+      "label": {
+        "en": "You read: there is ink on the page.",
+        "zh": "你在读书：页面上是墨迹。"
+      },
+      "set": {
+        "p": {
+          "cx": "200",
+          "cy": "116"
+        },
+        "p-on": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "p-on"
+      ]
+    },
+    {
+      "label": {
+        "en": "The ink reaches the brain as primary stimuli.",
+        "zh": "墨迹作为主要刺激进入大脑。"
+      },
+      "set": {
+        "p": {
+          "cx": "268",
+          "cy": "116"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The connectome produces thoughts and images.",
+        "zh": "突触连接组产生思绪和意象。"
+      },
+      "set": {
+        "d": {
+          "cx": "352",
+          "cy": "210"
+        },
+        "d-on": {
+          "opacity": "1"
+        },
+        "p": {
+          "cx": "200",
+          "cy": "116"
+        },
+        "p-on": {
+          "opacity": "0"
+        }
+      },
+      "jump": [
+        "d-on",
+        "p",
+        "p-on"
+      ]
+    },
+    {
+      "label": {
+        "en": "These reshape the connectome in turn.",
+        "zh": "它们反过来重构突触连接组。"
+      },
+      "set": {
+        "d": {
+          "cx": "352",
+          "cy": "156"
+        },
+        "d-on": {
+          "opacity": "0"
+        },
+        "u": {
+          "cx": "484",
+          "cy": "170"
+        },
+        "u-on": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "d",
+        "d-on",
+        "u-on"
+      ]
+    },
+    {
+      "label": {
+        "en": "The book is closed, and no more ink comes in.",
+        "zh": "书合上了，不再有墨迹进来。"
+      },
+      "set": {
+        "arrival": {
+          "opacity": "0.25"
+        },
+        "outside": {
+          "opacity": "0.25"
+        },
+        "u": {
+          "cx": "484",
+          "cy": "224"
+        },
+        "u-on": {
+          "opacity": "0"
+        }
+      },
+      "jump": [
+        "u",
+        "u-on"
+      ]
+    },
+    {
+      "label": {
+        "en": "Thoughts keep coming all the same.",
+        "zh": "思绪仍在不断产生。"
+      },
+      "set": {
+        "d": {
+          "cx": "352",
+          "cy": "210"
+        },
+        "d-on": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "d-on"
+      ]
+    },
+    {
+      "label": {
+        "en": "They reshape the connectome again and again.",
+        "zh": "它们一次次重构突触连接组。"
+      },
+      "set": {
+        "d": {
+          "cx": "352",
+          "cy": "156"
+        },
+        "d-on": {
+          "opacity": "0"
+        },
+        "u": {
+          "cx": "484",
+          "cy": "170"
+        },
+        "u-on": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "d",
+        "d-on",
+        "u-on"
+      ]
+    },
+    {
+      "label": {
+        "en": "This can go on for minutes, or for years.",
+        "zh": "这可以持续几分钟，也可以是数年。"
+      },
+      "set": {
+        "arrival": {
+          "opacity": "1"
+        },
+        "outside": {
+          "opacity": "1"
+        },
+        "u": {
+          "cx": "484",
+          "cy": "224"
+        },
+        "u-on": {
+          "opacity": "0"
+        }
+      },
+      "jump": [
+        "u",
+        "u-on"
+      ]
+    }
+  ]
+}
