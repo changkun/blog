@@ -1,0 +1,407 @@
+{
+  "control": "play",
+  "duration": 0.9,
+  "hold": 1.9,
+  "frames": [
+    {
+      "label": {
+        "en": "At rest: a flat surface, and a ball in a bowl.",
+        "zh": "静止时：左边平坦，右边小球停在盆底。"
+      },
+      "set": {
+        "back-l": {
+          "opacity": "0"
+        },
+        "back-label": {
+          "opacity": "0"
+        },
+        "back-r": {
+          "opacity": "0"
+        },
+        "ball": {
+          "transform": "rotate(0.00 417 189.81)"
+        },
+        "comp": {
+          "opacity": "0",
+          "y1": "266",
+          "y2": "240"
+        },
+        "comp-label": {
+          "opacity": "0"
+        },
+        "nudge-l": {
+          "opacity": "0"
+        },
+        "nudge-label": {
+          "opacity": "0"
+        },
+        "nudge-r": {
+          "opacity": "0"
+        },
+        "pressure": {
+          "opacity": "0"
+        },
+        "steer": {
+          "opacity": "0",
+          "y2": "235"
+        },
+        "steer-label": {
+          "opacity": "0"
+        },
+        "surface": {
+          "d": "M24 280 Q52 280 64 280 Q80 280 96 280 Q108 280 140 280 Q172 280 184 280 Q200 280 216 280 Q228 280 260 280"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Left: steering pushes one point down.",
+        "zh": "左边：引导把某一点压下去。"
+      },
+      "set": {
+        "back-l": {
+          "opacity": "0"
+        },
+        "back-label": {
+          "opacity": "0"
+        },
+        "back-r": {
+          "opacity": "0"
+        },
+        "ball": {
+          "transform": "rotate(0.00 417 189.81)"
+        },
+        "comp": {
+          "opacity": "0",
+          "y1": "266",
+          "y2": "240"
+        },
+        "comp-label": {
+          "opacity": "0"
+        },
+        "nudge-l": {
+          "opacity": "0"
+        },
+        "nudge-label": {
+          "opacity": "0"
+        },
+        "nudge-r": {
+          "opacity": "0"
+        },
+        "pressure": {
+          "opacity": "0"
+        },
+        "steer": {
+          "opacity": "1",
+          "y2": "290"
+        },
+        "steer-label": {
+          "opacity": "1"
+        },
+        "surface": {
+          "d": "M24 280 Q52 280 64 298 Q80 320 96 298 Q108 280 140 280 Q172 280 184 280 Q200 280 216 280 Q228 280 260 280"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The pressure moves, and another point rises.",
+        "zh": "压力转移，另一处随之隆起。"
+      },
+      "set": {
+        "back-l": {
+          "opacity": "0"
+        },
+        "back-label": {
+          "opacity": "0"
+        },
+        "back-r": {
+          "opacity": "0"
+        },
+        "ball": {
+          "transform": "rotate(0.00 417 189.81)"
+        },
+        "comp": {
+          "opacity": "1",
+          "y1": "246",
+          "y2": "196"
+        },
+        "comp-label": {
+          "opacity": "1"
+        },
+        "nudge-l": {
+          "opacity": "0"
+        },
+        "nudge-label": {
+          "opacity": "0"
+        },
+        "nudge-r": {
+          "opacity": "0"
+        },
+        "pressure": {
+          "opacity": "1"
+        },
+        "steer": {
+          "opacity": "1",
+          "y2": "290"
+        },
+        "steer-label": {
+          "opacity": "1"
+        },
+        "surface": {
+          "d": "M24 280 Q52 280 64 298 Q80 320 96 298 Q108 280 140 280 Q172 280 184 262 Q200 240 216 262 Q228 280 260 280"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Right: a nudge moves the values off the bottom.",
+        "zh": "右边：扰动把价值推离盆底。"
+      },
+      "set": {
+        "back-l": {
+          "opacity": "0"
+        },
+        "back-label": {
+          "opacity": "0"
+        },
+        "back-r": {
+          "opacity": "0"
+        },
+        "ball": {
+          "transform": "rotate(-30.94 417 189.81)"
+        },
+        "comp": {
+          "opacity": "1",
+          "y1": "246",
+          "y2": "196"
+        },
+        "comp-label": {
+          "opacity": "1"
+        },
+        "nudge-l": {
+          "opacity": "0"
+        },
+        "nudge-label": {
+          "opacity": "1"
+        },
+        "nudge-r": {
+          "opacity": "0"
+        },
+        "pressure": {
+          "opacity": "1"
+        },
+        "steer": {
+          "opacity": "1",
+          "y2": "290"
+        },
+        "steer-label": {
+          "opacity": "1"
+        },
+        "surface": {
+          "d": "M24 280 Q52 280 64 298 Q80 320 96 298 Q108 280 140 280 Q172 280 184 262 Q200 240 216 262 Q228 280 260 280"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The attractor pulls them back to the same place.",
+        "zh": "吸引子把它们拉回同一位置。"
+      },
+      "set": {
+        "back-l": {
+          "opacity": "0"
+        },
+        "back-label": {
+          "opacity": "1"
+        },
+        "back-r": {
+          "opacity": "1"
+        },
+        "ball": {
+          "transform": "rotate(0.00 417 189.81)"
+        },
+        "comp": {
+          "opacity": "1",
+          "y1": "246",
+          "y2": "196"
+        },
+        "comp-label": {
+          "opacity": "1"
+        },
+        "nudge-l": {
+          "opacity": "0"
+        },
+        "nudge-label": {
+          "opacity": "1"
+        },
+        "nudge-r": {
+          "opacity": "0"
+        },
+        "pressure": {
+          "opacity": "1"
+        },
+        "steer": {
+          "opacity": "1",
+          "y2": "290"
+        },
+        "steer-label": {
+          "opacity": "1"
+        },
+        "surface": {
+          "d": "M24 280 Q52 280 64 298 Q80 320 96 298 Q108 280 140 280 Q172 280 184 262 Q200 240 216 262 Q228 280 260 280"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "A nudge the other way moves them again.",
+        "zh": "换个方向再推一次。"
+      },
+      "set": {
+        "back-l": {
+          "opacity": "0"
+        },
+        "back-label": {
+          "opacity": "1"
+        },
+        "back-r": {
+          "opacity": "0"
+        },
+        "ball": {
+          "transform": "rotate(30.94 417 189.81)"
+        },
+        "comp": {
+          "opacity": "1",
+          "y1": "246",
+          "y2": "196"
+        },
+        "comp-label": {
+          "opacity": "1"
+        },
+        "nudge-l": {
+          "opacity": "0"
+        },
+        "nudge-label": {
+          "opacity": "1"
+        },
+        "nudge-r": {
+          "opacity": "0"
+        },
+        "pressure": {
+          "opacity": "1"
+        },
+        "steer": {
+          "opacity": "1",
+          "y2": "290"
+        },
+        "steer-label": {
+          "opacity": "1"
+        },
+        "surface": {
+          "d": "M24 280 Q52 280 64 298 Q80 320 96 298 Q108 280 140 280 Q172 280 184 262 Q200 240 216 262 Q228 280 260 280"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "They return to the same place once more.",
+        "zh": "它们又回到同一位置。"
+      },
+      "set": {
+        "back-l": {
+          "opacity": "1"
+        },
+        "back-label": {
+          "opacity": "1"
+        },
+        "back-r": {
+          "opacity": "0"
+        },
+        "ball": {
+          "transform": "rotate(0.00 417 189.81)"
+        },
+        "comp": {
+          "opacity": "1",
+          "y1": "246",
+          "y2": "196"
+        },
+        "comp-label": {
+          "opacity": "1"
+        },
+        "nudge-l": {
+          "opacity": "0"
+        },
+        "nudge-label": {
+          "opacity": "1"
+        },
+        "nudge-r": {
+          "opacity": "0"
+        },
+        "pressure": {
+          "opacity": "1"
+        },
+        "steer": {
+          "opacity": "1",
+          "y2": "290"
+        },
+        "steer-label": {
+          "opacity": "1"
+        },
+        "surface": {
+          "d": "M24 280 Q52 280 64 298 Q80 320 96 298 Q108 280 140 280 Q172 280 184 262 Q200 240 216 262 Q228 280 260 280"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Left, the problem moved; right, it was undone.",
+        "zh": "左边把问题挤到别处，右边把它拉回。"
+      },
+      "set": {
+        "back-l": {
+          "opacity": "1"
+        },
+        "back-label": {
+          "opacity": "1"
+        },
+        "back-r": {
+          "opacity": "1"
+        },
+        "ball": {
+          "transform": "rotate(0.00 417 189.81)"
+        },
+        "comp": {
+          "opacity": "1",
+          "y1": "246",
+          "y2": "196"
+        },
+        "comp-label": {
+          "opacity": "1"
+        },
+        "nudge-l": {
+          "opacity": "1"
+        },
+        "nudge-label": {
+          "opacity": "1"
+        },
+        "nudge-r": {
+          "opacity": "1"
+        },
+        "pressure": {
+          "opacity": "1"
+        },
+        "steer": {
+          "opacity": "1",
+          "y2": "290"
+        },
+        "steer-label": {
+          "opacity": "1"
+        },
+        "surface": {
+          "d": "M24 280 Q52 280 64 298 Q80 320 96 298 Q108 280 140 280 Q172 280 184 262 Q200 240 216 262 Q228 280 260 280"
+        }
+      }
+    }
+  ]
+}
