@@ -61,9 +61,12 @@
           "opacity": "1"
         },
         "you": {
-          "width": "467"
+          "width": "477"
         }
-      }
+      },
+      "jump": [
+        "meet"
+      ]
     },
     {
       "label": {
