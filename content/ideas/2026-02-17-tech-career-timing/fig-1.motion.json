@@ -1,0 +1,124 @@
+{
+  "control": "play",
+  "duration": 1.4,
+  "hold": 2.3,
+  "frames": [
+    {
+      "label": {
+        "en": "Before the shift there is one path.",
+        "zh": "转变之前，大家走的是同一条线。"
+      },
+      "set": {
+        "early-label": {
+          "opacity": "0"
+        },
+        "gap": {
+          "opacity": "0",
+          "x1": "332",
+          "x2": "332",
+          "y1": "167.5",
+          "y2": "244.1"
+        },
+        "gap-back": {
+          "opacity": "0",
+          "x1": "332",
+          "x2": "332",
+          "y1": "244.1",
+          "y2": "167.5"
+        },
+        "gap-label": {
+          "opacity": "0"
+        },
+        "late-label": {
+          "opacity": "0"
+        },
+        "reveal": {
+          "width": "194"
+        },
+        "shift": {
+          "opacity": "0"
+        },
+        "shift-label": {
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Work shifts from execution to judgment.",
+        "zh": "工作从执行力转向判断力。"
+      },
+      "set": {
+        "reveal": {
+          "width": "204"
+        },
+        "shift": {
+          "opacity": "1"
+        },
+        "shift-label": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Some move early, others are still weighing.",
+        "zh": "有人早早转身，有人还在权衡。"
+      },
+      "set": {
+        "early-label": {
+          "opacity": "1"
+        },
+        "late-label": {
+          "opacity": "1"
+        },
+        "reveal": {
+          "width": "262"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "A gap opens between them.",
+        "zh": "两者之间拉开了差距。"
+      },
+      "set": {
+        "gap": {
+          "opacity": "1"
+        },
+        "gap-back": {
+          "opacity": "1"
+        },
+        "gap-label": {
+          "opacity": "1"
+        },
+        "reveal": {
+          "width": "320"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Over the same time again, it widens even more.",
+        "zh": "再过同样长的时间，差距拉得更大。"
+      },
+      "set": {
+        "gap": {
+          "x1": "392",
+          "x2": "392",
+          "y1": "100",
+          "y2": "266"
+        },
+        "gap-back": {
+          "x1": "392",
+          "x2": "392",
+          "y1": "266",
+          "y2": "100"
+        },
+        "reveal": {
+          "width": "384"
+        }
+      }
+    }
+  ]
+}
