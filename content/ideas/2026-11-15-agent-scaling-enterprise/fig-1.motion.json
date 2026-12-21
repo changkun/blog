@@ -1,0 +1,245 @@
+{
+  "control": "play",
+  "duration": 1.5,
+  "hold": 2.1,
+  "frames": [
+    {
+      "label": {
+        "en": "In a small team, the leader sees everyone.",
+        "zh": "规模小的时候，负责人看得到每个单元。"
+      },
+      "set": {
+        "alert": {
+          "opacity": "0"
+        },
+        "attenuator": {
+          "opacity": "0"
+        },
+        "direct": {
+          "opacity": "1"
+        },
+        "line-1": {
+          "opacity": "0",
+          "stroke-dasharray": "none"
+        },
+        "line-2": {
+          "opacity": "0"
+        },
+        "line-3": {
+          "opacity": "0"
+        },
+        "line-4": {
+          "opacity": "0",
+          "stroke-dasharray": "none"
+        },
+        "middle": {
+          "opacity": "0"
+        },
+        "middle-label": {
+          "opacity": "0"
+        },
+        "passed": {
+          "opacity": "0"
+        },
+        "report-1": {
+          "cx": "229.4",
+          "cy": "270"
+        },
+        "report-2": {
+          "cx": "266.2",
+          "cy": "270"
+        },
+        "report-3": {
+          "cx": "303",
+          "cy": "270"
+        },
+        "report-4": {
+          "cx": "339.8",
+          "cy": "270"
+        },
+        "report-top": {
+          "cy": "150"
+        },
+        "reports": {
+          "opacity": "0"
+        },
+        "sent": {
+          "opacity": "0"
+        },
+        "signal": {
+          "stroke-dashoffset": "0"
+        },
+        "unit-1": {
+          "stroke": "#1a1a1a",
+          "stroke-dasharray": "none"
+        },
+        "unit-4": {
+          "stroke": "#1a1a1a",
+          "stroke-dasharray": "none"
+        },
+        "units-before": {
+          "opacity": "1"
+        },
+        "units-label": {
+          "opacity": "0"
+        }
+      },
+      "jump": [
+        "report-1",
+        "report-2",
+        "report-3",
+        "report-4",
+        "report-top",
+        "signal"
+      ]
+    },
+    {
+      "label": {
+        "en": "As it grows, middle layers come in between.",
+        "zh": "规模扩大后，多出了中间层。"
+      },
+      "set": {
+        "direct": {
+          "opacity": "0"
+        },
+        "line-1": {
+          "opacity": "1"
+        },
+        "line-2": {
+          "opacity": "1"
+        },
+        "line-3": {
+          "opacity": "1"
+        },
+        "line-4": {
+          "opacity": "1"
+        },
+        "middle": {
+          "opacity": "1"
+        },
+        "middle-label": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "direct",
+        "line-1",
+        "line-2",
+        "line-3",
+        "line-4",
+        "middle",
+        "middle-label"
+      ]
+    },
+    {
+      "label": {
+        "en": "Some units slip out of the leader's sight.",
+        "zh": "有些单元脱离了负责人的视线。"
+      },
+      "set": {
+        "line-1": {
+          "stroke-dasharray": "4 3"
+        },
+        "line-4": {
+          "stroke-dasharray": "4 3"
+        },
+        "unit-1": {
+          "stroke": "#6b6b6b",
+          "stroke-dasharray": "4 3"
+        },
+        "unit-4": {
+          "stroke": "#6b6b6b",
+          "stroke-dasharray": "4 3"
+        },
+        "units-before": {
+          "opacity": "0"
+        },
+        "units-label": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "units-before",
+        "units-label"
+      ]
+    },
+    {
+      "label": {
+        "en": "Units send routine reports to the middle layers.",
+        "zh": "各单元把例行汇报交给中间层。"
+      },
+      "set": {
+        "report-1": {
+          "cx": "259.1",
+          "cy": "231.4"
+        },
+        "report-2": {
+          "cx": "274.3",
+          "cy": "231.4"
+        },
+        "report-3": {
+          "cx": "289.5",
+          "cy": "231.4"
+        },
+        "report-4": {
+          "cx": "304.7",
+          "cy": "231.4"
+        },
+        "reports": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "reports"
+      ]
+    },
+    {
+      "label": {
+        "en": "The standard process filters them; few go on up.",
+        "zh": "标准化流程过滤噪音，少数继续向上。"
+      },
+      "set": {
+        "attenuator": {
+          "opacity": "1"
+        },
+        "passed": {
+          "opacity": "1"
+        },
+        "report-top": {
+          "cy": "92"
+        },
+        "reports": {
+          "opacity": "0"
+        }
+      },
+      "jump": [
+        "passed",
+        "reports"
+      ]
+    },
+    {
+      "label": {
+        "en": "A critical signal goes straight to the top.",
+        "zh": "关键信号绕过层级，直达最上层。"
+      },
+      "set": {
+        "alert": {
+          "opacity": "1"
+        },
+        "passed": {
+          "opacity": "0"
+        },
+        "sent": {
+          "opacity": "1"
+        },
+        "signal": {
+          "stroke-dashoffset": "-565"
+        }
+      },
+      "jump": [
+        "passed",
+        "sent"
+      ]
+    }
+  ]
+}
