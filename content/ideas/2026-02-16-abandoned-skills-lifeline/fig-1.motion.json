@@ -1,0 +1,238 @@
+{
+  "control": "play",
+  "duration": 0.9,
+  "hold": 2,
+  "frames": [
+    {
+      "label": {
+        "en": "AI does the coding for the early adopters.",
+        "zh": "AI 替早期采用者写代码。"
+      },
+      "set": {
+        "atrophy": {
+          "opacity": "0"
+        },
+        "down": {
+          "opacity": "0"
+        },
+        "fails": {
+          "opacity": "0"
+        },
+        "head-2": {
+          "opacity": "0"
+        },
+        "help": {
+          "d": "M410,534 Q408,536 406,536",
+          "opacity": "0"
+        },
+        "help-label": {
+          "opacity": "0"
+        },
+        "tail": {
+          "opacity": "0"
+        },
+        "tail-2": {
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "As they rely on it, their own skills fade.",
+        "zh": "他们依赖 AI，自己的技能逐渐退化。"
+      },
+      "set": {
+        "atrophy": {
+          "opacity": "1"
+        },
+        "down": {
+          "opacity": "0"
+        },
+        "fails": {
+          "opacity": "0"
+        },
+        "head-2": {
+          "opacity": "0"
+        },
+        "help": {
+          "d": "M410,534 Q408,536 406,536",
+          "opacity": "0"
+        },
+        "help-label": {
+          "opacity": "0"
+        },
+        "tail": {
+          "opacity": "0"
+        },
+        "tail-2": {
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The long tail still works by hand.",
+        "zh": "长尾人群仍然手工做事，技能还在。"
+      },
+      "set": {
+        "atrophy": {
+          "opacity": "1"
+        },
+        "down": {
+          "opacity": "0"
+        },
+        "fails": {
+          "opacity": "0"
+        },
+        "head-2": {
+          "opacity": "0"
+        },
+        "help": {
+          "d": "M410,534 Q408,536 406,536",
+          "opacity": "0"
+        },
+        "help-label": {
+          "opacity": "0"
+        },
+        "tail": {
+          "opacity": "1"
+        },
+        "tail-2": {
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Then the AI infrastructure fails.",
+        "zh": "后来，AI 基础设施出了故障。"
+      },
+      "set": {
+        "atrophy": {
+          "opacity": "1"
+        },
+        "down": {
+          "opacity": "1"
+        },
+        "fails": {
+          "opacity": "1"
+        },
+        "head-2": {
+          "opacity": "0"
+        },
+        "help": {
+          "d": "M410,534 Q408,536 406,536",
+          "opacity": "0"
+        },
+        "help-label": {
+          "opacity": "0"
+        },
+        "tail": {
+          "opacity": "1"
+        },
+        "tail-2": {
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Early adopters can no longer solve it alone.",
+        "zh": "早期采用者已无法独自解决编码问题。"
+      },
+      "set": {
+        "atrophy": {
+          "opacity": "1"
+        },
+        "down": {
+          "opacity": "1"
+        },
+        "fails": {
+          "opacity": "1"
+        },
+        "head-2": {
+          "opacity": "1"
+        },
+        "help": {
+          "d": "M410,534 Q408,536 406,536",
+          "opacity": "0"
+        },
+        "help-label": {
+          "opacity": "0"
+        },
+        "tail": {
+          "opacity": "1"
+        },
+        "tail-2": {
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Those who kept manual skills still can.",
+        "zh": "保留手工技能的人仍然可以。"
+      },
+      "set": {
+        "atrophy": {
+          "opacity": "1"
+        },
+        "down": {
+          "opacity": "1"
+        },
+        "fails": {
+          "opacity": "1"
+        },
+        "head-2": {
+          "opacity": "1"
+        },
+        "help": {
+          "d": "M410,534 Q408,536 406,536",
+          "opacity": "0"
+        },
+        "help-label": {
+          "opacity": "0"
+        },
+        "tail": {
+          "opacity": "1"
+        },
+        "tail-2": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Now the early adopters depend on their help.",
+        "zh": "早期采用者转而依赖他们的帮助。"
+      },
+      "set": {
+        "atrophy": {
+          "opacity": "1"
+        },
+        "down": {
+          "opacity": "1"
+        },
+        "fails": {
+          "opacity": "1"
+        },
+        "head-2": {
+          "opacity": "1"
+        },
+        "help": {
+          "d": "M410,534 Q300,620 190,540",
+          "opacity": "1"
+        },
+        "help-label": {
+          "opacity": "1"
+        },
+        "tail": {
+          "opacity": "1"
+        },
+        "tail-2": {
+          "opacity": "1"
+        }
+      }
+    }
+  ]
+}
