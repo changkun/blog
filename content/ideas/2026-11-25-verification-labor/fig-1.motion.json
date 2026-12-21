@@ -1,0 +1,91 @@
+{
+  "control": "play",
+  "duration": 1.2,
+  "hold": 2.4,
+  "frames": [
+    {
+      "label": {
+        "en": "Answering directly, a person reaches P.",
+        "zh": "人直接给出答案，只能到 P。"
+      },
+      "set": {
+        "box-np": {
+          "height": "90",
+          "width": "432",
+          "x": "64",
+          "y": "184"
+        },
+        "box-pspace": {
+          "height": "194",
+          "width": "480",
+          "x": "40",
+          "y": "100"
+        },
+        "class-np": {
+          "opacity": "0"
+        },
+        "class-pspace": {
+          "opacity": "0"
+        },
+        "see-np": {
+          "height": "90",
+          "width": "432",
+          "x": "64",
+          "y": "184"
+        },
+        "see-pspace": {
+          "height": "194",
+          "width": "480",
+          "x": "40",
+          "y": "100"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Judging one agent's answer reaches NP.",
+        "zh": "判断一个 agent 给出的解，可以到 NP。"
+      },
+      "set": {
+        "box-np": {
+          "height": "194",
+          "width": "480",
+          "x": "40",
+          "y": "100"
+        },
+        "class-np": {
+          "opacity": "1"
+        },
+        "see-np": {
+          "height": "194",
+          "width": "480",
+          "x": "40",
+          "y": "100"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Judging two agents' debate reaches PSPACE.",
+        "zh": "裁判两个 agent 的辩论，可以到 PSPACE。"
+      },
+      "set": {
+        "box-pspace": {
+          "height": "298",
+          "width": "528",
+          "x": "16",
+          "y": "16"
+        },
+        "class-pspace": {
+          "opacity": "1"
+        },
+        "see-pspace": {
+          "height": "298",
+          "width": "528",
+          "x": "16",
+          "y": "16"
+        }
+      }
+    }
+  ]
+}

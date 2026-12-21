@@ -1,0 +1,112 @@
+{
+  "control": "play",
+  "duration": 1.2,
+  "hold": 2.1,
+  "frames": [
+    {
+      "label": {
+        "en": "An easy-to-verify task costs a lot to generate.",
+        "zh": "容易验证的任务，生成的成本很高。"
+      },
+      "set": {
+        "gen-easy": {
+          "width": "198"
+        },
+        "gen-harder": {
+          "width": "0"
+        },
+        "gen-symmetric": {
+          "width": "0"
+        },
+        "sec-meat-proxy": {
+          "opacity": "0"
+        },
+        "sec-p-time": {
+          "opacity": "0"
+        },
+        "task-harder": {
+          "opacity": "0"
+        },
+        "task-symmetric": {
+          "opacity": "0"
+        },
+        "ver-easy": {
+          "width": "0"
+        },
+        "ver-harder": {
+          "width": "0"
+        },
+        "ver-symmetric": {
+          "width": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Verifying it costs far less, so people can do it.",
+        "zh": "验证的成本低得多，人做得到。"
+      },
+      "set": {
+        "sec-p-time": {
+          "opacity": "1"
+        },
+        "ver-easy": {
+          "width": "48.4"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Some tasks cost as much to verify as to generate.",
+        "zh": "有些任务，验证和生成一样费力。"
+      },
+      "set": {
+        "gen-symmetric": {
+          "width": "132"
+        },
+        "task-symmetric": {
+          "opacity": "1"
+        },
+        "ver-symmetric": {
+          "width": "132"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Others cost little to generate.",
+        "zh": "还有些任务，生成很容易。"
+      },
+      "set": {
+        "gen-harder": {
+          "width": "57.2"
+        },
+        "task-harder": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "But verifying them costs far more.",
+        "zh": "验证起来却费力得多。"
+      },
+      "set": {
+        "ver-harder": {
+          "width": "215.6"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "For both, people tend to forward it unchecked.",
+        "zh": "遇到这两类，人容易不加检查就转发。"
+      },
+      "set": {
+        "sec-meat-proxy": {
+          "opacity": "1"
+        }
+      }
+    }
+  ]
+}
