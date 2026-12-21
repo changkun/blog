@@ -1,0 +1,177 @@
+{
+  "control": "play",
+  "duration": 1.2,
+  "hold": 2.2,
+  "frames": [
+    {
+      "label": {
+        "en": "Before LLMs, accidental work takes most effort.",
+        "zh": "LLM 之前，偶然复杂度占了大部分工作量。"
+      },
+      "set": {
+        "accidental": {
+          "height": "300",
+          "opacity": "0",
+          "y": "130"
+        },
+        "before-line": {
+          "opacity": "0"
+        },
+        "bottleneck": {
+          "opacity": "0"
+        },
+        "compressed": {
+          "opacity": "0"
+        },
+        "essential": {
+          "opacity": "0",
+          "stroke-width": "1.5"
+        },
+        "press": {
+          "opacity": "0",
+          "y1": "134",
+          "y2": "142"
+        },
+        "with-label": {
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Give the same system change to an LLM.",
+        "zh": "把同样的系统变更交给 LLM。"
+      },
+      "set": {
+        "accidental": {
+          "height": "300",
+          "opacity": "1",
+          "y": "130"
+        },
+        "before-line": {
+          "opacity": "0"
+        },
+        "bottleneck": {
+          "opacity": "0"
+        },
+        "compressed": {
+          "opacity": "0"
+        },
+        "essential": {
+          "opacity": "1",
+          "stroke-width": "1.5"
+        },
+        "press": {
+          "opacity": "0",
+          "y1": "134",
+          "y2": "142"
+        },
+        "with-label": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Syntax, recall and tooling shrink to a sliver.",
+        "zh": "语法、记忆、工具链的工作量大幅压缩。"
+      },
+      "set": {
+        "accidental": {
+          "height": "18",
+          "opacity": "1",
+          "y": "412"
+        },
+        "before-line": {
+          "opacity": "1"
+        },
+        "bottleneck": {
+          "opacity": "0"
+        },
+        "compressed": {
+          "opacity": "1"
+        },
+        "essential": {
+          "opacity": "1",
+          "stroke-width": "1.5"
+        },
+        "press": {
+          "opacity": "1",
+          "y1": "170",
+          "y2": "400"
+        },
+        "with-label": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "What to build and how stays just as much work.",
+        "zh": "构建什么、如何组织，一点没有减少。"
+      },
+      "set": {
+        "accidental": {
+          "height": "18",
+          "opacity": "1",
+          "y": "412"
+        },
+        "before-line": {
+          "opacity": "1"
+        },
+        "bottleneck": {
+          "opacity": "0"
+        },
+        "compressed": {
+          "opacity": "1"
+        },
+        "essential": {
+          "opacity": "1",
+          "stroke-width": "5"
+        },
+        "press": {
+          "opacity": "1",
+          "y1": "170",
+          "y2": "400"
+        },
+        "with-label": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "So judgment becomes the new bottleneck.",
+        "zh": "于是，判断力成了新的瓶颈。"
+      },
+      "set": {
+        "accidental": {
+          "height": "18",
+          "opacity": "1",
+          "y": "412"
+        },
+        "before-line": {
+          "opacity": "1"
+        },
+        "bottleneck": {
+          "opacity": "1"
+        },
+        "compressed": {
+          "opacity": "1"
+        },
+        "essential": {
+          "opacity": "1",
+          "stroke-width": "1.5"
+        },
+        "press": {
+          "opacity": "1",
+          "y1": "170",
+          "y2": "400"
+        },
+        "with-label": {
+          "opacity": "1"
+        }
+      }
+    }
+  ]
+}
