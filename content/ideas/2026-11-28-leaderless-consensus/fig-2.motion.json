@@ -39,34 +39,36 @@
       },
       "set": {
         "sent-a": {
-          "opacity": "1",
           "transform": "translate(0 12)"
+        },
+        "sent-a-show": {
+          "opacity": "1"
         },
         "sent-b": {
-          "opacity": "1",
           "transform": "translate(0 12)"
         },
+        "sent-b-show": {
+          "opacity": "1"
+        },
         "sent-c": {
-          "opacity": "1",
           "transform": "translate(0 12)"
+        },
+        "sent-c-show": {
+          "opacity": "1"
         }
-      }
+      },
+      "jump": [
+        "sent-a-show",
+        "sent-b-show",
+        "sent-c-show"
+      ]
     },
     {
       "label": {
-        "en": "Two rounds later, each node has seen them all.",
-        "zh": "两轮之后，每个节点都见过全部提案。"
+        "en": "In this run, all three proposals reach each node.",
+        "zh": "这一次，三份提案都送到了每个节点。"
       },
       "set": {
-        "arrow-a": {
-          "opacity": "1"
-        },
-        "arrow-b": {
-          "opacity": "1"
-        },
-        "arrow-c": {
-          "opacity": "1"
-        },
         "best-a": {
           "opacity": "1"
         },
@@ -85,16 +87,21 @@
         "others-c": {
           "opacity": "1"
         },
-        "sent-a": {
+        "sent-a-show": {
           "opacity": "0"
         },
-        "sent-b": {
+        "sent-b-show": {
           "opacity": "0"
         },
-        "sent-c": {
+        "sent-c-show": {
           "opacity": "0"
         }
-      }
+      },
+      "jump": [
+        "sent-a-show",
+        "sent-b-show",
+        "sent-c-show"
+      ]
     },
     {
       "label": {
@@ -128,22 +135,33 @@
         "after-c": {
           "opacity": "1"
         },
+        "arrow-a": {
+          "opacity": "1"
+        },
+        "arrow-b": {
+          "opacity": "1"
+        },
+        "arrow-c": {
+          "opacity": "1"
+        },
         "best-a": {
-          "opacity": "0",
-          "transform": "translate(0 14)"
+          "opacity": "0"
         },
         "best-b": {
-          "opacity": "0",
-          "transform": "translate(0 14)"
+          "opacity": "0"
         },
         "best-c": {
-          "opacity": "0",
-          "transform": "translate(0 14)"
+          "opacity": "0"
         },
         "rule": {
           "opacity": "1"
         }
-      }
+      },
+      "jump": [
+        "best-a",
+        "best-b",
+        "best-c"
+      ]
     }
   ]
 }
