@@ -1,0 +1,127 @@
+{
+  "control": "play",
+  "duration": 1.4,
+  "hold": 2,
+  "frames": [
+    {
+      "label": {
+        "en": "Thinking starts, and depth builds up.",
+        "zh": "开始思考，思考深度逐渐上升。"
+      },
+      "set": {
+        "depth-curve": {
+          "stroke-dasharray": "813 813",
+          "stroke-dashoffset": "739.38"
+        },
+        "interruption": {
+          "opacity": "0"
+        },
+        "now": {
+          "opacity": "1",
+          "stroke-dashoffset": "-73.62"
+        },
+        "span-reload": {
+          "opacity": "0"
+        },
+        "span-residue": {
+          "opacity": "0"
+        },
+        "undisturbed": {
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Loading the whole problem takes a while.",
+        "zh": "把整个问题装进脑子需要一段时间。"
+      },
+      "set": {
+        "depth-curve": {
+          "stroke-dasharray": "813 813",
+          "stroke-dashoffset": "590.36"
+        },
+        "now": {
+          "opacity": "1",
+          "stroke-dashoffset": "-222.64"
+        },
+        "span-reload": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Once it is loaded, the thinking stays deep.",
+        "zh": "装进去之后，思考深度保持在高位。"
+      },
+      "set": {
+        "depth-curve": {
+          "stroke-dasharray": "813 813",
+          "stroke-dashoffset": "511.85"
+        },
+        "now": {
+          "opacity": "1",
+          "stroke-dashoffset": "-301.15"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "A brief shallow thought drops it to the bottom.",
+        "zh": "一个短暂的浅层想法让深度跌到底部。"
+      },
+      "set": {
+        "depth-curve": {
+          "stroke-dasharray": "813 813",
+          "stroke-dashoffset": "326.64"
+        },
+        "interruption": {
+          "opacity": "1"
+        },
+        "now": {
+          "opacity": "1",
+          "stroke-dashoffset": "-486.36"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Back on the main line, depth has to build again.",
+        "zh": "回到主线后，深度要重新积累。"
+      },
+      "set": {
+        "depth-curve": {
+          "stroke-dasharray": "813 813",
+          "stroke-dashoffset": "212.81"
+        },
+        "now": {
+          "opacity": "1",
+          "stroke-dashoffset": "-600.19"
+        },
+        "undisturbed": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Attention residue keeps it below the old level.",
+        "zh": "注意力残留让深度一直低于原来的水平。"
+      },
+      "set": {
+        "depth-curve": {
+          "stroke-dasharray": "813 813",
+          "stroke-dashoffset": "0"
+        },
+        "now": {
+          "opacity": "1",
+          "stroke-dashoffset": "-811.34"
+        },
+        "span-residue": {
+          "opacity": "1"
+        }
+      }
+    }
+  ]
+}
