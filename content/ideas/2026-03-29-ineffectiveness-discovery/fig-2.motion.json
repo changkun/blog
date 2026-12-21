@@ -1,0 +1,99 @@
+{
+  "control": "play",
+  "duration": 1,
+  "hold": 2.4,
+  "frames": [
+    {
+      "label": {
+        "en": "Model A has three shortcomings.",
+        "zh": "模型 A 有三个短板。"
+      },
+      "set": {
+        "a-label": {
+          "opacity": "0"
+        },
+        "fresh": {
+          "opacity": "0"
+        },
+        "fresh-label": {
+          "opacity": "0"
+        },
+        "gone": {
+          "opacity": "0"
+        },
+        "gone-label": {
+          "opacity": "0"
+        },
+        "harness-for-a": {
+          "opacity": "0",
+          "transform": "translate(0 -16)"
+        },
+        "model-b": {
+          "opacity": "0"
+        },
+        "next-model": {
+          "opacity": "0",
+          "y2": "150"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "A Harness is built to patch exactly these three.",
+        "zh": "于是搭一个 Harness，专门补这三个。"
+      },
+      "set": {
+        "a-label": {
+          "opacity": "1"
+        },
+        "harness-for-a": {
+          "opacity": "1",
+          "transform": "translate(0 0)"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Model B replaces model A; the Harness stays.",
+        "zh": "换成模型 B，Harness 原样保留。"
+      },
+      "set": {
+        "model-b": {
+          "opacity": "1"
+        },
+        "next-model": {
+          "opacity": "1",
+          "y2": "266"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The three are gone, so the Harness only limits.",
+        "zh": "三个短板没了，Harness 成了限制。"
+      },
+      "set": {
+        "gone": {
+          "opacity": "1"
+        },
+        "gone-label": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "New ones show up only when model B is in use.",
+        "zh": "模型 B 的新短板，用时才发现。"
+      },
+      "set": {
+        "fresh": {
+          "opacity": "1"
+        },
+        "fresh-label": {
+          "opacity": "1"
+        }
+      }
+    }
+  ]
+}

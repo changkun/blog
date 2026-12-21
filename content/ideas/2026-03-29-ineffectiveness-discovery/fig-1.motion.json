@@ -1,0 +1,184 @@
+{
+  "control": "play",
+  "duration": 1.1,
+  "hold": 1.8,
+  "frames": [
+    {
+      "label": {
+        "en": "The Harness steers the model.",
+        "zh": "Harness 控制着模型。"
+      },
+      "set": {
+        "harness": {
+          "stroke-width": "4"
+        },
+        "model": {
+          "stroke-width": "4"
+        },
+        "new-model": {
+          "opacity": "0"
+        },
+        "new-model-label": {
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The model produces outputs.",
+        "zh": "模型给出产出。"
+      },
+      "set": {
+        "harness": {
+          "stroke-width": "2"
+        },
+        "model": {
+          "stroke-width": "2"
+        },
+        "outputs": {
+          "stroke-width": "4"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The benchmark measures where they fall short.",
+        "zh": "benchmark 测出产出的短板。"
+      },
+      "set": {
+        "benchmark": {
+          "stroke-width": "4"
+        },
+        "measured": {
+          "stroke-dashoffset": "-122"
+        },
+        "measured-show": {
+          "opacity": "1"
+        },
+        "outputs": {
+          "stroke-width": "2"
+        }
+      },
+      "jump": [
+        "measured-show"
+      ]
+    },
+    {
+      "label": {
+        "en": "The Harness is adjusted to those shortcomings.",
+        "zh": "针对这些短板调整 Harness。"
+      },
+      "set": {
+        "adjusted": {
+          "stroke-dashoffset": "-134"
+        },
+        "adjusted-show": {
+          "opacity": "1"
+        },
+        "benchmark": {
+          "stroke-width": "2"
+        },
+        "harness": {
+          "stroke-width": "4"
+        },
+        "measured-show": {
+          "opacity": "0"
+        }
+      },
+      "jump": [
+        "adjusted-show",
+        "measured-show"
+      ]
+    },
+    {
+      "label": {
+        "en": "Then a new model version arrives from outside.",
+        "zh": "这时，外面来了新的模型版本。"
+      },
+      "set": {
+        "adjusted-show": {
+          "opacity": "0"
+        },
+        "harness": {
+          "stroke-width": "2"
+        },
+        "model": {
+          "stroke-width": "4"
+        },
+        "new-model": {
+          "opacity": "1"
+        },
+        "new-model-label": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "adjusted-show"
+      ]
+    },
+    {
+      "label": {
+        "en": "Its outputs differ, and the Harness no longer fits.",
+        "zh": "产出变了，旧 Harness 不再合适。"
+      },
+      "set": {
+        "model": {
+          "stroke-width": "2"
+        },
+        "outputs": {
+          "stroke-width": "4"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Only the benchmark shows where it falls short.",
+        "zh": "只有 benchmark 能测出新的短板。"
+      },
+      "set": {
+        "benchmark": {
+          "stroke-width": "4"
+        },
+        "measured-again": {
+          "stroke-dashoffset": "-122"
+        },
+        "measured-again-show": {
+          "opacity": "1"
+        },
+        "outputs": {
+          "stroke-width": "2"
+        }
+      },
+      "jump": [
+        "measured-again-show"
+      ]
+    },
+    {
+      "label": {
+        "en": "So the Harness is adjusted once more.",
+        "zh": "于是再次调整 Harness。"
+      },
+      "set": {
+        "adjusted-again": {
+          "stroke-dashoffset": "-134"
+        },
+        "adjusted-again-show": {
+          "opacity": "1"
+        },
+        "benchmark": {
+          "stroke-width": "2"
+        },
+        "harness": {
+          "stroke-width": "4"
+        },
+        "measured-again-show": {
+          "opacity": "0"
+        }
+      },
+      "jump": [
+        "adjusted-again-show",
+        "measured-again-show"
+      ]
+    }
+  ]
+}
