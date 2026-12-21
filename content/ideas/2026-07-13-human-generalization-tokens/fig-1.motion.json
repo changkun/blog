@@ -1,0 +1,104 @@
+{
+  "control": "play",
+  "duration": 1.4,
+  "hold": 2.4,
+  "frames": [
+    {
+      "label": {
+        "en": "With very few examples, neither can do much.",
+        "zh": "样本还很少时，两者都做不了什么。"
+      },
+      "set": {
+        "gap": {
+          "opacity": "0",
+          "x2": "214"
+        },
+        "gap-back": {
+          "opacity": "0",
+          "x1": "214"
+        },
+        "gap-label": {
+          "opacity": "0"
+        },
+        "reveal": {
+          "width": "118"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "A human learner soon reaches this capability.",
+        "zh": "人类学习者很快就有了这种能力。"
+      },
+      "set": {
+        "human-there": {
+          "opacity": "1"
+        },
+        "reveal": {
+          "width": "175.7"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The model needs more examples, and still more.",
+        "zh": "模型还需要更多样本，再多一些。"
+      },
+      "set": {
+        "gap": {
+          "opacity": "1",
+          "x2": "306"
+        },
+        "gap-back": {
+          "opacity": "1",
+          "x1": "306"
+        },
+        "reveal": {
+          "width": "310"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "It gets there after orders of magnitude more.",
+        "zh": "多出几个数量级后，它也达到了。"
+      },
+      "set": {
+        "gap": {
+          "opacity": "1",
+          "x2": "438.7"
+        },
+        "gap-back": {
+          "opacity": "1",
+          "x1": "438.7"
+        },
+        "gap-label": {
+          "opacity": "1"
+        },
+        "model-there": {
+          "opacity": "1"
+        },
+        "reveal": {
+          "width": "449.8"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The capability is the same; the examples are not.",
+        "zh": "能力一样，用掉的样本差得很远。"
+      },
+      "set": {
+        "human-there": {
+          "opacity": "0"
+        },
+        "model-there": {
+          "opacity": "0"
+        },
+        "reveal": {
+          "width": "524"
+        }
+      }
+    }
+  ]
+}
