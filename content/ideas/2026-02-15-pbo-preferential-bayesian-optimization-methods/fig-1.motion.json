@@ -1,0 +1,283 @@
+{
+  "control": "play",
+  "duration": 0.9,
+  "hold": 1.9,
+  "frames": [
+    {
+      "label": {
+        "en": "Before any answer, the belief about f(x) is wide.",
+        "zh": "还没有回答时，对 f(x) 的信念很宽。"
+      },
+      "set": {
+        "a": {
+          "opacity": "0",
+          "transform": "translate(15 47.00)"
+        },
+        "acquire": {
+          "stroke-width": "2"
+        },
+        "b": {
+          "opacity": "0",
+          "transform": "translate(18 1.00)"
+        },
+        "band": {
+          "d": "M120 452 C160 452 170 452 210 452 C250 452 290 452 330 452 L330 582 C290 582 250 582 210 582 C170 582 160 582 120 582 Z"
+        },
+        "compare": {
+          "stroke-width": "2"
+        },
+        "curve": {
+          "d": "M120 517 C160 517 170 517 210 517 C250 517 290 517 330 517"
+        },
+        "propose": {
+          "stroke-width": "2"
+        },
+        "update": {
+          "stroke-width": "2"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Two options, A and B, are proposed.",
+        "zh": "提出一对选项 A 和 B。"
+      },
+      "set": {
+        "a": {
+          "opacity": "1",
+          "transform": "translate(15 47.00)"
+        },
+        "acquire": {
+          "stroke-width": "2"
+        },
+        "b": {
+          "opacity": "1",
+          "transform": "translate(18 1.00)"
+        },
+        "band": {
+          "d": "M120 452 C160 452 170 452 210 452 C250 452 290 452 330 452 L330 582 C290 582 250 582 210 582 C170 582 160 582 120 582 Z"
+        },
+        "compare": {
+          "stroke-width": "2"
+        },
+        "curve": {
+          "d": "M120 517 C160 517 170 517 210 517 C250 517 290 517 330 517"
+        },
+        "propose": {
+          "stroke-width": "5"
+        },
+        "update": {
+          "stroke-width": "2"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "A person says A is better, and gives no score.",
+        "zh": "人只回答 A 更好，不打分。"
+      },
+      "set": {
+        "a": {
+          "opacity": "1",
+          "transform": "translate(15 47.00)"
+        },
+        "acquire": {
+          "stroke-width": "2"
+        },
+        "b": {
+          "opacity": "1",
+          "transform": "translate(18 1.00)"
+        },
+        "band": {
+          "d": "M120 452 C160 452 170 452 210 452 C250 452 290 452 330 452 L330 582 C290 582 250 582 210 582 C170 582 160 582 120 582 Z"
+        },
+        "compare": {
+          "stroke-width": "5"
+        },
+        "curve": {
+          "d": "M120 517 C160 517 170 517 210 517 C250 517 290 517 330 517"
+        },
+        "propose": {
+          "stroke-width": "2"
+        },
+        "update": {
+          "stroke-width": "2"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The answer raises A over B and narrows the band.",
+        "zh": "回答让 A 高于 B，不确定性带变窄。"
+      },
+      "set": {
+        "a": {
+          "opacity": "1",
+          "transform": "translate(15 29.48)"
+        },
+        "acquire": {
+          "stroke-width": "2"
+        },
+        "b": {
+          "opacity": "1",
+          "transform": "translate(18 15.75)"
+        },
+        "band": {
+          "d": "M120 482 C160 476 170 456 210 456 C250 456 290 478 330 486 L330 592 C290 584 250 543 210 543 C170 548 160 580 120 585 Z"
+        },
+        "compare": {
+          "stroke-width": "2"
+        },
+        "curve": {
+          "d": "M120 532 C160 526 170 500 210 498 C250 498 290 532 330 544"
+        },
+        "propose": {
+          "stroke-width": "2"
+        },
+        "update": {
+          "stroke-width": "5"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The acquisition function picks the next pair.",
+        "zh": "采集函数选出下一对选项。"
+      },
+      "set": {
+        "a": {
+          "opacity": "1",
+          "transform": "translate(0 28.00)"
+        },
+        "acquire": {
+          "stroke-width": "5"
+        },
+        "b": {
+          "opacity": "1",
+          "transform": "translate(0 6.62)"
+        },
+        "band": {
+          "d": "M120 482 C160 476 170 456 210 456 C250 456 290 478 330 486 L330 592 C290 584 250 543 210 543 C170 548 160 580 120 585 Z"
+        },
+        "compare": {
+          "stroke-width": "2"
+        },
+        "curve": {
+          "d": "M120 532 C160 526 170 500 210 498 C250 498 290 532 330 544"
+        },
+        "propose": {
+          "stroke-width": "2"
+        },
+        "update": {
+          "stroke-width": "2"
+        }
+      },
+      "jump": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "label": {
+        "en": "The person compares the new pair.",
+        "zh": "人再比较这一对新选项。"
+      },
+      "set": {
+        "a": {
+          "opacity": "1",
+          "transform": "translate(0 28.00)"
+        },
+        "acquire": {
+          "stroke-width": "2"
+        },
+        "b": {
+          "opacity": "1",
+          "transform": "translate(0 6.62)"
+        },
+        "band": {
+          "d": "M120 482 C160 476 170 456 210 456 C250 456 290 478 330 486 L330 592 C290 584 250 543 210 543 C170 548 160 580 120 585 Z"
+        },
+        "compare": {
+          "stroke-width": "5"
+        },
+        "curve": {
+          "d": "M120 532 C160 526 170 500 210 498 C250 498 290 532 330 544"
+        },
+        "propose": {
+          "stroke-width": "2"
+        },
+        "update": {
+          "stroke-width": "2"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "One more answer, and the band is narrower still.",
+        "zh": "又一个回答，信念变得更窄。"
+      },
+      "set": {
+        "a": {
+          "opacity": "1",
+          "transform": "translate(0 0)"
+        },
+        "acquire": {
+          "stroke-width": "2"
+        },
+        "b": {
+          "opacity": "1",
+          "transform": "translate(0 0)"
+        },
+        "band": {
+          "d": "M120 535 C160 515 170 455 210 455 C250 455 290 515 330 510 L330 580 C290 568 250 485 210 485 C170 485 160 565 120 585 Z"
+        },
+        "compare": {
+          "stroke-width": "2"
+        },
+        "curve": {
+          "d": "M120 560 C160 540 170 470 210 470 C250 470 290 540 330 545"
+        },
+        "propose": {
+          "stroke-width": "2"
+        },
+        "update": {
+          "stroke-width": "5"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Comparisons alone reveal the hidden utility.",
+        "zh": "仅凭比较，就学到了隐藏的效用。"
+      },
+      "set": {
+        "a": {
+          "opacity": "1",
+          "transform": "translate(0 0)"
+        },
+        "acquire": {
+          "stroke-width": "2"
+        },
+        "b": {
+          "opacity": "1",
+          "transform": "translate(0 0)"
+        },
+        "band": {
+          "d": "M120 535 C160 515 170 455 210 455 C250 455 290 515 330 510 L330 580 C290 568 250 485 210 485 C170 485 160 565 120 585 Z"
+        },
+        "compare": {
+          "stroke-width": "2"
+        },
+        "curve": {
+          "d": "M120 560 C160 540 170 470 210 470 C250 470 290 540 330 545"
+        },
+        "propose": {
+          "stroke-width": "2"
+        },
+        "update": {
+          "stroke-width": "2"
+        }
+      }
+    }
+  ]
+}
