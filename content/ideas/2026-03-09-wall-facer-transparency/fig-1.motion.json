@@ -1,0 +1,71 @@
+{
+  "control": "play",
+  "duration": 1.4,
+  "hold": 1.9,
+  "frames": [
+    {
+      "label": {
+        "en": "Humans can hide thoughts; Trisolarans cannot.",
+        "zh": "人类能隐藏思想，三体人不能。"
+      },
+      "set": {
+        "human": {
+          "opacity": "1",
+          "stroke-dashoffset": "-8.54"
+        },
+        "trisolaran": {
+          "opacity": "1",
+          "stroke-dashoffset": "-8.54"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Humans begin to hand their thinking to LLMs.",
+        "zh": "人类开始用 LLM 替代思考。"
+      },
+      "set": {
+        "human": {
+          "opacity": "1",
+          "stroke-dashoffset": "-142.26"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Their thought drifts toward transparency.",
+        "zh": "人类的思想逐渐走向透明。"
+      },
+      "set": {
+        "human": {
+          "opacity": "1",
+          "stroke-dashoffset": "-256.07"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Trisolarans, meeting humans, relearn hiding.",
+        "zh": "三体人接触人类后重新学习隐藏。"
+      },
+      "set": {
+        "trisolaran": {
+          "opacity": "1",
+          "stroke-dashoffset": "-142.26"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "They move the other way, toward opacity.",
+        "zh": "他们朝相反方向走，趋于不透明。"
+      },
+      "set": {
+        "trisolaran": {
+          "opacity": "1",
+          "stroke-dashoffset": "-256.07"
+        }
+      }
+    }
+  ]
+}
