@@ -1,0 +1,225 @@
+{
+  "control": "play",
+  "duration": 1.2,
+  "hold": 2,
+  "frames": [
+    {
+      "label": {
+        "en": "Two equally good outcomes; nothing is decided.",
+        "zh": "两个结果同样好，还没有选定。"
+      },
+      "set": {
+        "ball": {
+          "transform": "translate(0.00 0.00) rotate(0 0 0) rotate(0 -9.16 -1.71) rotate(0 0 0) rotate(0 3.08 -1.93) rotate(0 0 0) rotate(0 0.19 1.80) rotate(0 0 0) rotate(0 1.54 2.36)"
+        },
+        "ghost": {
+          "opacity": "0"
+        },
+        "left": {
+          "opacity": "0"
+        },
+        "locked": {
+          "opacity": "0"
+        },
+        "nudge": {
+          "opacity": "0"
+        },
+        "right": {
+          "opacity": "0"
+        },
+        "start": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "A tiny random nudge comes from one side.",
+        "zh": "从一侧来了一个微小的随机扰动。"
+      },
+      "set": {
+        "ball": {
+          "transform": "translate(0.00 0.00) rotate(0 0 0) rotate(0 -9.16 -1.71) rotate(0 0 0) rotate(0 3.08 -1.93) rotate(0 0 0) rotate(0 0.19 1.80) rotate(0 0 0) rotate(0 1.54 2.36)"
+        },
+        "ghost": {
+          "opacity": "0"
+        },
+        "left": {
+          "opacity": "0"
+        },
+        "locked": {
+          "opacity": "0"
+        },
+        "nudge": {
+          "opacity": "1"
+        },
+        "right": {
+          "opacity": "1"
+        },
+        "start": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The ball rolls into that valley.",
+        "zh": "小球滚进了那一侧的谷底。"
+      },
+      "set": {
+        "ball": {
+          "transform": "translate(120.00 129.00) rotate(360 0 0) rotate(-360 -9.16 -1.71) rotate(-360 0 0) rotate(360 3.08 -1.93) rotate(720 0 0) rotate(-720 0.19 1.80) rotate(-720 0 0) rotate(720 1.54 2.36)"
+        },
+        "ghost": {
+          "opacity": "0"
+        },
+        "left": {
+          "opacity": "0"
+        },
+        "locked": {
+          "opacity": "0"
+        },
+        "nudge": {
+          "opacity": "0"
+        },
+        "right": {
+          "opacity": "0"
+        },
+        "start": {
+          "opacity": "0"
+        }
+      },
+      "jump": [
+        "right"
+      ]
+    },
+    {
+      "label": {
+        "en": "There it stays, locked in to convention B.",
+        "zh": "它停在那里，被锁定在约定 B。"
+      },
+      "set": {
+        "ball": {
+          "transform": "translate(120.00 129.00) rotate(360 0 0) rotate(-360 -9.16 -1.71) rotate(-360 0 0) rotate(360 3.08 -1.93) rotate(720 0 0) rotate(-720 0.19 1.80) rotate(-720 0 0) rotate(720 1.54 2.36)"
+        },
+        "ghost": {
+          "opacity": "0"
+        },
+        "left": {
+          "opacity": "0"
+        },
+        "locked": {
+          "opacity": "1"
+        },
+        "nudge": {
+          "opacity": "0"
+        },
+        "right": {
+          "opacity": "0"
+        },
+        "start": {
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Same start again, with a nudge the other way.",
+        "zh": "回到同样的起点，这次推向另一侧。"
+      },
+      "set": {
+        "ball": {
+          "transform": "translate(0.00 0.00) rotate(0 0 0) rotate(0 9.16 -1.71) rotate(0 0 0) rotate(0 -3.08 -1.93) rotate(0 0 0) rotate(0 -0.19 1.80) rotate(0 0 0) rotate(0 -1.54 2.36)"
+        },
+        "ghost": {
+          "opacity": "0"
+        },
+        "left": {
+          "opacity": "1"
+        },
+        "locked": {
+          "opacity": "0"
+        },
+        "nudge": {
+          "opacity": "1"
+        },
+        "right": {
+          "opacity": "0"
+        },
+        "start": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "ball",
+        "locked",
+        "start"
+      ]
+    },
+    {
+      "label": {
+        "en": "Now it settles in convention A instead.",
+        "zh": "这次它停在了约定 A。"
+      },
+      "set": {
+        "ball": {
+          "transform": "translate(-120.00 129.00) rotate(-360 0 0) rotate(360 9.16 -1.71) rotate(360 0 0) rotate(-360 -3.08 -1.93) rotate(-720 0 0) rotate(720 -0.19 1.80) rotate(720 0 0) rotate(-720 -1.54 2.36)"
+        },
+        "ghost": {
+          "opacity": "0"
+        },
+        "left": {
+          "opacity": "0"
+        },
+        "locked": {
+          "opacity": "0"
+        },
+        "nudge": {
+          "opacity": "0"
+        },
+        "right": {
+          "opacity": "0"
+        },
+        "start": {
+          "opacity": "0"
+        }
+      },
+      "jump": [
+        "left"
+      ]
+    },
+    {
+      "label": {
+        "en": "The nudge decided, not any difference.",
+        "zh": "起决定作用的是扰动，不是两者的差别。"
+      },
+      "set": {
+        "ball": {
+          "transform": "translate(0.00 0.00) rotate(0 0 0) rotate(0 -9.16 -1.71) rotate(0 0 0) rotate(0 3.08 -1.93) rotate(0 0 0) rotate(0 0.19 1.80) rotate(0 0 0) rotate(0 1.54 2.36)"
+        },
+        "ghost": {
+          "opacity": "1"
+        },
+        "left": {
+          "opacity": "1"
+        },
+        "locked": {
+          "opacity": "1"
+        },
+        "nudge": {
+          "opacity": "1"
+        },
+        "right": {
+          "opacity": "1"
+        },
+        "start": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "ball",
+        "start"
+      ]
+    }
+  ]
+}
