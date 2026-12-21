@@ -1,0 +1,129 @@
+{
+  "control": "play",
+  "duration": 1.1,
+  "hold": 2,
+  "frames": [
+    {
+      "label": {
+        "en": "Frame A can describe a frame that lies nearby.",
+        "zh": "框架 A 能表述邻近的框架。"
+      },
+      "set": {
+        "better-name": {
+          "opacity": "0"
+        },
+        "extended": {
+          "opacity": "0"
+        },
+        "frame-better": {
+          "opacity": "0"
+        },
+        "move-better": {
+          "opacity": "0"
+        },
+        "move-nearby": {
+          "opacity": "0"
+        },
+        "no-price": {
+          "opacity": "0"
+        },
+        "priced": {
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "So this move has a price: switch if gain > cost.",
+        "zh": "这次切换可以定价：收益大于成本就换。"
+      },
+      "set": {
+        "move-nearby": {
+          "opacity": "1"
+        },
+        "priced": {
+          "opacity": "1"
+        },
+        "walk": {
+          "cx": "194",
+          "cy": "230.5"
+        },
+        "walk-on": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "move-nearby",
+        "walk-on"
+      ]
+    },
+    {
+      "label": {
+        "en": "A better frame lies outside what A can state.",
+        "zh": "更好的框架在 A 能表述的范围之外。"
+      },
+      "set": {
+        "better-name": {
+          "opacity": "1"
+        },
+        "frame-better": {
+          "opacity": "1"
+        },
+        "walk": {
+          "cx": "110",
+          "cy": "321"
+        },
+        "walk-on": {
+          "opacity": "0"
+        }
+      },
+      "jump": [
+        "walk",
+        "walk-on"
+      ]
+    },
+    {
+      "label": {
+        "en": "A cannot describe that move, so it has no price.",
+        "zh": "这个切换说不出来，也就没有价格。"
+      },
+      "set": {
+        "move-better": {
+          "opacity": "1"
+        },
+        "no-price": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "With more vocabulary, A can state it as well.",
+        "zh": "扩展词汇后，更好的框架也能表述。"
+      },
+      "set": {
+        "extended": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Only now can the move to it be priced.",
+        "zh": "到这时，切换过去才可以定价。"
+      },
+      "set": {
+        "new-price": {
+          "opacity": "1"
+        },
+        "no-price": {
+          "opacity": "0"
+        }
+      },
+      "jump": [
+        "new-price",
+        "no-price"
+      ]
+    }
+  ]
+}
