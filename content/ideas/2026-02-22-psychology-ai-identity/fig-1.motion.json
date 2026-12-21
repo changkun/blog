@@ -1,0 +1,237 @@
+{
+  "control": "play",
+  "duration": 1,
+  "hold": 1.7,
+  "frames": [
+    {
+      "label": {
+        "en": "No finished memory is stored anywhere.",
+        "zh": "没有哪段记忆是现成存着的。"
+      },
+      "set": {
+        "from-knowledge": {
+          "opacity": "0"
+        },
+        "from-self": {
+          "opacity": "0"
+        },
+        "memory-how": {
+          "opacity": "0"
+        },
+        "memory-whole": {
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The working self steers what can be reached.",
+        "zh": "工作自我调节能触及哪些知识。"
+      },
+      "set": {
+        "m": {
+          "cx": "312",
+          "cy": "86"
+        },
+        "m-on": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "m-on"
+      ]
+    },
+    {
+      "label": {
+        "en": "What you know limits who the self can be.",
+        "zh": "知识又约束自我可能是什么。"
+      },
+      "set": {
+        "c": {
+          "cx": "248",
+          "cy": "126"
+        },
+        "c-on": {
+          "opacity": "1"
+        },
+        "m": {
+          "cx": "230",
+          "cy": "86"
+        },
+        "m-on": {
+          "opacity": "0"
+        }
+      },
+      "jump": [
+        "c-on",
+        "m",
+        "m-on"
+      ]
+    },
+    {
+      "label": {
+        "en": "At recall, both feed into one memory.",
+        "zh": "回忆时，两者一起汇入一段记忆。"
+      },
+      "set": {
+        "c": {
+          "cx": "330",
+          "cy": "126"
+        },
+        "c-on": {
+          "opacity": "0"
+        },
+        "from-knowledge": {
+          "opacity": "1"
+        },
+        "from-self": {
+          "opacity": "1"
+        },
+        "s1": {
+          "cx": "183",
+          "cy": "236"
+        },
+        "s1-on": {
+          "opacity": "1"
+        },
+        "s2": {
+          "cx": "377",
+          "cy": "236"
+        },
+        "s2-on": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "c",
+        "c-on",
+        "from-knowledge",
+        "from-self",
+        "s1-on",
+        "s2-on"
+      ]
+    },
+    {
+      "label": {
+        "en": "The memory is assembled at that moment.",
+        "zh": "这段记忆就在这一刻组装出来。"
+      },
+      "set": {
+        "memory-how": {
+          "opacity": "1"
+        },
+        "memory-whole": {
+          "opacity": "1"
+        },
+        "s1": {
+          "cx": "124",
+          "cy": "178"
+        },
+        "s1-on": {
+          "opacity": "0"
+        },
+        "s2": {
+          "cx": "436",
+          "cy": "178"
+        },
+        "s2-on": {
+          "opacity": "0"
+        }
+      },
+      "jump": [
+        "s1",
+        "s1-on",
+        "s2",
+        "s2-on"
+      ]
+    },
+    {
+      "label": {
+        "en": "It is not kept as a recording.",
+        "zh": "它不会像录像那样存下来。"
+      },
+      "set": {
+        "from-knowledge": {
+          "opacity": "0"
+        },
+        "from-self": {
+          "opacity": "0"
+        },
+        "memory-how": {
+          "opacity": "0"
+        },
+        "memory-whole": {
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The next recall draws on both again.",
+        "zh": "下一次回忆，再从两者取材。"
+      },
+      "set": {
+        "from-knowledge": {
+          "opacity": "1"
+        },
+        "from-self": {
+          "opacity": "1"
+        },
+        "s1": {
+          "cx": "183",
+          "cy": "236"
+        },
+        "s1-on": {
+          "opacity": "1"
+        },
+        "s2": {
+          "cx": "377",
+          "cy": "236"
+        },
+        "s2-on": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "from-knowledge",
+        "from-self",
+        "s1-on",
+        "s2-on"
+      ]
+    },
+    {
+      "label": {
+        "en": "And a memory is assembled anew.",
+        "zh": "一段记忆又重新组装出来。"
+      },
+      "set": {
+        "memory-how": {
+          "opacity": "1"
+        },
+        "memory-whole": {
+          "opacity": "1"
+        },
+        "s1": {
+          "cx": "124",
+          "cy": "178"
+        },
+        "s1-on": {
+          "opacity": "0"
+        },
+        "s2": {
+          "cx": "436",
+          "cy": "178"
+        },
+        "s2-on": {
+          "opacity": "0"
+        }
+      },
+      "jump": [
+        "s1",
+        "s1-on",
+        "s2",
+        "s2-on"
+      ]
+    }
+  ]
+}
