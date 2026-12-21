@@ -1,0 +1,219 @@
+{
+  "control": "play",
+  "duration": 1.6,
+  "hold": 2.1,
+  "frames": [
+    {
+      "label": {
+        "en": "A society acts toward goals it takes for granted.",
+        "zh": "一个社会朝着它视为理所当然的目标行动。"
+      },
+      "set": {
+        "dot-1": {
+          "stroke-dashoffset": "0"
+        },
+        "dot-2": {
+          "stroke-dashoffset": "0"
+        },
+        "dot-3": {
+          "stroke-dashoffset": "0"
+        },
+        "dot-outer": {
+          "stroke-dashoffset": "0"
+        },
+        "heading": {
+          "opacity": "0"
+        },
+        "heading-2": {
+          "opacity": "0"
+        },
+        "loop-2": {
+          "opacity": "0"
+        },
+        "loop-3": {
+          "opacity": "0"
+        },
+        "move-1": {
+          "opacity": "0"
+        },
+        "move-2": {
+          "opacity": "0"
+        },
+        "name-2": {
+          "opacity": "0"
+        },
+        "name-3": {
+          "opacity": "0"
+        },
+        "on-1": {
+          "opacity": "0"
+        },
+        "on-2": {
+          "opacity": "0"
+        },
+        "on-3": {
+          "opacity": "0"
+        },
+        "on-outer": {
+          "opacity": "0"
+        },
+        "outer": {
+          "opacity": "0"
+        },
+        "years-2": {
+          "opacity": "0"
+        },
+        "years-3": {
+          "opacity": "0"
+        }
+      },
+      "jump": [
+        "dot-1",
+        "dot-2",
+        "dot-3",
+        "dot-outer",
+        "on-1",
+        "on-2",
+        "on-3",
+        "on-outer"
+      ]
+    },
+    {
+      "label": {
+        "en": "It corrects its errors; the goals stay fixed.",
+        "zh": "它会修正错误，但目标本身不变。"
+      },
+      "set": {
+        "dot-1": {
+          "stroke-dashoffset": "-262"
+        },
+        "on-1": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "on-1"
+      ]
+    },
+    {
+      "label": {
+        "en": "Another society has settings of its own.",
+        "zh": "换到另一个社会，又是另一套设定。"
+      },
+      "set": {
+        "dot-2": {
+          "stroke-dashoffset": "-262"
+        },
+        "loop-2": {
+          "opacity": "1"
+        },
+        "move-1": {
+          "opacity": "1"
+        },
+        "name-2": {
+          "opacity": "1"
+        },
+        "on-1": {
+          "opacity": "0"
+        },
+        "on-2": {
+          "opacity": "1"
+        },
+        "years-2": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "loop-2",
+        "move-1",
+        "name-2",
+        "on-1",
+        "on-2",
+        "years-2"
+      ]
+    },
+    {
+      "label": {
+        "en": "Moving again makes the settings visible.",
+        "zh": "再次迁移，这些设定就变得可见。"
+      },
+      "set": {
+        "dot-3": {
+          "stroke-dashoffset": "-262"
+        },
+        "loop-3": {
+          "opacity": "1"
+        },
+        "move-2": {
+          "opacity": "1"
+        },
+        "name-3": {
+          "opacity": "1"
+        },
+        "on-2": {
+          "opacity": "0"
+        },
+        "on-3": {
+          "opacity": "1"
+        },
+        "years-3": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "loop-3",
+        "move-2",
+        "name-3",
+        "on-2",
+        "on-3",
+        "years-3"
+      ]
+    },
+    {
+      "label": {
+        "en": "Moving between them forms an outer loop.",
+        "zh": "在它们之间迁移，就形成一个外环。"
+      },
+      "set": {
+        "dot-outer": {
+          "stroke-dashoffset": "-1380"
+        },
+        "heading": {
+          "opacity": "1"
+        },
+        "on-3": {
+          "opacity": "0"
+        },
+        "on-outer": {
+          "opacity": "1"
+        },
+        "outer": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "heading",
+        "on-3",
+        "on-outer",
+        "outer"
+      ]
+    },
+    {
+      "label": {
+        "en": "It compares the settings and questions the goals.",
+        "zh": "外环比较各自的设定，并质疑目标本身。"
+      },
+      "set": {
+        "heading-2": {
+          "opacity": "1"
+        },
+        "on-outer": {
+          "opacity": "0"
+        }
+      },
+      "jump": [
+        "on-outer"
+      ]
+    }
+  ]
+}
