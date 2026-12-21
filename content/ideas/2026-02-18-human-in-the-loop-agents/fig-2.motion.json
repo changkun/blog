@@ -5,8 +5,8 @@
   "frames": [
     {
       "label": {
-        "en": "Eight tool calls arrive, standing for all calls.",
-        "zh": "来了八次工具调用，代表全部调用。"
+        "en": "Tool calls arrive at the first layer.",
+        "zh": "工具调用来到第一层。"
       },
       "set": {
         "calls": {
@@ -49,13 +49,13 @@
     },
     {
       "label": {
-        "en": "About one call in eight still needs a person.",
-        "zh": "大约八次里有一次仍需要人来定。"
+        "en": "About 10–15% of calls go on to a person.",
+        "zh": "约 10–15% 的调用要交给人审批。"
       },
       "set": {
         "asked": {
           "cx": "170",
-          "cy": "252"
+          "cy": "274"
         },
         "asked-on": {
           "opacity": "1"
@@ -71,25 +71,13 @@
     },
     {
       "label": {
-        "en": "The person decides on that one call only.",
-        "zh": "人只需审批这一次调用。"
+        "en": "Afterwards the audit reviews every call.",
+        "zh": "事后，审计复查全部调用。"
       },
       "set": {
         "asked": {
           "cx": "170",
-          "cy": "274"
-        }
-      }
-    },
-    {
-      "label": {
-        "en": "Afterwards the audit reviews all eight calls.",
-        "zh": "事后，审计复查全部八次调用。"
-      },
-      "set": {
-        "asked": {
-          "cx": "516",
-          "cy": "236"
+          "cy": "247"
         },
         "asked-on": {
           "opacity": "0"
