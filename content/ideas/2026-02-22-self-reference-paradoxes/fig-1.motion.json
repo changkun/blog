@@ -1,0 +1,470 @@
+{
+  "control": "play",
+  "duration": 0.8,
+  "hold": 2,
+  "frames": [
+    {
+      "label": {
+        "en": "Suppose the sentence is true.",
+        "zh": "假设这句话是真的。"
+      },
+      "set": {
+        "close": {
+          "opacity": "0"
+        },
+        "dead-end": {
+          "opacity": "0"
+        },
+        "end-1": {
+          "opacity": "0"
+        },
+        "end-2": {
+          "opacity": "0"
+        },
+        "end-3": {
+          "opacity": "0"
+        },
+        "flip": {
+          "opacity": "0"
+        },
+        "is-false": {
+          "opacity": "0"
+        },
+        "is-true": {
+          "opacity": "1"
+        },
+        "keep": {
+          "opacity": "0"
+        },
+        "make": {
+          "opacity": "0"
+        },
+        "membrane": {
+          "stroke-width": "3"
+        },
+        "output": {
+          "opacity": "0"
+        },
+        "print": {
+          "opacity": "0",
+          "y2": "206"
+        },
+        "proteins": {
+          "opacity": "0"
+        },
+        "values": {
+          "opacity": "0"
+        },
+        "work": {
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Then what it says holds, so it is false.",
+        "zh": "那么它说的成立，它就是假的。"
+      },
+      "set": {
+        "close": {
+          "opacity": "0"
+        },
+        "dead-end": {
+          "opacity": "0"
+        },
+        "end-1": {
+          "opacity": "0"
+        },
+        "end-2": {
+          "opacity": "0"
+        },
+        "end-3": {
+          "opacity": "0"
+        },
+        "flip": {
+          "opacity": "1"
+        },
+        "is-false": {
+          "opacity": "1"
+        },
+        "is-true": {
+          "opacity": "0"
+        },
+        "keep": {
+          "opacity": "0"
+        },
+        "make": {
+          "opacity": "0"
+        },
+        "membrane": {
+          "stroke-width": "3"
+        },
+        "output": {
+          "opacity": "0"
+        },
+        "print": {
+          "opacity": "0",
+          "y2": "206"
+        },
+        "proteins": {
+          "opacity": "0"
+        },
+        "values": {
+          "opacity": "0"
+        },
+        "work": {
+          "opacity": "0"
+        }
+      },
+      "jump": [
+        "is-false",
+        "is-true"
+      ]
+    },
+    {
+      "label": {
+        "en": "If false, it is true again: it never settles.",
+        "zh": "若为假，它又成了真：始终没有定论。"
+      },
+      "set": {
+        "close": {
+          "opacity": "0"
+        },
+        "dead-end": {
+          "opacity": "0"
+        },
+        "end-1": {
+          "opacity": "1"
+        },
+        "end-2": {
+          "opacity": "0"
+        },
+        "end-3": {
+          "opacity": "0"
+        },
+        "flip": {
+          "opacity": "1"
+        },
+        "is-false": {
+          "opacity": "0"
+        },
+        "is-true": {
+          "opacity": "0"
+        },
+        "keep": {
+          "opacity": "0"
+        },
+        "make": {
+          "opacity": "0"
+        },
+        "membrane": {
+          "stroke-width": "3"
+        },
+        "output": {
+          "opacity": "0"
+        },
+        "print": {
+          "opacity": "0",
+          "y2": "206"
+        },
+        "proteins": {
+          "opacity": "0"
+        },
+        "values": {
+          "opacity": "1"
+        },
+        "work": {
+          "opacity": "0"
+        }
+      },
+      "jump": [
+        "is-false"
+      ]
+    },
+    {
+      "label": {
+        "en": "In a cell, DNA makes proteins.",
+        "zh": "在细胞里，DNA 制造蛋白质。"
+      },
+      "set": {
+        "close": {
+          "opacity": "0"
+        },
+        "dead-end": {
+          "opacity": "0"
+        },
+        "end-1": {
+          "opacity": "1"
+        },
+        "end-2": {
+          "opacity": "0"
+        },
+        "end-3": {
+          "opacity": "0"
+        },
+        "flip": {
+          "opacity": "1"
+        },
+        "is-false": {
+          "opacity": "0"
+        },
+        "is-true": {
+          "opacity": "0"
+        },
+        "keep": {
+          "opacity": "0"
+        },
+        "make": {
+          "opacity": "1"
+        },
+        "membrane": {
+          "stroke-width": "3"
+        },
+        "output": {
+          "opacity": "0"
+        },
+        "print": {
+          "opacity": "0",
+          "y2": "206"
+        },
+        "proteins": {
+          "opacity": "1"
+        },
+        "values": {
+          "opacity": "1"
+        },
+        "work": {
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "They copy the DNA and maintain the membrane.",
+        "zh": "蛋白质复制 DNA，并维持细胞膜。"
+      },
+      "set": {
+        "close": {
+          "opacity": "0"
+        },
+        "dead-end": {
+          "opacity": "0"
+        },
+        "end-1": {
+          "opacity": "1"
+        },
+        "end-2": {
+          "opacity": "0"
+        },
+        "end-3": {
+          "opacity": "0"
+        },
+        "flip": {
+          "opacity": "1"
+        },
+        "is-false": {
+          "opacity": "0"
+        },
+        "is-true": {
+          "opacity": "0"
+        },
+        "keep": {
+          "opacity": "1"
+        },
+        "make": {
+          "opacity": "1"
+        },
+        "membrane": {
+          "stroke-width": "6"
+        },
+        "output": {
+          "opacity": "0"
+        },
+        "print": {
+          "opacity": "0",
+          "y2": "206"
+        },
+        "proteins": {
+          "opacity": "1"
+        },
+        "values": {
+          "opacity": "1"
+        },
+        "work": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "So the loop closes: the cell rebuilds itself.",
+        "zh": "循环闭合：细胞不断重建自己。"
+      },
+      "set": {
+        "close": {
+          "opacity": "1"
+        },
+        "dead-end": {
+          "opacity": "0"
+        },
+        "end-1": {
+          "opacity": "1"
+        },
+        "end-2": {
+          "opacity": "1"
+        },
+        "end-3": {
+          "opacity": "0"
+        },
+        "flip": {
+          "opacity": "1"
+        },
+        "is-false": {
+          "opacity": "0"
+        },
+        "is-true": {
+          "opacity": "0"
+        },
+        "keep": {
+          "opacity": "1"
+        },
+        "make": {
+          "opacity": "1"
+        },
+        "membrane": {
+          "stroke-width": "3"
+        },
+        "output": {
+          "opacity": "0"
+        },
+        "print": {
+          "opacity": "0",
+          "y2": "206"
+        },
+        "proteins": {
+          "opacity": "1"
+        },
+        "values": {
+          "opacity": "1"
+        },
+        "work": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "A quine program prints its own source.",
+        "zh": "Quine 程序输出自己的源代码。"
+      },
+      "set": {
+        "close": {
+          "opacity": "1"
+        },
+        "dead-end": {
+          "opacity": "0"
+        },
+        "end-1": {
+          "opacity": "1"
+        },
+        "end-2": {
+          "opacity": "1"
+        },
+        "end-3": {
+          "opacity": "0"
+        },
+        "flip": {
+          "opacity": "1"
+        },
+        "is-false": {
+          "opacity": "0"
+        },
+        "is-true": {
+          "opacity": "0"
+        },
+        "keep": {
+          "opacity": "1"
+        },
+        "make": {
+          "opacity": "1"
+        },
+        "membrane": {
+          "stroke-width": "3"
+        },
+        "output": {
+          "opacity": "1"
+        },
+        "print": {
+          "opacity": "1",
+          "y2": "266"
+        },
+        "proteins": {
+          "opacity": "1"
+        },
+        "values": {
+          "opacity": "1"
+        },
+        "work": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Nothing feeds back; the program is unchanged.",
+        "zh": "输出没有反馈，程序本身不变。"
+      },
+      "set": {
+        "close": {
+          "opacity": "1"
+        },
+        "dead-end": {
+          "opacity": "1"
+        },
+        "end-1": {
+          "opacity": "1"
+        },
+        "end-2": {
+          "opacity": "1"
+        },
+        "end-3": {
+          "opacity": "1"
+        },
+        "flip": {
+          "opacity": "1"
+        },
+        "is-false": {
+          "opacity": "0"
+        },
+        "is-true": {
+          "opacity": "0"
+        },
+        "keep": {
+          "opacity": "1"
+        },
+        "make": {
+          "opacity": "1"
+        },
+        "membrane": {
+          "stroke-width": "3"
+        },
+        "output": {
+          "opacity": "1"
+        },
+        "print": {
+          "opacity": "1",
+          "y2": "266"
+        },
+        "proteins": {
+          "opacity": "1"
+        },
+        "values": {
+          "opacity": "1"
+        },
+        "work": {
+          "opacity": "1"
+        }
+      }
+    }
+  ]
+}
