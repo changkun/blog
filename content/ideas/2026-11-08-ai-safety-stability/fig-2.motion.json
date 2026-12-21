@@ -1,0 +1,477 @@
+{
+  "control": "slider",
+  "slider": {
+    "label": {
+      "en": "AI resources",
+      "zh": "AI 获得的资源"
+    },
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "unit": "%"
+  },
+  "frames": [
+    {
+      "at": 0,
+      "label": {
+        "en": "AI has less than its resource floor.",
+        "zh": "AI 的资源低于下限。"
+      },
+      "set": {
+        "has-influence": {
+          "cy": "140",
+          "opacity": "1"
+        },
+        "has-resources": {
+          "cx": "72",
+          "opacity": "1"
+        },
+        "here": {
+          "cx": "72",
+          "cy": "140",
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "at": 8.68,
+      "label": {
+        "en": "AI has less than its resource floor.",
+        "zh": "AI 的资源低于下限。"
+      },
+      "set": {
+        "has-influence": {
+          "cy": "140.98",
+          "opacity": "1"
+        },
+        "has-resources": {
+          "cx": "110",
+          "opacity": "1"
+        },
+        "here": {
+          "cx": "110",
+          "cy": "140.98",
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "at": 17.82,
+      "label": {
+        "en": "AI has less than its resource floor.",
+        "zh": "AI 的资源低于下限。"
+      },
+      "set": {
+        "has-influence": {
+          "cy": "144.09",
+          "opacity": "1"
+        },
+        "has-resources": {
+          "cx": "150",
+          "opacity": "1"
+        },
+        "here": {
+          "cx": "150",
+          "cy": "144.09",
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "at": 26.95,
+      "label": {
+        "en": "AI has less than its resource floor.",
+        "zh": "AI 的资源低于下限。"
+      },
+      "set": {
+        "has-influence": {
+          "cy": "149.56",
+          "opacity": "1"
+        },
+        "has-resources": {
+          "cx": "190",
+          "opacity": "1"
+        },
+        "here": {
+          "cx": "190",
+          "cy": "149.56",
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "at": 34.26,
+      "label": {
+        "en": "AI has less than its resource floor.",
+        "zh": "AI 的资源低于下限。"
+      },
+      "set": {
+        "has-influence": {
+          "cy": "155.6",
+          "opacity": "1"
+        },
+        "has-resources": {
+          "cx": "222",
+          "opacity": "1"
+        },
+        "here": {
+          "cx": "222",
+          "cy": "155.6",
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "at": 37.92,
+      "label": {
+        "en": "Both floors are kept.",
+        "zh": "两个下限都守住了。"
+      },
+      "set": {
+        "has-influence": {
+          "cy": "159.2",
+          "opacity": "1"
+        },
+        "has-resources": {
+          "cx": "238",
+          "opacity": "1"
+        },
+        "here": {
+          "cx": "238",
+          "cy": "159.2",
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "at": 45.23,
+      "label": {
+        "en": "Both floors are kept.",
+        "zh": "两个下限都守住了。"
+      },
+      "set": {
+        "has-influence": {
+          "cy": "167.78",
+          "opacity": "1"
+        },
+        "has-resources": {
+          "cx": "270",
+          "opacity": "1"
+        },
+        "here": {
+          "cx": "270",
+          "cy": "167.78",
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "at": 53.22,
+      "label": {
+        "en": "Both floors are kept.",
+        "zh": "两个下限都守住了。"
+      },
+      "set": {
+        "has-influence": {
+          "cy": "179.43",
+          "opacity": "1"
+        },
+        "has-resources": {
+          "cx": "305",
+          "opacity": "1"
+        },
+        "here": {
+          "cx": "305",
+          "cy": "179.43",
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "at": 61.21,
+      "label": {
+        "en": "Both floors are kept.",
+        "zh": "两个下限都守住了。"
+      },
+      "set": {
+        "has-influence": {
+          "cy": "193.82",
+          "opacity": "1"
+        },
+        "has-resources": {
+          "cx": "340",
+          "opacity": "1"
+        },
+        "here": {
+          "cx": "340",
+          "cy": "193.82",
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "at": 68.07,
+      "label": {
+        "en": "Both floors are kept.",
+        "zh": "两个下限都守住了。"
+      },
+      "set": {
+        "has-influence": {
+          "cy": "208.69",
+          "opacity": "1"
+        },
+        "has-resources": {
+          "cx": "370",
+          "opacity": "1"
+        },
+        "here": {
+          "cx": "370",
+          "cy": "208.69",
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "at": 73.78,
+      "label": {
+        "en": "Both floors are kept.",
+        "zh": "两个下限都守住了。"
+      },
+      "set": {
+        "has-influence": {
+          "cy": "223.46",
+          "opacity": "1"
+        },
+        "has-resources": {
+          "cx": "395",
+          "opacity": "1"
+        },
+        "here": {
+          "cx": "395",
+          "cy": "223.46",
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "at": 79.49,
+      "label": {
+        "en": "Both floors are kept.",
+        "zh": "两个下限都守住了。"
+      },
+      "set": {
+        "has-influence": {
+          "cy": "240.9",
+          "opacity": "1"
+        },
+        "has-resources": {
+          "cx": "420",
+          "opacity": "1"
+        },
+        "here": {
+          "cx": "420",
+          "cy": "240.9",
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "at": 85.66,
+      "label": {
+        "en": "Both floors are kept.",
+        "zh": "两个下限都守住了。"
+      },
+      "set": {
+        "has-influence": {
+          "cy": "264.01",
+          "opacity": "1"
+        },
+        "has-resources": {
+          "cx": "447",
+          "opacity": "1"
+        },
+        "here": {
+          "cx": "447",
+          "cy": "264.01",
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "at": 88.42,
+      "label": {
+        "en": "Human influence is below its floor.",
+        "zh": "人类影响力跌破下限。"
+      },
+      "set": {
+        "has-influence": {
+          "cy": "276.39",
+          "opacity": "1"
+        },
+        "has-resources": {
+          "cx": "459.1",
+          "opacity": "1"
+        },
+        "here": {
+          "cx": "459.1",
+          "cy": "276.39",
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "at": 90.91,
+      "label": {
+        "en": "Human influence is below its floor.",
+        "zh": "人类影响力跌破下限。"
+      },
+      "set": {
+        "has-influence": {
+          "cy": "289.11",
+          "opacity": "1"
+        },
+        "has-resources": {
+          "cx": "470",
+          "opacity": "1"
+        },
+        "here": {
+          "cx": "470",
+          "cy": "289.11",
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "at": 93.19,
+      "label": {
+        "en": "Human influence is below its floor.",
+        "zh": "人类影响力跌破下限。"
+      },
+      "set": {
+        "has-influence": {
+          "cy": "302.6",
+          "opacity": "1"
+        },
+        "has-resources": {
+          "cx": "480",
+          "opacity": "1"
+        },
+        "here": {
+          "cx": "480",
+          "cy": "302.6",
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "at": 95.02,
+      "label": {
+        "en": "Human influence is below its floor.",
+        "zh": "人类影响力跌破下限。"
+      },
+      "set": {
+        "has-influence": {
+          "cy": "315.4",
+          "opacity": "1"
+        },
+        "has-resources": {
+          "cx": "488",
+          "opacity": "1"
+        },
+        "here": {
+          "cx": "488",
+          "cy": "315.4",
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "at": 96.62,
+      "label": {
+        "en": "Human influence is below its floor.",
+        "zh": "人类影响力跌破下限。"
+      },
+      "set": {
+        "has-influence": {
+          "cy": "328.3",
+          "opacity": "1"
+        },
+        "has-resources": {
+          "cx": "495",
+          "opacity": "1"
+        },
+        "here": {
+          "cx": "495",
+          "cy": "328.3",
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "at": 97.76,
+      "label": {
+        "en": "Only resources count: people lose influence.",
+        "zh": "只优化资源：人类相对失权。"
+      },
+      "set": {
+        "has-influence": {
+          "cy": "339.79",
+          "opacity": "1"
+        },
+        "has-resources": {
+          "cx": "500",
+          "opacity": "1"
+        },
+        "here": {
+          "cx": "500",
+          "cy": "339.79",
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "at": 98.9,
+      "label": {
+        "en": "Only resources count: people lose influence.",
+        "zh": "只优化资源：人类相对失权。"
+      },
+      "set": {
+        "has-influence": {
+          "cy": "353.94",
+          "opacity": "1"
+        },
+        "has-resources": {
+          "cx": "505",
+          "opacity": "1"
+        },
+        "here": {
+          "cx": "505",
+          "cy": "353.94",
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "at": 100,
+      "label": {
+        "en": "Only resources count: people lose influence.",
+        "zh": "只优化资源：人类相对失权。"
+      },
+      "set": {
+        "has-influence": {
+          "cy": "374.1",
+          "opacity": "1"
+        },
+        "has-resources": {
+          "cx": "509.8",
+          "opacity": "1"
+        },
+        "here": {
+          "cx": "509.8",
+          "cy": "374.1",
+          "opacity": "1"
+        }
+      }
+    }
+  ]
+}
