@@ -1,0 +1,529 @@
+{
+  "control": "play",
+  "duration": 0.8,
+  "hold": 1.7,
+  "frames": [
+    {
+      "label": {
+        "en": "Each round starts from the results so far.",
+        "zh": "每一轮都从已有的观测数据开始。"
+      },
+      "set": {
+        "evaluate": {
+          "stroke-width": "2"
+        },
+        "guard": {
+          "opacity": "0"
+        },
+        "guard-box": {
+          "stroke-width": "2"
+        },
+        "llm": {
+          "opacity": "0"
+        },
+        "llm-box": {
+          "stroke-width": "2"
+        },
+        "model": {
+          "stroke-width": "2"
+        },
+        "obs": {
+          "stroke-width": "4.5"
+        },
+        "past": {
+          "opacity": "0"
+        },
+        "pick": {
+          "stroke-width": "2"
+        },
+        "proposals": {
+          "opacity": "0"
+        },
+        "to-eval": {
+          "opacity": "0",
+          "x2": "216"
+        },
+        "to-model": {
+          "opacity": "0",
+          "x2": "184"
+        },
+        "to-obs": {
+          "opacity": "0",
+          "y2": "286"
+        },
+        "to-pick": {
+          "opacity": "0",
+          "y2": "214"
+        },
+        "to-pick-2": {
+          "opacity": "0",
+          "x2": "412"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "A surrogate model learns from them.",
+        "zh": "代理模型从中学习。"
+      },
+      "set": {
+        "evaluate": {
+          "stroke-width": "2"
+        },
+        "guard": {
+          "opacity": "0"
+        },
+        "guard-box": {
+          "stroke-width": "2"
+        },
+        "llm": {
+          "opacity": "0"
+        },
+        "llm-box": {
+          "stroke-width": "2"
+        },
+        "model": {
+          "stroke-width": "4.5"
+        },
+        "obs": {
+          "stroke-width": "2"
+        },
+        "past": {
+          "opacity": "0"
+        },
+        "pick": {
+          "stroke-width": "2"
+        },
+        "proposals": {
+          "opacity": "0"
+        },
+        "to-eval": {
+          "opacity": "0",
+          "x2": "216"
+        },
+        "to-model": {
+          "opacity": "1",
+          "x2": "218"
+        },
+        "to-obs": {
+          "opacity": "0",
+          "y2": "286"
+        },
+        "to-pick": {
+          "opacity": "0",
+          "y2": "214"
+        },
+        "to-pick-2": {
+          "opacity": "0",
+          "x2": "412"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The acquisition step picks the next point x.",
+        "zh": "采集函数选出下一个点 x。"
+      },
+      "set": {
+        "evaluate": {
+          "stroke-width": "2"
+        },
+        "guard": {
+          "opacity": "0"
+        },
+        "guard-box": {
+          "stroke-width": "2"
+        },
+        "llm": {
+          "opacity": "0"
+        },
+        "llm-box": {
+          "stroke-width": "2"
+        },
+        "model": {
+          "stroke-width": "2"
+        },
+        "obs": {
+          "stroke-width": "2"
+        },
+        "past": {
+          "opacity": "0"
+        },
+        "pick": {
+          "stroke-width": "4.5"
+        },
+        "proposals": {
+          "opacity": "0"
+        },
+        "to-eval": {
+          "opacity": "0",
+          "x2": "216"
+        },
+        "to-model": {
+          "opacity": "1",
+          "x2": "218"
+        },
+        "to-obs": {
+          "opacity": "0",
+          "y2": "286"
+        },
+        "to-pick": {
+          "opacity": "1",
+          "y2": "288"
+        },
+        "to-pick-2": {
+          "opacity": "0",
+          "x2": "412"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "It is evaluated, and the result joins the rest.",
+        "zh": "评估这个点，结果加入观测数据。"
+      },
+      "set": {
+        "evaluate": {
+          "stroke-width": "4.5"
+        },
+        "guard": {
+          "opacity": "0"
+        },
+        "guard-box": {
+          "stroke-width": "2"
+        },
+        "llm": {
+          "opacity": "0"
+        },
+        "llm-box": {
+          "stroke-width": "2"
+        },
+        "model": {
+          "stroke-width": "2"
+        },
+        "obs": {
+          "stroke-width": "4.5"
+        },
+        "past": {
+          "opacity": "0"
+        },
+        "pick": {
+          "stroke-width": "2"
+        },
+        "proposals": {
+          "opacity": "0"
+        },
+        "to-eval": {
+          "opacity": "1",
+          "x2": "182"
+        },
+        "to-model": {
+          "opacity": "1",
+          "x2": "218"
+        },
+        "to-obs": {
+          "opacity": "1",
+          "y2": "212"
+        },
+        "to-pick": {
+          "opacity": "1",
+          "y2": "288"
+        },
+        "to-pick-2": {
+          "opacity": "0",
+          "x2": "412"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "An LLM reads past results and domain knowledge.",
+        "zh": "大语言模型读取历史结果和领域知识。"
+      },
+      "set": {
+        "evaluate": {
+          "stroke-width": "2"
+        },
+        "guard": {
+          "opacity": "0"
+        },
+        "guard-box": {
+          "stroke-width": "2"
+        },
+        "llm": {
+          "opacity": "1"
+        },
+        "llm-box": {
+          "stroke-width": "4.5"
+        },
+        "model": {
+          "stroke-width": "2"
+        },
+        "obs": {
+          "stroke-width": "2"
+        },
+        "past": {
+          "opacity": "1"
+        },
+        "pick": {
+          "stroke-width": "2"
+        },
+        "proposals": {
+          "opacity": "0"
+        },
+        "to-eval": {
+          "opacity": "1",
+          "x2": "182"
+        },
+        "to-model": {
+          "opacity": "1",
+          "x2": "218"
+        },
+        "to-obs": {
+          "opacity": "1",
+          "y2": "212"
+        },
+        "to-pick": {
+          "opacity": "1",
+          "y2": "288"
+        },
+        "to-pick-2": {
+          "opacity": "0",
+          "x2": "412"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "It proposes candidate points.",
+        "zh": "它提出候选方案。"
+      },
+      "set": {
+        "evaluate": {
+          "stroke-width": "2"
+        },
+        "guard": {
+          "opacity": "0"
+        },
+        "guard-box": {
+          "stroke-width": "2"
+        },
+        "llm": {
+          "opacity": "1"
+        },
+        "llm-box": {
+          "stroke-width": "4.5"
+        },
+        "model": {
+          "stroke-width": "2"
+        },
+        "obs": {
+          "stroke-width": "2"
+        },
+        "past": {
+          "opacity": "1"
+        },
+        "pick": {
+          "stroke-width": "2"
+        },
+        "proposals": {
+          "opacity": "1"
+        },
+        "to-eval": {
+          "opacity": "1",
+          "x2": "182"
+        },
+        "to-model": {
+          "opacity": "1",
+          "x2": "218"
+        },
+        "to-obs": {
+          "opacity": "1",
+          "y2": "212"
+        },
+        "to-pick": {
+          "opacity": "1",
+          "y2": "288"
+        },
+        "to-pick-2": {
+          "opacity": "0",
+          "x2": "412"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "A guardrail checks how uncertain they are.",
+        "zh": "防护环节检查这些方案的不确定性。"
+      },
+      "set": {
+        "evaluate": {
+          "stroke-width": "2"
+        },
+        "guard": {
+          "opacity": "1"
+        },
+        "guard-box": {
+          "stroke-width": "4.5"
+        },
+        "llm": {
+          "opacity": "1"
+        },
+        "llm-box": {
+          "stroke-width": "2"
+        },
+        "model": {
+          "stroke-width": "2"
+        },
+        "obs": {
+          "stroke-width": "2"
+        },
+        "past": {
+          "opacity": "1"
+        },
+        "pick": {
+          "stroke-width": "2"
+        },
+        "proposals": {
+          "opacity": "1"
+        },
+        "to-eval": {
+          "opacity": "1",
+          "x2": "182"
+        },
+        "to-model": {
+          "opacity": "1",
+          "x2": "218"
+        },
+        "to-obs": {
+          "opacity": "1",
+          "y2": "212"
+        },
+        "to-pick": {
+          "opacity": "1",
+          "y2": "288"
+        },
+        "to-pick-2": {
+          "opacity": "0",
+          "x2": "412"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The next pick now draws on the candidates too.",
+        "zh": "现在选取下一点时，也参考这些候选。"
+      },
+      "set": {
+        "evaluate": {
+          "stroke-width": "2"
+        },
+        "guard": {
+          "opacity": "1"
+        },
+        "guard-box": {
+          "stroke-width": "2"
+        },
+        "llm": {
+          "opacity": "1"
+        },
+        "llm-box": {
+          "stroke-width": "2"
+        },
+        "model": {
+          "stroke-width": "2"
+        },
+        "obs": {
+          "stroke-width": "2"
+        },
+        "past": {
+          "opacity": "1"
+        },
+        "pick": {
+          "stroke-width": "4.5"
+        },
+        "proposals": {
+          "opacity": "1"
+        },
+        "to-eval": {
+          "opacity": "1",
+          "x2": "182"
+        },
+        "to-model": {
+          "opacity": "1",
+          "x2": "218"
+        },
+        "to-obs": {
+          "opacity": "1",
+          "y2": "212"
+        },
+        "to-pick": {
+          "opacity": "1",
+          "y2": "288"
+        },
+        "to-pick-2": {
+          "opacity": "1",
+          "x2": "382"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The loop goes on, with the LLM inside it.",
+        "zh": "循环继续，大语言模型也在其中。"
+      },
+      "set": {
+        "evaluate": {
+          "stroke-width": "2"
+        },
+        "guard": {
+          "opacity": "1"
+        },
+        "guard-box": {
+          "stroke-width": "2"
+        },
+        "llm": {
+          "opacity": "1"
+        },
+        "llm-box": {
+          "stroke-width": "2"
+        },
+        "model": {
+          "stroke-width": "2"
+        },
+        "obs": {
+          "stroke-width": "2"
+        },
+        "past": {
+          "opacity": "1"
+        },
+        "pick": {
+          "stroke-width": "2"
+        },
+        "proposals": {
+          "opacity": "1"
+        },
+        "to-eval": {
+          "opacity": "1",
+          "x2": "182"
+        },
+        "to-model": {
+          "opacity": "1",
+          "x2": "218"
+        },
+        "to-obs": {
+          "opacity": "1",
+          "y2": "212"
+        },
+        "to-pick": {
+          "opacity": "1",
+          "y2": "288"
+        },
+        "to-pick-2": {
+          "opacity": "1",
+          "x2": "382"
+        }
+      }
+    }
+  ]
+}
