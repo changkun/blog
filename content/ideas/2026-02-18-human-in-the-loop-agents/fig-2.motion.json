@@ -1,0 +1,111 @@
+{
+  "control": "play",
+  "duration": 1.2,
+  "hold": 2.2,
+  "frames": [
+    {
+      "label": {
+        "en": "Eight tool calls arrive, standing for all calls.",
+        "zh": "来了八次工具调用，代表全部调用。"
+      },
+      "set": {
+        "calls": {
+          "opacity": "1",
+          "transform": "translate(0 0)"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Three automatic layers settle most of them.",
+        "zh": "三层自动过滤先检查，多数到此了结。"
+      },
+      "set": {
+        "call-1": {
+          "fill": "#ffffff"
+        },
+        "call-2": {
+          "fill": "#ffffff"
+        },
+        "call-3": {
+          "fill": "#ffffff"
+        },
+        "call-4": {
+          "fill": "#ffffff"
+        },
+        "call-5": {
+          "fill": "#ffffff"
+        },
+        "call-6": {
+          "fill": "#ffffff"
+        },
+        "call-8": {
+          "fill": "#ffffff"
+        },
+        "calls": {
+          "transform": "translate(0 164)"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "About one call in eight still needs a person.",
+        "zh": "大约八次里有一次仍需要人来定。"
+      },
+      "set": {
+        "asked": {
+          "cx": "170",
+          "cy": "252"
+        },
+        "asked-on": {
+          "opacity": "1"
+        },
+        "call-7": {
+          "opacity": "0"
+        }
+      },
+      "jump": [
+        "asked-on",
+        "call-7"
+      ]
+    },
+    {
+      "label": {
+        "en": "The person decides on that one call only.",
+        "zh": "人只需审批这一次调用。"
+      },
+      "set": {
+        "asked": {
+          "cx": "170",
+          "cy": "274"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Afterwards the audit reviews all eight calls.",
+        "zh": "事后，审计复查全部八次调用。"
+      },
+      "set": {
+        "asked": {
+          "cx": "516",
+          "cy": "236"
+        },
+        "asked-on": {
+          "opacity": "0"
+        },
+        "call-7": {
+          "fill": "#ffffff",
+          "opacity": "1"
+        },
+        "calls": {
+          "transform": "translate(0 328)"
+        }
+      },
+      "jump": [
+        "asked",
+        "asked-on"
+      ]
+    }
+  ]
+}
