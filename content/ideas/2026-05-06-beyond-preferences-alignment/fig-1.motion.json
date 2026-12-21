@@ -1,0 +1,135 @@
+{
+  "control": "play",
+  "duration": 1.1,
+  "hold": 1.9,
+  "frames": [
+    {
+      "label": {
+        "en": "D is best, C is worst, A and B lie between.",
+        "zh": "D 最好，C 最差，A 和 B 居中。"
+      },
+      "set": {
+        "compress": {
+          "opacity": "0"
+        },
+        "compress-label": {
+          "opacity": "0"
+        },
+        "forced-bracket": {
+          "opacity": "0"
+        },
+        "forced-label": {
+          "opacity": "0"
+        },
+        "no-ranking": {
+          "opacity": "0"
+        },
+        "put-a": {
+          "opacity": "0",
+          "transform": "translate(102 -30)"
+        },
+        "put-b": {
+          "opacity": "0",
+          "transform": "translate(46 30)"
+        },
+        "put-c": {
+          "opacity": "0"
+        },
+        "put-d": {
+          "opacity": "0"
+        },
+        "question": {
+          "opacity": "0"
+        },
+        "reward-axis": {
+          "opacity": "0"
+        },
+        "reward-title": {
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Between A and B there is no ranking at all.",
+        "zh": "A 与 B 之间却无法排序。"
+      },
+      "set": {
+        "no-ranking": {
+          "opacity": "1"
+        },
+        "question": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "A scalar reward gives every option one number.",
+        "zh": "标量 reward 给每个选项一个数。"
+      },
+      "set": {
+        "compress": {
+          "opacity": "1"
+        },
+        "compress-label": {
+          "opacity": "1"
+        },
+        "put-c": {
+          "opacity": "1"
+        },
+        "put-d": {
+          "opacity": "1"
+        },
+        "reward-axis": {
+          "opacity": "1"
+        },
+        "reward-title": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "A and B need places on that line too.",
+        "zh": "A 和 B 也得在这条线上有位置。"
+      },
+      "set": {
+        "put-a": {
+          "opacity": "1"
+        },
+        "put-b": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "So one is put above the other, here B above A.",
+        "zh": "于是必有高低，这里 B 高于 A。"
+      },
+      "set": {
+        "put-a": {
+          "transform": "translate(0 0)"
+        },
+        "put-b": {
+          "transform": "translate(0 0)"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The preferences did not contain this order.",
+        "zh": "偏好本身并没有这个顺序。"
+      },
+      "set": {
+        "forced-bracket": {
+          "opacity": "1"
+        },
+        "forced-label": {
+          "opacity": "1"
+        }
+      }
+    }
+  ]
+}
