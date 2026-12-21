@@ -23,13 +23,17 @@
           "points": "62,306 62,312 80,312 80,306"
         },
         "done-a": {
-          "opacity": "0"
+          "opacity": "0",
+          "x1": "392.5",
+          "x2": "392.5"
         },
         "done-a-label": {
           "opacity": "0"
         },
         "done-b": {
-          "opacity": "0"
+          "opacity": "0",
+          "x1": "335.5",
+          "x2": "335.5"
         },
         "done-b-label": {
           "opacity": "0"
@@ -212,7 +216,9 @@
           "points": "62,306 62,312 309,312 309,306"
         },
         "done-b": {
-          "opacity": "1"
+          "opacity": "1",
+          "x1": "394.5",
+          "x2": "394.5"
         },
         "done-b-label": {
           "opacity": "1"
@@ -238,13 +244,15 @@
       },
       "set": {
         "done-a": {
-          "opacity": "1"
+          "opacity": "1",
+          "x1": "480",
+          "x2": "480"
         },
         "done-a-label": {
           "opacity": "1"
         },
         "now-a": {
-          "width": "520"
+          "width": "462.5"
         },
         "now-b": {
           "width": "520"
