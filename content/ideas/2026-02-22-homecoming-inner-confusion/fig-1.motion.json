@@ -1,0 +1,97 @@
+{
+  "control": "play",
+  "duration": 1.8,
+  "hold": 2.4,
+  "frames": [
+    {
+      "label": {
+        "en": "At graduation all three start from the same place.",
+        "zh": "毕业时，三者从同一点出发。"
+      },
+      "set": {
+        "dislocation": {
+          "opacity": "0",
+          "x1": "232",
+          "x2": "232",
+          "y1": "279",
+          "y2": "306.8"
+        },
+        "dislocation-back": {
+          "opacity": "0",
+          "x1": "232",
+          "x2": "232",
+          "y1": "306.8",
+          "y2": "279"
+        },
+        "dislocation-label": {
+          "opacity": "0"
+        },
+        "reveal": {
+          "width": "110"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The hometown is built up; the author changes too.",
+        "zh": "家乡大兴基建，作者也在变。"
+      },
+      "set": {
+        "reveal": {
+          "width": "200"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "People at home change much less.",
+        "zh": "家乡的人变化小得多。"
+      },
+      "set": {
+        "dislocation": {
+          "opacity": "1",
+          "x1": "302",
+          "x2": "302",
+          "y1": "234.2",
+          "y2": "303.5"
+        },
+        "dislocation-back": {
+          "opacity": "1",
+          "x1": "302",
+          "x2": "302",
+          "y1": "303.5",
+          "y2": "234.2"
+        },
+        "dislocation-label": {
+          "opacity": "1"
+        },
+        "reveal": {
+          "width": "290"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "After ten years, the gap to the author is wide.",
+        "zh": "十年后，作者与家乡的人相距很远。"
+      },
+      "set": {
+        "dislocation": {
+          "x1": "388",
+          "x2": "388",
+          "y1": "184",
+          "y2": "298"
+        },
+        "dislocation-back": {
+          "x1": "388",
+          "x2": "388",
+          "y1": "298",
+          "y2": "184"
+        },
+        "reveal": {
+          "width": "380"
+        }
+      }
+    }
+  ]
+}
