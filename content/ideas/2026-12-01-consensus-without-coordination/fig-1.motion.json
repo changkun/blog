@@ -1,0 +1,173 @@
+{
+  "control": "play",
+  "duration": 1.1,
+  "hold": 2.1,
+  "frames": [
+    {
+      "label": {
+        "en": "One option is being tried.",
+        "zh": "先尝试一个选项。"
+      },
+      "set": {
+        "add-a": {
+          "opacity": "0"
+        },
+        "add-c": {
+          "opacity": "0"
+        },
+        "add-d": {
+          "opacity": "0"
+        },
+        "try-a": {
+          "opacity": "0"
+        },
+        "try-c": {
+          "opacity": "0"
+        },
+        "try-d": {
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Another starts without waiting for the first.",
+        "zh": "另一个直接开始，不必等前一个。"
+      },
+      "set": {
+        "add-d": {
+          "opacity": "1"
+        },
+        "try-d": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "More join; each one only adds a result.",
+        "zh": "越试越多，每次只增加一个结果。"
+      },
+      "set": {
+        "add-a": {
+          "opacity": "1"
+        },
+        "add-c": {
+          "opacity": "1"
+        },
+        "try-a": {
+          "opacity": "1"
+        },
+        "try-c": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Only one can enter, so all go to one decision.",
+        "zh": "共享状态只容一个，于是一起定夺。"
+      },
+      "set": {
+        "go-a": {
+          "cx": "166.12",
+          "cy": "187.52"
+        },
+        "go-a-on": {
+          "opacity": "1"
+        },
+        "go-b": {
+          "cx": "241.8",
+          "cy": "187.52"
+        },
+        "go-b-on": {
+          "opacity": "1"
+        },
+        "go-c": {
+          "cx": "317.48",
+          "cy": "187.52"
+        },
+        "go-c-on": {
+          "opacity": "1"
+        },
+        "go-d": {
+          "cx": "393.16",
+          "cy": "187.52"
+        },
+        "go-d-on": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "go-a-on",
+        "go-b-on",
+        "go-c-on",
+        "go-d-on"
+      ]
+    },
+    {
+      "label": {
+        "en": "Keeping one rejects the others: all must agree.",
+        "zh": "留下一个就要拒绝其余，需要协调。"
+      },
+      "set": {
+        "go-a": {
+          "cx": "93.52",
+          "cy": "147.92"
+        },
+        "go-a-on": {
+          "opacity": "0"
+        },
+        "go-c": {
+          "cx": "342.08",
+          "cy": "147.92"
+        },
+        "go-c-on": {
+          "opacity": "0"
+        },
+        "go-d": {
+          "cx": "466.36",
+          "cy": "147.92"
+        },
+        "go-d-on": {
+          "opacity": "0"
+        }
+      },
+      "jump": [
+        "go-a",
+        "go-a-on",
+        "go-c",
+        "go-c-on",
+        "go-d",
+        "go-d-on"
+      ]
+    },
+    {
+      "label": {
+        "en": "The one kept becomes the shared version.",
+        "zh": "留下的那个成为共享的版本。"
+      },
+      "set": {
+        "go-b": {
+          "cx": "217.8",
+          "cy": "147.92"
+        },
+        "go-b-on": {
+          "opacity": "0"
+        },
+        "one": {
+          "cx": "280",
+          "cy": "320"
+        },
+        "one-on": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "go-b",
+        "go-b-on",
+        "one-on"
+      ]
+    }
+  ]
+}
