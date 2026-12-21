@@ -1,0 +1,319 @@
+{
+  "control": "play",
+  "duration": 1.4,
+  "hold": 2.1,
+  "frames": [
+    {
+      "label": {
+        "en": "Inside, you see detail and can act.",
+        "zh": "身在其中，看得到细节，也能行动。"
+      },
+      "set": {
+        "back": {
+          "opacity": "0"
+        },
+        "back-label": {
+          "opacity": "0"
+        },
+        "carried": {
+          "opacity": "0",
+          "transform": "rotate(0.00 280 201.07) rotate(-0.00 427 505)"
+        },
+        "cracks": {
+          "opacity": "1"
+        },
+        "far-words": {
+          "opacity": "0"
+        },
+        "horizon": {
+          "opacity": "0"
+        },
+        "me-far": {
+          "opacity": "0"
+        },
+        "me-near": {
+          "opacity": "1"
+        },
+        "near-words": {
+          "opacity": "1"
+        },
+        "out": {
+          "opacity": "0"
+        },
+        "out-label": {
+          "opacity": "0"
+        },
+        "outline": {
+          "opacity": "0"
+        },
+        "rock": {
+          "opacity": "1"
+        },
+        "walker": {
+          "opacity": "0",
+          "transform": "rotate(0.00 280 443.93)"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "To see the whole, you step out.",
+        "zh": "要看到全貌，就先走出来。"
+      },
+      "set": {
+        "back": {
+          "opacity": "0"
+        },
+        "back-label": {
+          "opacity": "0"
+        },
+        "carried": {
+          "opacity": "0",
+          "transform": "rotate(0.00 280 201.07) rotate(-0.00 427 505)"
+        },
+        "cracks": {
+          "opacity": "1"
+        },
+        "far-words": {
+          "opacity": "0"
+        },
+        "horizon": {
+          "opacity": "0"
+        },
+        "me-far": {
+          "opacity": "0"
+        },
+        "me-near": {
+          "opacity": "1"
+        },
+        "near-words": {
+          "opacity": "1"
+        },
+        "out": {
+          "opacity": "1"
+        },
+        "out-label": {
+          "opacity": "1"
+        },
+        "outline": {
+          "opacity": "0"
+        },
+        "rock": {
+          "opacity": "1"
+        },
+        "walker": {
+          "opacity": "1",
+          "transform": "rotate(0.00 280 443.93)"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "From outside: the whole outline, but no detail.",
+        "zh": "在外部看得到整体轮廓，却没有细节。"
+      },
+      "set": {
+        "back": {
+          "opacity": "0"
+        },
+        "back-label": {
+          "opacity": "0"
+        },
+        "carried": {
+          "opacity": "0",
+          "transform": "rotate(0.00 280 201.07) rotate(-0.00 427 505)"
+        },
+        "cracks": {
+          "opacity": "0.15"
+        },
+        "far-words": {
+          "opacity": "1"
+        },
+        "horizon": {
+          "opacity": "1"
+        },
+        "me-far": {
+          "opacity": "1"
+        },
+        "me-near": {
+          "opacity": "0.15"
+        },
+        "near-words": {
+          "opacity": "0.15"
+        },
+        "out": {
+          "opacity": "1"
+        },
+        "out-label": {
+          "opacity": "1"
+        },
+        "outline": {
+          "opacity": "1"
+        },
+        "rock": {
+          "opacity": "0.15"
+        },
+        "walker": {
+          "opacity": "1",
+          "transform": "rotate(50.43 280 443.93)"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "You take the structure you saw with you.",
+        "zh": "带上你看到的结构。"
+      },
+      "set": {
+        "back": {
+          "opacity": "1"
+        },
+        "back-label": {
+          "opacity": "1"
+        },
+        "carried": {
+          "opacity": "1",
+          "transform": "rotate(0.00 280 201.07) rotate(-0.00 427 505)"
+        },
+        "cracks": {
+          "opacity": "0.15"
+        },
+        "far-words": {
+          "opacity": "1"
+        },
+        "horizon": {
+          "opacity": "1"
+        },
+        "me-far": {
+          "opacity": "1"
+        },
+        "me-near": {
+          "opacity": "0.15"
+        },
+        "near-words": {
+          "opacity": "0.15"
+        },
+        "out": {
+          "opacity": "1"
+        },
+        "out-label": {
+          "opacity": "1"
+        },
+        "outline": {
+          "opacity": "1"
+        },
+        "rock": {
+          "opacity": "0.15"
+        },
+        "walker": {
+          "opacity": "0",
+          "transform": "rotate(50.43 280 443.93)"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Back inside, you can act on it.",
+        "zh": "回到其中，带着结构行动。"
+      },
+      "set": {
+        "back": {
+          "opacity": "1"
+        },
+        "back-label": {
+          "opacity": "1"
+        },
+        "carried": {
+          "opacity": "1",
+          "transform": "rotate(52.54 280 201.07) rotate(-52.54 427 505)"
+        },
+        "cracks": {
+          "opacity": "1"
+        },
+        "far-words": {
+          "opacity": "0.15"
+        },
+        "horizon": {
+          "opacity": "0.15"
+        },
+        "me-far": {
+          "opacity": "0.15"
+        },
+        "me-near": {
+          "opacity": "1"
+        },
+        "near-words": {
+          "opacity": "1"
+        },
+        "out": {
+          "opacity": "1"
+        },
+        "out-label": {
+          "opacity": "1"
+        },
+        "outline": {
+          "opacity": "0.15"
+        },
+        "rock": {
+          "opacity": "1"
+        },
+        "walker": {
+          "opacity": "0",
+          "transform": "rotate(50.43 280 443.93)"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Moving between the two joins both views.",
+        "zh": "在两者之间来回，把两种知识连接起来。"
+      },
+      "set": {
+        "back": {
+          "opacity": "1"
+        },
+        "back-label": {
+          "opacity": "1"
+        },
+        "carried": {
+          "opacity": "0",
+          "transform": "rotate(52.54 280 201.07) rotate(-52.54 427 505)"
+        },
+        "cracks": {
+          "opacity": "1"
+        },
+        "far-words": {
+          "opacity": "1"
+        },
+        "horizon": {
+          "opacity": "1"
+        },
+        "me-far": {
+          "opacity": "1"
+        },
+        "me-near": {
+          "opacity": "1"
+        },
+        "near-words": {
+          "opacity": "1"
+        },
+        "out": {
+          "opacity": "1"
+        },
+        "out-label": {
+          "opacity": "1"
+        },
+        "outline": {
+          "opacity": "1"
+        },
+        "rock": {
+          "opacity": "1"
+        },
+        "walker": {
+          "opacity": "0",
+          "transform": "rotate(50.43 280 443.93)"
+        }
+      }
+    }
+  ]
+}
