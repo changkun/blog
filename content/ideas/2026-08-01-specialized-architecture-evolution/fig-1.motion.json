@@ -1,0 +1,609 @@
+{
+  "control": "play",
+  "duration": 1,
+  "hold": 2,
+  "frames": [
+    {
+      "label": {
+        "en": "At first, one general design does everything.",
+        "zh": "起初，一个通用设计承担全部工作。"
+      },
+      "set": {
+        "arrow-agent": {
+          "opacity": "0",
+          "x2": "210"
+        },
+        "arrow-compute": {
+          "opacity": "0",
+          "x2": "210"
+        },
+        "chip-dpu": {
+          "opacity": "0",
+          "width": "284",
+          "x": "260"
+        },
+        "chip-dpu-name": {
+          "opacity": "0"
+        },
+        "chip-gpu": {
+          "opacity": "0",
+          "width": "284",
+          "x": "260"
+        },
+        "chip-gpu-name": {
+          "opacity": "0"
+        },
+        "chip-npu": {
+          "opacity": "0",
+          "width": "284",
+          "x": "260"
+        },
+        "chip-npu-name": {
+          "opacity": "0"
+        },
+        "chip-tpu": {
+          "opacity": "0",
+          "width": "284",
+          "x": "260"
+        },
+        "chip-tpu-name": {
+          "opacity": "0"
+        },
+        "hetero": {
+          "opacity": "0"
+        },
+        "layer-engine": {
+          "height": "192",
+          "opacity": "0",
+          "y": "220"
+        },
+        "layer-engine-name": {
+          "opacity": "0"
+        },
+        "layer-harness": {
+          "height": "192",
+          "opacity": "0",
+          "y": "220"
+        },
+        "layer-harness-name": {
+          "opacity": "0"
+        },
+        "layer-model": {
+          "height": "192",
+          "opacity": "0",
+          "y": "220"
+        },
+        "layer-model-name": {
+          "opacity": "0"
+        },
+        "layer-scheduler": {
+          "height": "192",
+          "opacity": "0",
+          "y": "220"
+        },
+        "layer-scheduler-name": {
+          "opacity": "0"
+        },
+        "scales": {
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Computing scales up, still as one block.",
+        "zh": "计算规模变大，仍是一整块。"
+      },
+      "set": {
+        "arrow-agent": {
+          "opacity": "0",
+          "x2": "210"
+        },
+        "arrow-compute": {
+          "opacity": "1",
+          "x2": "250"
+        },
+        "chip-dpu": {
+          "opacity": "1",
+          "width": "284",
+          "x": "260"
+        },
+        "chip-dpu-name": {
+          "opacity": "0"
+        },
+        "chip-gpu": {
+          "opacity": "1",
+          "width": "284",
+          "x": "260"
+        },
+        "chip-gpu-name": {
+          "opacity": "0"
+        },
+        "chip-npu": {
+          "opacity": "1",
+          "width": "284",
+          "x": "260"
+        },
+        "chip-npu-name": {
+          "opacity": "0"
+        },
+        "chip-tpu": {
+          "opacity": "1",
+          "width": "284",
+          "x": "260"
+        },
+        "chip-tpu-name": {
+          "opacity": "0"
+        },
+        "hetero": {
+          "opacity": "0"
+        },
+        "layer-engine": {
+          "height": "192",
+          "opacity": "0",
+          "y": "220"
+        },
+        "layer-engine-name": {
+          "opacity": "0"
+        },
+        "layer-harness": {
+          "height": "192",
+          "opacity": "0",
+          "y": "220"
+        },
+        "layer-harness-name": {
+          "opacity": "0"
+        },
+        "layer-model": {
+          "height": "192",
+          "opacity": "0",
+          "y": "220"
+        },
+        "layer-model-name": {
+          "opacity": "0"
+        },
+        "layer-scheduler": {
+          "height": "192",
+          "opacity": "0",
+          "y": "220"
+        },
+        "layer-scheduler-name": {
+          "opacity": "0"
+        },
+        "scales": {
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The block splits into specialized parts.",
+        "zh": "这一整块分化为各自特化的部分。"
+      },
+      "set": {
+        "arrow-agent": {
+          "opacity": "0",
+          "x2": "210"
+        },
+        "arrow-compute": {
+          "opacity": "1",
+          "x2": "250"
+        },
+        "chip-dpu": {
+          "opacity": "1",
+          "width": "65",
+          "x": "479"
+        },
+        "chip-dpu-name": {
+          "opacity": "0"
+        },
+        "chip-gpu": {
+          "opacity": "1",
+          "width": "65",
+          "x": "260"
+        },
+        "chip-gpu-name": {
+          "opacity": "0"
+        },
+        "chip-npu": {
+          "opacity": "1",
+          "width": "65",
+          "x": "406"
+        },
+        "chip-npu-name": {
+          "opacity": "0"
+        },
+        "chip-tpu": {
+          "opacity": "1",
+          "width": "65",
+          "x": "333"
+        },
+        "chip-tpu-name": {
+          "opacity": "0"
+        },
+        "hetero": {
+          "opacity": "0"
+        },
+        "layer-engine": {
+          "height": "192",
+          "opacity": "0",
+          "y": "220"
+        },
+        "layer-engine-name": {
+          "opacity": "0"
+        },
+        "layer-harness": {
+          "height": "192",
+          "opacity": "0",
+          "y": "220"
+        },
+        "layer-harness-name": {
+          "opacity": "0"
+        },
+        "layer-model": {
+          "height": "192",
+          "opacity": "0",
+          "y": "220"
+        },
+        "layer-model-name": {
+          "opacity": "0"
+        },
+        "layer-scheduler": {
+          "height": "192",
+          "opacity": "0",
+          "y": "220"
+        },
+        "layer-scheduler-name": {
+          "opacity": "0"
+        },
+        "scales": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Each part is now a different kind of chip.",
+        "zh": "每一部分都成了一种不同的芯片。"
+      },
+      "set": {
+        "arrow-agent": {
+          "opacity": "0",
+          "x2": "210"
+        },
+        "arrow-compute": {
+          "opacity": "1",
+          "x2": "250"
+        },
+        "chip-dpu": {
+          "opacity": "1",
+          "width": "65",
+          "x": "479"
+        },
+        "chip-dpu-name": {
+          "opacity": "1"
+        },
+        "chip-gpu": {
+          "opacity": "1",
+          "width": "65",
+          "x": "260"
+        },
+        "chip-gpu-name": {
+          "opacity": "1"
+        },
+        "chip-npu": {
+          "opacity": "1",
+          "width": "65",
+          "x": "406"
+        },
+        "chip-npu-name": {
+          "opacity": "1"
+        },
+        "chip-tpu": {
+          "opacity": "1",
+          "width": "65",
+          "x": "333"
+        },
+        "chip-tpu-name": {
+          "opacity": "1"
+        },
+        "hetero": {
+          "opacity": "1"
+        },
+        "layer-engine": {
+          "height": "192",
+          "opacity": "0",
+          "y": "220"
+        },
+        "layer-engine-name": {
+          "opacity": "0"
+        },
+        "layer-harness": {
+          "height": "192",
+          "opacity": "0",
+          "y": "220"
+        },
+        "layer-harness-name": {
+          "opacity": "0"
+        },
+        "layer-model": {
+          "height": "192",
+          "opacity": "0",
+          "y": "220"
+        },
+        "layer-model-name": {
+          "opacity": "0"
+        },
+        "layer-scheduler": {
+          "height": "192",
+          "opacity": "0",
+          "y": "220"
+        },
+        "layer-scheduler-name": {
+          "opacity": "0"
+        },
+        "scales": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The single Agent Harness scales up too.",
+        "zh": "单一的 Agent Harness 也在扩大规模。"
+      },
+      "set": {
+        "arrow-agent": {
+          "opacity": "1",
+          "x2": "250"
+        },
+        "arrow-compute": {
+          "opacity": "1",
+          "x2": "250"
+        },
+        "chip-dpu": {
+          "opacity": "1",
+          "width": "65",
+          "x": "479"
+        },
+        "chip-dpu-name": {
+          "opacity": "1"
+        },
+        "chip-gpu": {
+          "opacity": "1",
+          "width": "65",
+          "x": "260"
+        },
+        "chip-gpu-name": {
+          "opacity": "1"
+        },
+        "chip-npu": {
+          "opacity": "1",
+          "width": "65",
+          "x": "406"
+        },
+        "chip-npu-name": {
+          "opacity": "1"
+        },
+        "chip-tpu": {
+          "opacity": "1",
+          "width": "65",
+          "x": "333"
+        },
+        "chip-tpu-name": {
+          "opacity": "1"
+        },
+        "hetero": {
+          "opacity": "1"
+        },
+        "layer-engine": {
+          "height": "192",
+          "opacity": "1",
+          "y": "220"
+        },
+        "layer-engine-name": {
+          "opacity": "0"
+        },
+        "layer-harness": {
+          "height": "192",
+          "opacity": "1",
+          "y": "220"
+        },
+        "layer-harness-name": {
+          "opacity": "0"
+        },
+        "layer-model": {
+          "height": "192",
+          "opacity": "1",
+          "y": "220"
+        },
+        "layer-model-name": {
+          "opacity": "0"
+        },
+        "layer-scheduler": {
+          "height": "192",
+          "opacity": "1",
+          "y": "220"
+        },
+        "layer-scheduler-name": {
+          "opacity": "0"
+        },
+        "scales": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "It splits as well, this time into layers.",
+        "zh": "它同样分化，这次分成了几层。"
+      },
+      "set": {
+        "arrow-agent": {
+          "opacity": "1",
+          "x2": "250"
+        },
+        "arrow-compute": {
+          "opacity": "1",
+          "x2": "250"
+        },
+        "chip-dpu": {
+          "opacity": "1",
+          "width": "65",
+          "x": "479"
+        },
+        "chip-dpu-name": {
+          "opacity": "1"
+        },
+        "chip-gpu": {
+          "opacity": "1",
+          "width": "65",
+          "x": "260"
+        },
+        "chip-gpu-name": {
+          "opacity": "1"
+        },
+        "chip-npu": {
+          "opacity": "1",
+          "width": "65",
+          "x": "406"
+        },
+        "chip-npu-name": {
+          "opacity": "1"
+        },
+        "chip-tpu": {
+          "opacity": "1",
+          "width": "65",
+          "x": "333"
+        },
+        "chip-tpu-name": {
+          "opacity": "1"
+        },
+        "hetero": {
+          "opacity": "1"
+        },
+        "layer-engine": {
+          "height": "42",
+          "opacity": "1",
+          "y": "320"
+        },
+        "layer-engine-name": {
+          "opacity": "0"
+        },
+        "layer-harness": {
+          "height": "42",
+          "opacity": "1",
+          "y": "270"
+        },
+        "layer-harness-name": {
+          "opacity": "0"
+        },
+        "layer-model": {
+          "height": "42",
+          "opacity": "1",
+          "y": "370"
+        },
+        "layer-model-name": {
+          "opacity": "0"
+        },
+        "layer-scheduler": {
+          "height": "42",
+          "opacity": "1",
+          "y": "220"
+        },
+        "layer-scheduler-name": {
+          "opacity": "0"
+        },
+        "scales": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Each layer now does one job of its own.",
+        "zh": "每一层各自负责一项工作。"
+      },
+      "set": {
+        "arrow-agent": {
+          "opacity": "1",
+          "x2": "250"
+        },
+        "arrow-compute": {
+          "opacity": "1",
+          "x2": "250"
+        },
+        "chip-dpu": {
+          "opacity": "1",
+          "width": "65",
+          "x": "479"
+        },
+        "chip-dpu-name": {
+          "opacity": "1"
+        },
+        "chip-gpu": {
+          "opacity": "1",
+          "width": "65",
+          "x": "260"
+        },
+        "chip-gpu-name": {
+          "opacity": "1"
+        },
+        "chip-npu": {
+          "opacity": "1",
+          "width": "65",
+          "x": "406"
+        },
+        "chip-npu-name": {
+          "opacity": "1"
+        },
+        "chip-tpu": {
+          "opacity": "1",
+          "width": "65",
+          "x": "333"
+        },
+        "chip-tpu-name": {
+          "opacity": "1"
+        },
+        "hetero": {
+          "opacity": "1"
+        },
+        "layer-engine": {
+          "height": "42",
+          "opacity": "1",
+          "y": "320"
+        },
+        "layer-engine-name": {
+          "opacity": "1"
+        },
+        "layer-harness": {
+          "height": "42",
+          "opacity": "1",
+          "y": "270"
+        },
+        "layer-harness-name": {
+          "opacity": "1"
+        },
+        "layer-model": {
+          "height": "42",
+          "opacity": "1",
+          "y": "370"
+        },
+        "layer-model-name": {
+          "opacity": "1"
+        },
+        "layer-scheduler": {
+          "height": "42",
+          "opacity": "1",
+          "y": "220"
+        },
+        "layer-scheduler-name": {
+          "opacity": "1"
+        },
+        "scales": {
+          "opacity": "1"
+        }
+      }
+    }
+  ]
+}
