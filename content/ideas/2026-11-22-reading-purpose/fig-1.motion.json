@@ -1,0 +1,135 @@
+{
+  "control": "play",
+  "duration": 1.3,
+  "hold": 2.1,
+  "frames": [
+    {
+      "label": {
+        "en": "At first, mountains are simply mountains.",
+        "zh": "起初，见山是山。"
+      },
+      "set": {
+        "again": {
+          "opacity": "0"
+        },
+        "engage-1": {
+          "x2": "236.18",
+          "y2": "228.72"
+        },
+        "name-2": {
+          "opacity": "0"
+        },
+        "name-3": {
+          "opacity": "0"
+        },
+        "show-engage-1": {
+          "opacity": "0"
+        },
+        "show-withdraw-1": {
+          "opacity": "0"
+        },
+        "show-withdraw-2": {
+          "opacity": "0"
+        },
+        "stage-2": {
+          "opacity": "0"
+        },
+        "stage-3": {
+          "opacity": "0"
+        },
+        "withdraw-1": {
+          "x2": "94.5",
+          "y2": "383.19"
+        },
+        "withdraw-2": {
+          "x2": "376.44",
+          "y2": "277.95"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Withdrawing rises to see the structure.",
+        "zh": "出世：升上去，看清结构。"
+      },
+      "set": {
+        "name-2": {
+          "opacity": "1"
+        },
+        "show-withdraw-1": {
+          "opacity": "1"
+        },
+        "stage-2": {
+          "opacity": "1"
+        },
+        "withdraw-1": {
+          "x2": "202.2",
+          "y2": "221.6"
+        }
+      },
+      "jump": [
+        "show-withdraw-1"
+      ]
+    },
+    {
+      "label": {
+        "en": "Engaging returns to life with that structure.",
+        "zh": "入世：带着结构回到具体生活。"
+      },
+      "set": {
+        "engage-1": {
+          "x2": "338.6",
+          "y2": "301.9"
+        },
+        "name-3": {
+          "opacity": "1"
+        },
+        "show-engage-1": {
+          "opacity": "1"
+        },
+        "stage-3": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "show-engage-1"
+      ]
+    },
+    {
+      "label": {
+        "en": "Mountains again, but above the starting level.",
+        "zh": "又见山，却已高出原来的层级。"
+      },
+      "set": {
+        "higher": {
+          "opacity": "1",
+          "y2": "358"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "From there the next rise begins, without end.",
+        "zh": "从这里再次上升，生生不息。"
+      },
+      "set": {
+        "again": {
+          "opacity": "1"
+        },
+        "higher": {
+          "opacity": "0"
+        },
+        "show-withdraw-2": {
+          "opacity": "1"
+        },
+        "withdraw-2": {
+          "x2": "490",
+          "y2": "140"
+        }
+      },
+      "jump": [
+        "show-withdraw-2"
+      ]
+    }
+  ]
+}
