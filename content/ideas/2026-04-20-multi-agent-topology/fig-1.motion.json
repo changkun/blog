@@ -1,0 +1,155 @@
+{
+  "control": "play",
+  "duration": 1.2,
+  "hold": 2.1,
+  "frames": [
+    {
+      "label": {
+        "en": "Only the spec exists at first.",
+        "zh": "一开始只有 spec。"
+      },
+      "set": {
+        "agents": {
+          "opacity": "0"
+        },
+        "learning-layer": {
+          "opacity": "0"
+        },
+        "limits": {
+          "stroke-width": "2.5"
+        },
+        "post-mortem": {
+          "opacity": "0"
+        },
+        "rebuild-label": {
+          "opacity": "0"
+        },
+        "rebuild-loop": {
+          "opacity": "0"
+        },
+        "spec-moves": {
+          "opacity": "0",
+          "stroke-dashoffset": "0"
+        },
+        "to-topology": {
+          "opacity": "0"
+        },
+        "to-ttl": {
+          "opacity": "0"
+        },
+        "topology": {
+          "opacity": "0"
+        },
+        "ttl-expiry": {
+          "opacity": "0"
+        },
+        "weak-prior": {
+          "opacity": "0"
+        }
+      },
+      "jump": [
+        "spec-moves"
+      ]
+    },
+    {
+      "label": {
+        "en": "A topology of agents is built from the spec.",
+        "zh": "用 spec 构建出一个 agent 拓扑。"
+      },
+      "set": {
+        "first-agents": {
+          "opacity": "1"
+        },
+        "to-topology": {
+          "opacity": "1"
+        },
+        "topology": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Its TTL expires, and the spec is snapshotted.",
+        "zh": "TTL 到期，先对 spec 做快照。"
+      },
+      "set": {
+        "to-ttl": {
+          "opacity": "1"
+        },
+        "ttl-expiry": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The topology is destroyed; a post-mortem stays.",
+        "zh": "拓扑被销毁，留下事后分析记录。"
+      },
+      "set": {
+        "first-agents": {
+          "opacity": "0"
+        },
+        "learning-layer": {
+          "opacity": "1"
+        },
+        "post-mortem": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "A new topology is rebuilt from the same spec.",
+        "zh": "再用同一份 spec 重建新的拓扑。"
+      },
+      "set": {
+        "agents": {
+          "opacity": "1"
+        },
+        "rebuild-label": {
+          "opacity": "1"
+        },
+        "rebuild-loop": {
+          "opacity": "1"
+        },
+        "spec-moves": {
+          "opacity": "1",
+          "stroke-dashoffset": "-417"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Post-mortems are a weak prior for its shape.",
+        "zh": "事后分析记录只是新拓扑的弱先验。"
+      },
+      "set": {
+        "spec-moves": {
+          "opacity": "0"
+        },
+        "weak-prior": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "spec-moves"
+      ]
+    },
+    {
+      "label": {
+        "en": "Touching a hard limit kills the topology at once.",
+        "zh": "一旦触碰硬上限，拓扑立即被 kill。"
+      },
+      "set": {
+        "agents": {
+          "opacity": "0"
+        },
+        "limits": {
+          "stroke-width": "6"
+        }
+      }
+    }
+  ]
+}
