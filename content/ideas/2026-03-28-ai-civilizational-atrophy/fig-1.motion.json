@@ -1,0 +1,125 @@
+{
+  "control": "play",
+  "duration": 1,
+  "hold": 2.2,
+  "frames": [
+    {
+      "label": {
+        "en": "People send uncertainty input to the AI.",
+        "zh": "人向 AI 提供不确定性输入。"
+      },
+      "set": {
+        "delegated": {
+          "opacity": "0"
+        },
+        "input-b": {
+          "stroke-dasharray": "none",
+          "stroke-width": "4"
+        },
+        "input-b-before": {
+          "opacity": "1"
+        },
+        "input-b-label": {
+          "opacity": "0"
+        },
+        "people-b": {
+          "fill": "#dbeafe",
+          "stroke": "#2563eb",
+          "stroke-dasharray": "none"
+        },
+        "people-b-label": {
+          "fill": "#1a1a1a"
+        },
+        "predictions-a": {
+          "opacity": "0"
+        },
+        "predictions-a-label": {
+          "opacity": "0"
+        },
+        "row-b": {
+          "opacity": "0"
+        },
+        "self-loop": {
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The AI sends predictions back.",
+        "zh": "AI 把预测送回给人。"
+      },
+      "set": {
+        "predictions-a": {
+          "opacity": "1"
+        },
+        "predictions-a-label": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Below, people start to delegate their prediction.",
+        "zh": "下面一行，人开始把预测委托给 AI。"
+      },
+      "set": {
+        "delegated": {
+          "opacity": "1"
+        },
+        "row-b": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "People no longer predict for themselves.",
+        "zh": "人不再自己预测未来。"
+      },
+      "set": {
+        "people-b": {
+          "fill": "none",
+          "stroke": "#6b6b6b",
+          "stroke-dasharray": "6 5"
+        },
+        "people-b-label": {
+          "fill": "#6b6b6b"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The uncertainty input to the AI dries up.",
+        "zh": "提供给 AI 的不确定性输入枯竭了。"
+      },
+      "set": {
+        "input-b": {
+          "stroke-dasharray": "6 5",
+          "stroke-width": "1.5"
+        },
+        "input-b-before": {
+          "opacity": "0"
+        },
+        "input-b-label": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "input-b-before",
+        "input-b-label"
+      ]
+    },
+    {
+      "label": {
+        "en": "The AI trains on its own outputs and collapses.",
+        "zh": "AI 只能用自己生成的数据训练，最终坍塌。"
+      },
+      "set": {
+        "self-loop": {
+          "opacity": "1"
+        }
+      }
+    }
+  ]
+}
