@@ -1,0 +1,167 @@
+{
+  "control": "play",
+  "duration": 1,
+  "hold": 2.1,
+  "frames": [
+    {
+      "label": {
+        "en": "Four agents on each side; none is faulty yet.",
+        "zh": "两边各四个代理，都还没有出错。"
+      },
+      "set": {
+        "left-agent-4": {
+          "fill-opacity": "0",
+          "stroke": "#1a1a1a"
+        },
+        "left-d": {
+          "fill": "#1a1a1a"
+        },
+        "left-note": {
+          "opacity": "0"
+        },
+        "right-agent-1": {
+          "fill-opacity": "0",
+          "stroke": "#1a1a1a"
+        },
+        "right-agent-2": {
+          "fill-opacity": "0",
+          "stroke": "#1a1a1a"
+        },
+        "right-agent-3": {
+          "fill-opacity": "0",
+          "stroke": "#1a1a1a"
+        },
+        "right-agent-4": {
+          "fill-opacity": "0",
+          "stroke": "#1a1a1a"
+        },
+        "right-m1": {
+          "fill": "#1a1a1a"
+        },
+        "right-m2": {
+          "fill": "#1a1a1a"
+        },
+        "right-m3": {
+          "fill": "#1a1a1a"
+        },
+        "right-m4": {
+          "fill": "#1a1a1a"
+        },
+        "right-note": {
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "On the left, a fault in model D hits one agent.",
+        "zh": "左边模型 D 出故障，只影响一个。"
+      },
+      "set": {
+        "left-agent-4": {
+          "fill-opacity": "1",
+          "stroke": "#dc2626"
+        },
+        "left-d": {
+          "fill": "#dc2626"
+        },
+        "left-note": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "On the right, a fault in M hits all four.",
+        "zh": "右边模型 M 出故障，四个全受影响。"
+      },
+      "set": {
+        "right-agent-1": {
+          "fill-opacity": "1",
+          "stroke": "#dc2626"
+        },
+        "right-agent-2": {
+          "fill-opacity": "1",
+          "stroke": "#dc2626"
+        },
+        "right-agent-3": {
+          "fill-opacity": "1",
+          "stroke": "#dc2626"
+        },
+        "right-agent-4": {
+          "fill-opacity": "1",
+          "stroke": "#dc2626"
+        },
+        "right-m1": {
+          "fill": "#dc2626"
+        },
+        "right-m2": {
+          "fill": "#dc2626"
+        },
+        "right-m3": {
+          "fill": "#dc2626"
+        },
+        "right-m4": {
+          "fill": "#dc2626"
+        },
+        "right-note": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Fault tolerance relies on only a few failing.",
+        "zh": "容错的前提是只有少数出错。"
+      },
+      "set": {
+        "left-agent-4": {
+          "stroke-width": "5"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "With one shared model, that no longer holds.",
+        "zh": "共用一个模型时，前提不再成立。"
+      },
+      "set": {
+        "left-agent-4": {
+          "stroke-width": "2.5"
+        },
+        "right-agent-1": {
+          "stroke-width": "5"
+        },
+        "right-agent-2": {
+          "stroke-width": "5"
+        },
+        "right-agent-3": {
+          "stroke-width": "5"
+        },
+        "right-agent-4": {
+          "stroke-width": "5"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Different models keep the faults apart.",
+        "zh": "用不同的模型，故障才不会一起来。"
+      },
+      "set": {
+        "right-agent-1": {
+          "stroke-width": "2.5"
+        },
+        "right-agent-2": {
+          "stroke-width": "2.5"
+        },
+        "right-agent-3": {
+          "stroke-width": "2.5"
+        },
+        "right-agent-4": {
+          "stroke-width": "2.5"
+        }
+      }
+    }
+  ]
+}
