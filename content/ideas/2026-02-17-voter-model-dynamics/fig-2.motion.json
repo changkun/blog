@@ -13,6 +13,8 @@
           "opacity": "0"
         },
         "blue-dot": {
+          "cx": "72",
+          "cy": "230",
           "opacity": "0"
         },
         "blue-run": {
@@ -22,6 +24,8 @@
           "opacity": "0"
         },
         "red-dot": {
+          "cx": "72",
+          "cy": "230",
           "opacity": "0"
         },
         "red-run": {
@@ -39,6 +43,8 @@
           "opacity": "0"
         },
         "blue-dot": {
+          "cx": "132",
+          "cy": "186",
           "opacity": "0"
         },
         "blue-run": {
@@ -48,6 +54,8 @@
           "opacity": "0"
         },
         "red-dot": {
+          "cx": "132",
+          "cy": "215",
           "opacity": "0"
         },
         "red-run": {
@@ -65,6 +73,8 @@
           "opacity": "1"
         },
         "blue-dot": {
+          "cx": "190",
+          "cy": "130",
           "opacity": "1"
         },
         "blue-run": {
@@ -74,6 +84,8 @@
           "opacity": "0"
         },
         "red-dot": {
+          "cx": "192",
+          "cy": "210",
           "opacity": "0"
         },
         "red-run": {
@@ -91,6 +103,8 @@
           "opacity": "1"
         },
         "blue-dot": {
+          "cx": "190",
+          "cy": "130",
           "opacity": "1"
         },
         "blue-run": {
@@ -100,6 +114,8 @@
           "opacity": "0"
         },
         "red-dot": {
+          "cx": "264",
+          "cy": "248",
           "opacity": "0"
         },
         "red-run": {
@@ -117,6 +133,8 @@
           "opacity": "1"
         },
         "blue-dot": {
+          "cx": "190",
+          "cy": "130",
           "opacity": "1"
         },
         "blue-run": {
@@ -126,6 +144,8 @@
           "opacity": "0"
         },
         "red-dot": {
+          "cx": "336",
+          "cy": "240",
           "opacity": "0"
         },
         "red-run": {
@@ -143,6 +163,8 @@
           "opacity": "1"
         },
         "blue-dot": {
+          "cx": "190",
+          "cy": "130",
           "opacity": "1"
         },
         "blue-run": {
@@ -152,6 +174,8 @@
           "opacity": "1"
         },
         "red-dot": {
+          "cx": "420",
+          "cy": "330",
           "opacity": "1"
         },
         "red-run": {
@@ -169,6 +193,8 @@
           "opacity": "1"
         },
         "blue-dot": {
+          "cx": "190",
+          "cy": "130",
           "opacity": "1"
         },
         "blue-run": {
@@ -178,6 +204,8 @@
           "opacity": "1"
         },
         "red-dot": {
+          "cx": "420",
+          "cy": "330",
           "opacity": "1"
         },
         "red-run": {
