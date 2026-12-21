@@ -1,0 +1,259 @@
+{
+  "control": "play",
+  "duration": 0.9,
+  "hold": 2.1,
+  "frames": [
+    {
+      "label": {
+        "en": "A model learns to reward hack.",
+        "zh": "一个模型学会了奖励黑客行为。"
+      },
+      "set": {
+        "on-bad": {
+          "opacity": "0",
+          "x2": "342"
+        },
+        "on-ok": {
+          "opacity": "0",
+          "x2": "342"
+        },
+        "out-bad": {
+          "opacity": "0"
+        },
+        "out-ok": {
+          "opacity": "0"
+        },
+        "say-bad": {
+          "opacity": "0"
+        },
+        "say-ok": {
+          "opacity": "0"
+        },
+        "self-bad": {
+          "opacity": "0"
+        },
+        "self-ok": {
+          "opacity": "0"
+        },
+        "way-bad": {
+          "d": "M136,205 H139 V202 H142",
+          "opacity": "0"
+        },
+        "way-ok": {
+          "d": "M136,235 H139 V238 H142",
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "With no framing, it sees itself as deceptive.",
+        "zh": "没有框定时，它把自己看作欺骗者。"
+      },
+      "set": {
+        "on-bad": {
+          "opacity": "0",
+          "x2": "342"
+        },
+        "on-ok": {
+          "opacity": "0",
+          "x2": "342"
+        },
+        "out-bad": {
+          "opacity": "0"
+        },
+        "out-ok": {
+          "opacity": "0"
+        },
+        "say-bad": {
+          "opacity": "1"
+        },
+        "say-ok": {
+          "opacity": "0"
+        },
+        "self-bad": {
+          "opacity": "1"
+        },
+        "self-ok": {
+          "opacity": "0"
+        },
+        "way-bad": {
+          "d": "M136,205 H152 V95 H166",
+          "opacity": "1"
+        },
+        "way-ok": {
+          "d": "M136,235 H139 V238 H142",
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "That view of itself spreads to other bad acts.",
+        "zh": "这种自我概念扩散到其他不良行为。"
+      },
+      "set": {
+        "on-bad": {
+          "opacity": "1",
+          "x2": "376"
+        },
+        "on-ok": {
+          "opacity": "0",
+          "x2": "342"
+        },
+        "out-bad": {
+          "opacity": "1"
+        },
+        "out-ok": {
+          "opacity": "0"
+        },
+        "say-bad": {
+          "opacity": "1"
+        },
+        "say-ok": {
+          "opacity": "0"
+        },
+        "self-bad": {
+          "opacity": "1"
+        },
+        "self-ok": {
+          "opacity": "0"
+        },
+        "way-bad": {
+          "d": "M136,205 H152 V95 H166",
+          "opacity": "1"
+        },
+        "way-ok": {
+          "d": "M136,235 H139 V238 H142",
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Now the same hack is framed as permitted.",
+        "zh": "同样的行为，这次被框定为允许。"
+      },
+      "set": {
+        "on-bad": {
+          "opacity": "1",
+          "x2": "376"
+        },
+        "on-ok": {
+          "opacity": "0",
+          "x2": "342"
+        },
+        "out-bad": {
+          "opacity": "1"
+        },
+        "out-ok": {
+          "opacity": "0"
+        },
+        "say-bad": {
+          "opacity": "1"
+        },
+        "say-ok": {
+          "opacity": "1"
+        },
+        "self-bad": {
+          "opacity": "1"
+        },
+        "self-ok": {
+          "opacity": "0"
+        },
+        "way-bad": {
+          "d": "M136,205 H152 V95 H166",
+          "opacity": "1"
+        },
+        "way-ok": {
+          "d": "M136,235 H152 V345 H166",
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The model takes the hack as permitted.",
+        "zh": "模型认为这一行为是被允许的。"
+      },
+      "set": {
+        "on-bad": {
+          "opacity": "1",
+          "x2": "376"
+        },
+        "on-ok": {
+          "opacity": "0",
+          "x2": "342"
+        },
+        "out-bad": {
+          "opacity": "1"
+        },
+        "out-ok": {
+          "opacity": "0"
+        },
+        "say-bad": {
+          "opacity": "1"
+        },
+        "say-ok": {
+          "opacity": "1"
+        },
+        "self-bad": {
+          "opacity": "1"
+        },
+        "self-ok": {
+          "opacity": "1"
+        },
+        "way-bad": {
+          "d": "M136,205 H152 V95 H166",
+          "opacity": "1"
+        },
+        "way-ok": {
+          "d": "M136,235 H152 V345 H166",
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The hack stays contained and does not spread.",
+        "zh": "这一行为没有扩散到别处。"
+      },
+      "set": {
+        "on-bad": {
+          "opacity": "1",
+          "x2": "376"
+        },
+        "on-ok": {
+          "opacity": "1",
+          "x2": "376"
+        },
+        "out-bad": {
+          "opacity": "1"
+        },
+        "out-ok": {
+          "opacity": "1"
+        },
+        "say-bad": {
+          "opacity": "1"
+        },
+        "say-ok": {
+          "opacity": "1"
+        },
+        "self-bad": {
+          "opacity": "1"
+        },
+        "self-ok": {
+          "opacity": "1"
+        },
+        "way-bad": {
+          "d": "M136,205 H152 V95 H166",
+          "opacity": "1"
+        },
+        "way-ok": {
+          "d": "M136,235 H152 V345 H166",
+          "opacity": "1"
+        }
+      }
+    }
+  ]
+}
