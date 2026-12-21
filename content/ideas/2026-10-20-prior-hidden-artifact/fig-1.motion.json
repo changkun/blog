@@ -1,0 +1,105 @@
+{
+  "control": "play",
+  "duration": 1.2,
+  "hold": 2.4,
+  "frames": [
+    {
+      "label": {
+        "en": "At first you see only what the agents built.",
+        "zh": "一开始只看得到智能体的产出。"
+      },
+      "set": {
+        "box-designer": {
+          "height": "220",
+          "width": "480",
+          "x": "40",
+          "y": "104"
+        },
+        "box-model": {
+          "height": "80",
+          "width": "432",
+          "x": "64",
+          "y": "220"
+        },
+        "box-output": {
+          "stroke-width": "2"
+        },
+        "prior-designer": {
+          "opacity": "0"
+        },
+        "prior-model": {
+          "opacity": "0"
+        },
+        "see-designer": {
+          "height": "220",
+          "width": "480",
+          "x": "40",
+          "y": "104"
+        },
+        "see-model": {
+          "height": "80",
+          "width": "432",
+          "x": "64",
+          "y": "220"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "With no goal, the model's own prior shaped it.",
+        "zh": "没有目标时，产出取决于模型的先验。"
+      },
+      "set": {
+        "box-model": {
+          "height": "220",
+          "width": "480",
+          "x": "40",
+          "y": "104"
+        },
+        "prior-model": {
+          "opacity": "1"
+        },
+        "see-model": {
+          "height": "220",
+          "width": "480",
+          "x": "40",
+          "y": "104"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "They also worked inside the designer's prior.",
+        "zh": "智能体还处在设计者的先验之中。"
+      },
+      "set": {
+        "box-designer": {
+          "height": "332",
+          "width": "528",
+          "x": "16",
+          "y": "16"
+        },
+        "prior-designer": {
+          "opacity": "1"
+        },
+        "see-designer": {
+          "height": "332",
+          "width": "528",
+          "x": "16",
+          "y": "16"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "What they built carries both priors at once.",
+        "zh": "产出同时带着这两层先验。"
+      },
+      "set": {
+        "box-output": {
+          "stroke-width": "5"
+        }
+      }
+    }
+  ]
+}
