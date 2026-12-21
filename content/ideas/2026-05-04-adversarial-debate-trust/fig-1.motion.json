@@ -1,0 +1,295 @@
+{
+  "control": "play",
+  "duration": 1,
+  "hold": 2.4,
+  "frames": [
+    {
+      "label": {
+        "en": "Both rows start as one proof with a single error.",
+        "zh": "两行都是同一个证明，只错一处。"
+      },
+      "set": {
+        "caught": {
+          "opacity": "0"
+        },
+        "check-pcp-1": {
+          "opacity": "0",
+          "transform": "translate(60 0)"
+        },
+        "check-pcp-2": {
+          "opacity": "0",
+          "transform": "translate(30 0)"
+        },
+        "check-pcp-3": {
+          "opacity": "0",
+          "transform": "translate(60 0)"
+        },
+        "check-plain-1": {
+          "opacity": "0",
+          "transform": "translate(60 0)"
+        },
+        "check-plain-2": {
+          "opacity": "0",
+          "transform": "translate(30 0)"
+        },
+        "check-plain-3": {
+          "opacity": "0",
+          "transform": "translate(60 0)"
+        },
+        "missed": {
+          "opacity": "0"
+        },
+        "pcp-title": {
+          "opacity": "0"
+        },
+        "row-pcp-cell-0": {
+          "fill-opacity": "0",
+          "stroke": "#6b6b6b",
+          "stroke-width": "1.5"
+        },
+        "row-pcp-cell-12": {
+          "fill-opacity": "0",
+          "stroke": "#6b6b6b",
+          "stroke-width": "1.5"
+        },
+        "row-pcp-cell-13": {
+          "fill-opacity": "0",
+          "stroke": "#6b6b6b",
+          "stroke-width": "1.5"
+        },
+        "row-pcp-cell-15": {
+          "fill-opacity": "0",
+          "stroke": "#6b6b6b",
+          "stroke-width": "1.5"
+        },
+        "row-pcp-cell-2": {
+          "fill-opacity": "0",
+          "stroke": "#6b6b6b",
+          "stroke-width": "1.5"
+        },
+        "row-pcp-cell-3": {
+          "fill-opacity": "0",
+          "stroke": "#6b6b6b",
+          "stroke-width": "1.5"
+        },
+        "row-pcp-cell-5": {
+          "fill-opacity": "0",
+          "stroke": "#6b6b6b",
+          "stroke-width": "1.5"
+        },
+        "row-pcp-cell-7": {
+          "fill-opacity": "0",
+          "stroke": "#6b6b6b",
+          "stroke-width": "1.5"
+        },
+        "row-pcp-cell-8": {
+          "fill-opacity": "0",
+          "stroke": "#6b6b6b",
+          "stroke-width": "1.5"
+        },
+        "wrong-0": {
+          "opacity": "0"
+        },
+        "wrong-12": {
+          "opacity": "0"
+        },
+        "wrong-13": {
+          "opacity": "0"
+        },
+        "wrong-15": {
+          "opacity": "0"
+        },
+        "wrong-2": {
+          "opacity": "0"
+        },
+        "wrong-3": {
+          "opacity": "0"
+        },
+        "wrong-5": {
+          "opacity": "0"
+        },
+        "wrong-7": {
+          "opacity": "0"
+        },
+        "wrong-8": {
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The PCP encoding spreads the error everywhere.",
+        "zh": "PCP 编码让错误到处传播。"
+      },
+      "set": {
+        "pcp-title": {
+          "opacity": "1"
+        },
+        "row-pcp-cell-0": {
+          "fill-opacity": "1",
+          "stroke": "#dc2626",
+          "stroke-width": "2"
+        },
+        "row-pcp-cell-12": {
+          "fill-opacity": "1",
+          "stroke": "#dc2626",
+          "stroke-width": "2"
+        },
+        "row-pcp-cell-13": {
+          "fill-opacity": "1",
+          "stroke": "#dc2626",
+          "stroke-width": "2"
+        },
+        "row-pcp-cell-15": {
+          "fill-opacity": "1",
+          "stroke": "#dc2626",
+          "stroke-width": "2"
+        },
+        "row-pcp-cell-2": {
+          "fill-opacity": "1",
+          "stroke": "#dc2626",
+          "stroke-width": "2"
+        },
+        "row-pcp-cell-3": {
+          "fill-opacity": "1",
+          "stroke": "#dc2626",
+          "stroke-width": "2"
+        },
+        "row-pcp-cell-5": {
+          "fill-opacity": "1",
+          "stroke": "#dc2626",
+          "stroke-width": "2"
+        },
+        "row-pcp-cell-7": {
+          "fill-opacity": "1",
+          "stroke": "#dc2626",
+          "stroke-width": "2"
+        },
+        "row-pcp-cell-8": {
+          "fill-opacity": "1",
+          "stroke": "#dc2626",
+          "stroke-width": "2"
+        },
+        "wrong-0": {
+          "opacity": "1"
+        },
+        "wrong-12": {
+          "opacity": "1"
+        },
+        "wrong-13": {
+          "opacity": "1"
+        },
+        "wrong-15": {
+          "opacity": "1"
+        },
+        "wrong-2": {
+          "opacity": "1"
+        },
+        "wrong-3": {
+          "opacity": "1"
+        },
+        "wrong-5": {
+          "opacity": "1"
+        },
+        "wrong-7": {
+          "opacity": "1"
+        },
+        "wrong-8": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Three random checks of the plain proof miss it.",
+        "zh": "随机抽查普通证明三处，没碰到。"
+      },
+      "set": {
+        "check-plain-1": {
+          "opacity": "1",
+          "transform": "translate(60 0)"
+        },
+        "check-plain-2": {
+          "opacity": "1",
+          "transform": "translate(30 0)"
+        },
+        "check-plain-3": {
+          "opacity": "1",
+          "transform": "translate(60 0)"
+        },
+        "missed": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The same three checks catch the encoded one.",
+        "zh": "同样三处，编码后就查到了错误。"
+      },
+      "set": {
+        "caught": {
+          "opacity": "1"
+        },
+        "check-pcp-1": {
+          "opacity": "1",
+          "transform": "translate(60 0)"
+        },
+        "check-pcp-2": {
+          "opacity": "1",
+          "transform": "translate(30 0)"
+        },
+        "check-pcp-3": {
+          "opacity": "1",
+          "transform": "translate(60 0)"
+        },
+        "row-pcp-cell-8": {
+          "stroke-width": "4"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Check three other places: the result is the same.",
+        "zh": "换三处再查，结果还是一样。"
+      },
+      "set": {
+        "check-pcp-1": {
+          "opacity": "1",
+          "transform": "translate(0 0)"
+        },
+        "check-pcp-2": {
+          "opacity": "1",
+          "transform": "translate(0 0)"
+        },
+        "check-pcp-3": {
+          "opacity": "1",
+          "transform": "translate(0 0)"
+        },
+        "check-plain-1": {
+          "opacity": "1",
+          "transform": "translate(0 0)"
+        },
+        "check-plain-2": {
+          "opacity": "1",
+          "transform": "translate(0 0)"
+        },
+        "check-plain-3": {
+          "opacity": "1",
+          "transform": "translate(0 0)"
+        },
+        "row-pcp-cell-8": {
+          "stroke-width": "2"
+        }
+      },
+      "jump": [
+        "check-pcp-1",
+        "check-pcp-2",
+        "check-pcp-3",
+        "check-plain-1",
+        "check-plain-2",
+        "check-plain-3"
+      ]
+    }
+  ]
+}

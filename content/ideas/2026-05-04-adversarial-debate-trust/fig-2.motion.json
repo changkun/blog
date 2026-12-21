@@ -1,0 +1,119 @@
+{
+  "control": "play",
+  "duration": 1.1,
+  "hold": 2.4,
+  "frames": [
+    {
+      "label": {
+        "en": "A full debate would argue every branch.",
+        "zh": "全面的辩论要展开每一个分支。"
+      },
+      "set": {
+        "claim-3": {
+          "opacity": "0"
+        },
+        "claim-3-1": {
+          "opacity": "0"
+        },
+        "edge-1": {
+          "opacity": "0",
+          "x2": "280",
+          "y2": "78"
+        },
+        "edge-2": {
+          "opacity": "0",
+          "x2": "440",
+          "y2": "162"
+        },
+        "edge-3": {
+          "opacity": "0",
+          "x2": "400",
+          "y2": "248"
+        },
+        "human-label": {
+          "opacity": "0"
+        },
+        "leaf": {
+          "opacity": "0"
+        },
+        "others-label": {
+          "opacity": "0"
+        },
+        "path-label": {
+          "opacity": "0"
+        },
+        "possible": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Instead, the debaters dispute one sub-claim.",
+        "zh": "辩手只争其中一个子主张。"
+      },
+      "set": {
+        "claim-3": {
+          "opacity": "1"
+        },
+        "edge-1": {
+          "opacity": "1",
+          "x2": "440",
+          "y2": "138"
+        },
+        "path-label": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Under it, they again go down only one branch.",
+        "zh": "再往下，仍然只走一个分支。"
+      },
+      "set": {
+        "claim-3-1": {
+          "opacity": "1"
+        },
+        "edge-2": {
+          "opacity": "1",
+          "x2": "400",
+          "y2": "224"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "In the end one disputed claim is left.",
+        "zh": "最后只剩一个有争议的主张。"
+      },
+      "set": {
+        "edge-3": {
+          "opacity": "1",
+          "x2": "400",
+          "y2": "300"
+        },
+        "leaf": {
+          "opacity": "1"
+        },
+        "possible": {
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The human checks this one, not the whole tree.",
+        "zh": "人类只检查它，不必看整棵树。"
+      },
+      "set": {
+        "human-label": {
+          "opacity": "1"
+        },
+        "others-label": {
+          "opacity": "1"
+        }
+      }
+    }
+  ]
+}
