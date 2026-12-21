@@ -1,0 +1,213 @@
+{
+  "control": "play",
+  "duration": 0.9,
+  "hold": 1.9,
+  "frames": [
+    {
+      "label": {
+        "en": "The AI optimizer proposes a solution.",
+        "zh": "AI 优化器提出一个解决方案。"
+      },
+      "set": {
+        "checks": {
+          "opacity": "0"
+        },
+        "feedback": {
+          "opacity": "0"
+        },
+        "iterate": {
+          "opacity": "0"
+        },
+        "solution": {
+          "cx": "290",
+          "cy": "96",
+          "opacity": "1"
+        },
+        "stop": {
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "A person judges it with three checks.",
+        "zh": "人用三项检查来判断它。"
+      },
+      "set": {
+        "checks": {
+          "opacity": "1"
+        },
+        "feedback": {
+          "opacity": "0"
+        },
+        "iterate": {
+          "opacity": "0"
+        },
+        "solution": {
+          "cx": "290",
+          "cy": "170",
+          "opacity": "1"
+        },
+        "stop": {
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Satisfied, one stops early: risk unchecked.",
+        "zh": "满意的人提前停止，风险没有检查。"
+      },
+      "set": {
+        "checks": {
+          "opacity": "1"
+        },
+        "feedback": {
+          "opacity": "0"
+        },
+        "iterate": {
+          "opacity": "0"
+        },
+        "solution": {
+          "cx": "290",
+          "cy": "170",
+          "opacity": "1"
+        },
+        "stop": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Skeptical, another sends feedback instead.",
+        "zh": "怀疑的人不停下，而是给出反馈。"
+      },
+      "set": {
+        "checks": {
+          "opacity": "1"
+        },
+        "feedback": {
+          "opacity": "1"
+        },
+        "iterate": {
+          "opacity": "0"
+        },
+        "solution": {
+          "cx": "150",
+          "cy": "170",
+          "opacity": "1"
+        },
+        "stop": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "solution"
+      ]
+    },
+    {
+      "label": {
+        "en": "The feedback goes back to the optimizer.",
+        "zh": "反馈回到优化器。"
+      },
+      "set": {
+        "checks": {
+          "opacity": "1"
+        },
+        "feedback": {
+          "opacity": "1"
+        },
+        "iterate": {
+          "opacity": "0"
+        },
+        "solution": {
+          "cx": "150",
+          "cy": "98",
+          "opacity": "1"
+        },
+        "stop": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "It proposes a new solution.",
+        "zh": "优化器提出新的方案。"
+      },
+      "set": {
+        "checks": {
+          "opacity": "1"
+        },
+        "feedback": {
+          "opacity": "1"
+        },
+        "iterate": {
+          "opacity": "0"
+        },
+        "solution": {
+          "cx": "290",
+          "cy": "96",
+          "opacity": "1"
+        },
+        "stop": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "solution"
+      ]
+    },
+    {
+      "label": {
+        "en": "The same checks apply again, round after round.",
+        "zh": "每一轮都再经过同样的检查。"
+      },
+      "set": {
+        "checks": {
+          "opacity": "1"
+        },
+        "feedback": {
+          "opacity": "1"
+        },
+        "iterate": {
+          "opacity": "0"
+        },
+        "solution": {
+          "cx": "290",
+          "cy": "170",
+          "opacity": "1"
+        },
+        "stop": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Those who keep iterating keep the risk in check.",
+        "zh": "持续迭代的人，风险得到控制。"
+      },
+      "set": {
+        "checks": {
+          "opacity": "1"
+        },
+        "feedback": {
+          "opacity": "1"
+        },
+        "iterate": {
+          "opacity": "1"
+        },
+        "solution": {
+          "cx": "290",
+          "cy": "170",
+          "opacity": "0"
+        },
+        "stop": {
+          "opacity": "1"
+        }
+      }
+    }
+  ]
+}
