@@ -1,0 +1,149 @@
+{
+  "control": "play",
+  "duration": 1,
+  "hold": 2.4,
+  "frames": [
+    {
+      "label": {
+        "en": "Each node gives its proposal a random priority.",
+        "zh": "每个节点给提案定一个随机优先级。"
+      },
+      "set": {
+        "after-a": {
+          "opacity": "0"
+        },
+        "after-b": {
+          "opacity": "0"
+        },
+        "after-c": {
+          "opacity": "0"
+        },
+        "arrow-a": {
+          "opacity": "0"
+        },
+        "arrow-b": {
+          "opacity": "0"
+        },
+        "arrow-c": {
+          "opacity": "0"
+        },
+        "rule": {
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Every node broadcasts its proposal to the others.",
+        "zh": "每个节点把自己的提案广播出去。"
+      },
+      "set": {
+        "sent-a": {
+          "opacity": "1",
+          "transform": "translate(0 12)"
+        },
+        "sent-b": {
+          "opacity": "1",
+          "transform": "translate(0 12)"
+        },
+        "sent-c": {
+          "opacity": "1",
+          "transform": "translate(0 12)"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Two rounds later, each node has seen them all.",
+        "zh": "两轮之后，每个节点都见过全部提案。"
+      },
+      "set": {
+        "arrow-a": {
+          "opacity": "1"
+        },
+        "arrow-b": {
+          "opacity": "1"
+        },
+        "arrow-c": {
+          "opacity": "1"
+        },
+        "best-a": {
+          "opacity": "1"
+        },
+        "best-b": {
+          "opacity": "1"
+        },
+        "best-c": {
+          "opacity": "1"
+        },
+        "others-a": {
+          "opacity": "1"
+        },
+        "others-b": {
+          "opacity": "1"
+        },
+        "others-c": {
+          "opacity": "1"
+        },
+        "sent-a": {
+          "opacity": "0"
+        },
+        "sent-b": {
+          "opacity": "0"
+        },
+        "sent-c": {
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Each keeps only the one with the highest priority.",
+        "zh": "各自只留下优先级最高的那个。"
+      },
+      "set": {
+        "others-a": {
+          "opacity": "0"
+        },
+        "others-b": {
+          "opacity": "0"
+        },
+        "others-c": {
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "All three now hold proposal B, even A and C.",
+        "zh": "三个节点都持有提案 B，包括 A 和 C。"
+      },
+      "set": {
+        "after-a": {
+          "opacity": "1"
+        },
+        "after-b": {
+          "opacity": "1"
+        },
+        "after-c": {
+          "opacity": "1"
+        },
+        "best-a": {
+          "opacity": "0",
+          "transform": "translate(0 14)"
+        },
+        "best-b": {
+          "opacity": "0",
+          "transform": "translate(0 14)"
+        },
+        "best-c": {
+          "opacity": "0",
+          "transform": "translate(0 14)"
+        },
+        "rule": {
+          "opacity": "1"
+        }
+      }
+    }
+  ]
+}

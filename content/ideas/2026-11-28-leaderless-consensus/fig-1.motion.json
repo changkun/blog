@@ -1,0 +1,182 @@
+{
+  "control": "play",
+  "duration": 1.1,
+  "hold": 2.3,
+  "frames": [
+    {
+      "label": {
+        "en": "On both sides the leader commits.",
+        "zh": "两边都由 leader 提交。"
+      },
+      "set": {
+        "left-2": {
+          "opacity": "0"
+        },
+        "left-3": {
+          "opacity": "0"
+        },
+        "left-4": {
+          "opacity": "0"
+        },
+        "left-5": {
+          "opacity": "0"
+        },
+        "now": {
+          "cy": "92",
+          "opacity": "1"
+        },
+        "quepaxa-commit": {
+          "stroke-width": "4"
+        },
+        "raft-commit": {
+          "stroke-width": "4"
+        },
+        "right-2": {
+          "opacity": "0"
+        },
+        "right-3": {
+          "opacity": "0"
+        },
+        "right-4": {
+          "opacity": "0"
+        },
+        "right-5": {
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Then the leader fails.",
+        "zh": "接着 leader 出问题了。"
+      },
+      "set": {
+        "left-2": {
+          "opacity": "1"
+        },
+        "now": {
+          "cy": "164"
+        },
+        "quepaxa-commit": {
+          "stroke-width": "2"
+        },
+        "quepaxa-fail": {
+          "stroke-width": "4"
+        },
+        "raft-commit": {
+          "stroke-width": "2"
+        },
+        "raft-fail": {
+          "stroke-width": "4"
+        },
+        "raft-timeout": {
+          "height": "92"
+        },
+        "right-2": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The left waits for a timeout, the right only briefly.",
+        "zh": "左边开始等超时，右边只稍等片刻。"
+      },
+      "set": {
+        "left-3": {
+          "opacity": "1"
+        },
+        "now": {
+          "cy": "236"
+        },
+        "quepaxa-fail": {
+          "stroke-width": "2"
+        },
+        "quepaxa-hedge": {
+          "stroke-width": "4"
+        },
+        "raft-fail": {
+          "stroke-width": "2"
+        },
+        "raft-timeout": {
+          "stroke-width": "4"
+        },
+        "right-3": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The left still waits; on the right, others propose.",
+        "zh": "左边还在等，右边别人已在提案。"
+      },
+      "set": {
+        "now": {
+          "cy": "320"
+        },
+        "quepaxa-hedge": {
+          "stroke-width": "2"
+        },
+        "quepaxa-parallel": {
+          "stroke-width": "4"
+        },
+        "raft-timeout": {
+          "height": "120"
+        },
+        "right-4": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The right commits again; the left is still electing.",
+        "zh": "右边继续提交，左边还在选 leader。"
+      },
+      "set": {
+        "left-4": {
+          "opacity": "1"
+        },
+        "now": {
+          "cy": "392"
+        },
+        "quepaxa-continue": {
+          "stroke-width": "4"
+        },
+        "quepaxa-parallel": {
+          "stroke-width": "2"
+        },
+        "raft-election": {
+          "stroke-width": "4"
+        },
+        "raft-timeout": {
+          "stroke-width": "2"
+        },
+        "right-5": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Only now does the left commit again.",
+        "zh": "左边到这时才恢复提交。"
+      },
+      "set": {
+        "left-5": {
+          "opacity": "1"
+        },
+        "now": {
+          "cy": "452"
+        },
+        "raft-election": {
+          "stroke-width": "2"
+        },
+        "raft-resume": {
+          "stroke-width": "4"
+        }
+      }
+    }
+  ]
+}
