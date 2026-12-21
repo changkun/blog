@@ -1,0 +1,186 @@
+{
+  "control": "play",
+  "duration": 1.2,
+  "hold": 1.9,
+  "frames": [
+    {
+      "label": {
+        "en": "Training starts; accuracy is near zero.",
+        "zh": "训练刚开始，准确率接近 0。"
+      },
+      "set": {
+        "now": {
+          "width": "16"
+        },
+        "signal": {
+          "opacity": "0"
+        },
+        "signal-way": {
+          "opacity": "0"
+        },
+        "test": {
+          "opacity": "0",
+          "transform": "translate(-324 154)"
+        },
+        "train": {
+          "opacity": "0",
+          "transform": "translate(-110 0)"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The model memorizes: train climbs fast.",
+        "zh": "训练准确率迅速上升：模型在记忆。"
+      },
+      "set": {
+        "now": {
+          "width": "92"
+        },
+        "signal": {
+          "opacity": "0"
+        },
+        "signal-way": {
+          "opacity": "0"
+        },
+        "test": {
+          "opacity": "0",
+          "transform": "translate(-324 154)"
+        },
+        "train": {
+          "opacity": "1",
+          "transform": "translate(-110 0)"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "On unseen data it still fails: test stays low.",
+        "zh": "没见过的数据仍答不对，测试准确率很低。"
+      },
+      "set": {
+        "now": {
+          "width": "168"
+        },
+        "signal": {
+          "opacity": "0"
+        },
+        "signal-way": {
+          "opacity": "0"
+        },
+        "test": {
+          "opacity": "1",
+          "transform": "translate(-324 154)"
+        },
+        "train": {
+          "opacity": "1",
+          "transform": "translate(-110 0)"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The gradient carries label signal to features.",
+        "zh": "梯度携带标签信号，特征开始形成。"
+      },
+      "set": {
+        "now": {
+          "width": "247"
+        },
+        "signal": {
+          "opacity": "1"
+        },
+        "signal-way": {
+          "opacity": "1"
+        },
+        "test": {
+          "opacity": "1",
+          "transform": "translate(-324 154)"
+        },
+        "train": {
+          "opacity": "1",
+          "transform": "translate(-110 0)"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "As features form one by one, test climbs.",
+        "zh": "特征逐个形成，测试准确率开始上升。"
+      },
+      "set": {
+        "now": {
+          "width": "326"
+        },
+        "signal": {
+          "opacity": "1"
+        },
+        "signal-way": {
+          "opacity": "1"
+        },
+        "test": {
+          "opacity": "1",
+          "transform": "translate(-324 154)"
+        },
+        "train": {
+          "opacity": "1",
+          "transform": "translate(-110 0)"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Now the features are refined together.",
+        "zh": "接着，这些特征一起精修。"
+      },
+      "set": {
+        "now": {
+          "width": "405"
+        },
+        "signal": {
+          "opacity": "1"
+        },
+        "signal-way": {
+          "opacity": "1"
+        },
+        "test": {
+          "opacity": "1",
+          "transform": "translate(-324 154)"
+        },
+        "train": {
+          "opacity": "1",
+          "transform": "translate(-110 0)"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Test accuracy ends high, long after training did.",
+        "zh": "测试准确率也升高了，但晚了很久。"
+      },
+      "set": {
+        "now": {
+          "width": "500"
+        },
+        "signal": {
+          "opacity": "1"
+        },
+        "signal-way": {
+          "opacity": "1"
+        },
+        "test": {
+          "opacity": "1",
+          "transform": "translate(0 0)"
+        },
+        "train": {
+          "opacity": "1",
+          "transform": "translate(0 0)"
+        }
+      },
+      "jump": [
+        "test",
+        "train"
+      ]
+    }
+  ]
+}
