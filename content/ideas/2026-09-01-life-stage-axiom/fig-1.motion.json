@@ -1,0 +1,169 @@
+{
+  "control": "play",
+  "duration": 1.1,
+  "hold": 2.2,
+  "frames": [
+    {
+      "label": {
+        "en": "The same work sets out in both cases.",
+        "zh": "同样的工作，在两种情形下出发。"
+      },
+      "set": {
+        "k": {
+          "cx": "145",
+          "cy": "291"
+        },
+        "k-on": {
+          "opacity": "1"
+        },
+        "up": {
+          "cx": "145",
+          "cy": "102"
+        },
+        "up-on": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "k-on",
+        "up-on"
+      ]
+    },
+    {
+      "label": {
+        "en": "Above it goes to one person; below, three ways.",
+        "zh": "上面只交给一个人，下面分三路。"
+      },
+      "set": {
+        "k": {
+          "cx": "176",
+          "cy": "291"
+        },
+        "m": {
+          "cx": "176",
+          "cy": "237"
+        },
+        "m-on": {
+          "opacity": "1"
+        },
+        "r": {
+          "cx": "176",
+          "cy": "345"
+        },
+        "r-on": {
+          "opacity": "1"
+        },
+        "up": {
+          "cx": "187",
+          "cy": "102"
+        }
+      },
+      "jump": [
+        "m-on",
+        "r-on"
+      ]
+    },
+    {
+      "label": {
+        "en": "Below, each way brings feedback on its own.",
+        "zh": "下面每一路都各自带来反馈。"
+      },
+      "set": {
+        "k": {
+          "cx": "144.8",
+          "cy": "291"
+        },
+        "k-on": {
+          "opacity": "0"
+        },
+        "k2": {
+          "cx": "424",
+          "cy": "291"
+        },
+        "k2-on": {
+          "opacity": "1"
+        },
+        "m": {
+          "cx": "144.8",
+          "cy": "282.9"
+        },
+        "m-on": {
+          "opacity": "0"
+        },
+        "m2": {
+          "cx": "424",
+          "cy": "273"
+        },
+        "m2-on": {
+          "opacity": "1"
+        },
+        "r": {
+          "cx": "144.8",
+          "cy": "299.1"
+        },
+        "r-on": {
+          "opacity": "0"
+        },
+        "r2": {
+          "cx": "424",
+          "cy": "309"
+        },
+        "r2-on": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "k",
+        "k-on",
+        "k2-on",
+        "m",
+        "m-on",
+        "m2-on",
+        "r",
+        "r-on",
+        "r2-on"
+      ]
+    },
+    {
+      "label": {
+        "en": "Above, the work still waits for a signature.",
+        "zh": "上面的工作还在等上级签字。"
+      },
+      "set": {
+        "gatekeeper": {
+          "stroke-width": "5"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Feedback comes once that person has signed.",
+        "zh": "那个人签了字，才会有反馈。"
+      },
+      "set": {
+        "gatekeeper": {
+          "stroke-width": "2"
+        },
+        "up": {
+          "cx": "145",
+          "cy": "102"
+        },
+        "up-on": {
+          "opacity": "0"
+        },
+        "up2": {
+          "cx": "424",
+          "cy": "102"
+        },
+        "up2-on": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "up",
+        "up-on",
+        "up2-on"
+      ]
+    }
+  ]
+}
