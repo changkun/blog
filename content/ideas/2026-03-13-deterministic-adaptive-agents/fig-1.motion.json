@@ -1,0 +1,295 @@
+{
+  "control": "play",
+  "duration": 0.9,
+  "hold": 1.7,
+  "frames": [
+    {
+      "label": {
+        "en": "Both designs begin.",
+        "zh": "两种设计同时开始。"
+      },
+      "set": {
+        "at-implement": {
+          "opacity": "0"
+        },
+        "at-submit": {
+          "opacity": "0"
+        },
+        "at-test": {
+          "opacity": "0"
+        },
+        "goal-a": {
+          "stroke-width": "4"
+        },
+        "step-idea": {
+          "fill-opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Left, the next fixed step; right, an agent starts.",
+        "zh": "左边走下一步，右边交给一个 agent。"
+      },
+      "set": {
+        "agent-2": {
+          "stroke-width": "4"
+        },
+        "at-implement": {
+          "opacity": "1"
+        },
+        "at-submit": {
+          "opacity": "0"
+        },
+        "at-test": {
+          "opacity": "0"
+        },
+        "goal-a": {
+          "stroke-width": "2"
+        },
+        "step-idea": {
+          "fill-opacity": "0"
+        },
+        "way-1": {
+          "stroke-dashoffset": "-47.4"
+        },
+        "way-1-show": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "way-1-show"
+      ]
+    },
+    {
+      "label": {
+        "en": "That agent picks whom to talk to.",
+        "zh": "这个 agent 自己选跟谁聊。"
+      },
+      "set": {
+        "agent-2": {
+          "stroke-width": "2"
+        },
+        "agent-4": {
+          "stroke-width": "4"
+        },
+        "at-implement": {
+          "opacity": "0"
+        },
+        "at-submit": {
+          "opacity": "0"
+        },
+        "at-test": {
+          "opacity": "1"
+        },
+        "step-idea": {
+          "fill-opacity": "0"
+        },
+        "way-1": {
+          "stroke-dashoffset": "-148.5"
+        },
+        "way-1-show": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "way-1-show"
+      ]
+    },
+    {
+      "label": {
+        "en": "Both reach the end.",
+        "zh": "两边都到了终点。"
+      },
+      "set": {
+        "agent-4": {
+          "stroke-width": "2"
+        },
+        "at-implement": {
+          "opacity": "0"
+        },
+        "at-submit": {
+          "opacity": "1"
+        },
+        "at-test": {
+          "opacity": "0"
+        },
+        "goal-b": {
+          "stroke-width": "4"
+        },
+        "step-idea": {
+          "fill-opacity": "0"
+        },
+        "way-1": {
+          "stroke-dashoffset": "-172.2"
+        },
+        "way-1-show": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "way-1-show"
+      ]
+    },
+    {
+      "label": {
+        "en": "Now run both a second time.",
+        "zh": "再来一次。"
+      },
+      "set": {
+        "at-implement": {
+          "opacity": "0"
+        },
+        "at-submit": {
+          "opacity": "0"
+        },
+        "at-test": {
+          "opacity": "0"
+        },
+        "goal-a": {
+          "stroke-width": "4"
+        },
+        "goal-b": {
+          "stroke-width": "2"
+        },
+        "step-idea": {
+          "fill-opacity": "1"
+        },
+        "way-1-show": {
+          "opacity": "0"
+        }
+      },
+      "jump": [
+        "way-1-show"
+      ]
+    },
+    {
+      "label": {
+        "en": "The left takes exactly the same steps.",
+        "zh": "左边的步骤和上次完全一样。"
+      },
+      "set": {
+        "agent-2": {
+          "stroke-width": "4"
+        },
+        "at-implement": {
+          "opacity": "1"
+        },
+        "at-submit": {
+          "opacity": "0"
+        },
+        "at-test": {
+          "opacity": "0"
+        },
+        "goal-a": {
+          "stroke-width": "2"
+        },
+        "step-idea": {
+          "fill-opacity": "0"
+        },
+        "way-2": {
+          "stroke-dashoffset": "-47.4"
+        },
+        "way-2-show": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "way-2-show"
+      ]
+    },
+    {
+      "label": {
+        "en": "On the right, the agent talks to a different one.",
+        "zh": "右边的 agent 这次换了一个来聊。"
+      },
+      "set": {
+        "agent-2": {
+          "stroke-width": "2"
+        },
+        "agent-3": {
+          "stroke-width": "4"
+        },
+        "at-implement": {
+          "opacity": "0"
+        },
+        "at-submit": {
+          "opacity": "0"
+        },
+        "at-test": {
+          "opacity": "1"
+        },
+        "step-idea": {
+          "fill-opacity": "0"
+        },
+        "way-2": {
+          "stroke-dashoffset": "-135.3"
+        },
+        "way-2-show": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "way-2-show"
+      ]
+    },
+    {
+      "label": {
+        "en": "The left ends as before; the right still talks.",
+        "zh": "左边照常结束，右边还在聊。"
+      },
+      "set": {
+        "agent-3": {
+          "stroke-width": "2"
+        },
+        "agent-5": {
+          "stroke-width": "4"
+        },
+        "at-implement": {
+          "opacity": "0"
+        },
+        "at-submit": {
+          "opacity": "1"
+        },
+        "at-test": {
+          "opacity": "0"
+        },
+        "step-idea": {
+          "fill-opacity": "0"
+        },
+        "way-2": {
+          "stroke-dashoffset": "-209.8"
+        },
+        "way-2-show": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "way-2-show"
+      ]
+    },
+    {
+      "label": {
+        "en": "The right reaches the same goal by another path.",
+        "zh": "右边换了条路，到达同一个目标。"
+      },
+      "set": {
+        "agent-5": {
+          "stroke-width": "2"
+        },
+        "goal-b": {
+          "stroke-width": "4"
+        },
+        "way-2": {
+          "stroke-dashoffset": "-233.5"
+        },
+        "way-2-show": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "way-2-show"
+      ]
+    }
+  ]
+}
