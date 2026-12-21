@@ -9,31 +9,7 @@
         "zh": "全面的辩论要展开每一个分支。"
       },
       "set": {
-        "claim-3": {
-          "opacity": "0"
-        },
-        "claim-3-1": {
-          "opacity": "0"
-        },
-        "edge-1": {
-          "opacity": "0",
-          "x2": "280",
-          "y2": "78"
-        },
-        "edge-2": {
-          "opacity": "0",
-          "x2": "440",
-          "y2": "162"
-        },
-        "edge-3": {
-          "opacity": "0",
-          "x2": "400",
-          "y2": "248"
-        },
         "human-label": {
-          "opacity": "0"
-        },
-        "leaf": {
           "opacity": "0"
         },
         "others-label": {
@@ -44,6 +20,9 @@
         },
         "possible": {
           "opacity": "1"
+        },
+        "reach": {
+          "height": "77"
         }
       }
     },
@@ -53,16 +32,11 @@
         "zh": "辩手只争其中一个子主张。"
       },
       "set": {
-        "claim-3": {
-          "opacity": "1"
-        },
-        "edge-1": {
-          "opacity": "1",
-          "x2": "440",
-          "y2": "138"
-        },
         "path-label": {
           "opacity": "1"
+        },
+        "reach": {
+          "height": "163"
         }
       }
     },
@@ -72,13 +46,8 @@
         "zh": "再往下，仍然只走一个分支。"
       },
       "set": {
-        "claim-3-1": {
-          "opacity": "1"
-        },
-        "edge-2": {
-          "opacity": "1",
-          "x2": "400",
-          "y2": "224"
+        "reach": {
+          "height": "249"
         }
       }
     },
@@ -88,16 +57,11 @@
         "zh": "最后只剩一个有争议的主张。"
       },
       "set": {
-        "edge-3": {
-          "opacity": "1",
-          "x2": "400",
-          "y2": "300"
-        },
-        "leaf": {
-          "opacity": "1"
-        },
         "possible": {
           "opacity": "0"
+        },
+        "reach": {
+          "height": "350"
         }
       }
     },
