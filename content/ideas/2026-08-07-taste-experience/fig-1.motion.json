@@ -1,0 +1,189 @@
+{
+  "control": "play",
+  "duration": 1.1,
+  "hold": 1.8,
+  "frames": [
+    {
+      "label": {
+        "en": "Write a list of what might matter this year.",
+        "zh": "列出这一年可能重要的事。"
+      },
+      "set": {
+        "item-1": {
+          "opacity": "1"
+        },
+        "item-2": {
+          "opacity": "1"
+        },
+        "item-3": {
+          "opacity": "1"
+        },
+        "item-4": {
+          "opacity": "1"
+        },
+        "write-list": {
+          "stroke-width": "4"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Pick one of them and work on it.",
+        "zh": "选其中一个去做。"
+      },
+      "set": {
+        "item-1": {
+          "cx": "498",
+          "cy": "142"
+        },
+        "work-on-one": {
+          "stroke-width": "4"
+        },
+        "write-list": {
+          "stroke-width": "2"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "After 12 months, look at every item again.",
+        "zh": "12 个月后，每一项都重新看。"
+      },
+      "set": {
+        "item-1": {
+          "cx": "526",
+          "cy": "209"
+        },
+        "item-2": {
+          "cx": "540",
+          "cy": "209"
+        },
+        "item-3": {
+          "cx": "526",
+          "cy": "223"
+        },
+        "item-4": {
+          "cx": "540",
+          "cy": "223"
+        },
+        "revisit": {
+          "stroke-width": "4"
+        },
+        "work-on-one": {
+          "stroke-width": "2"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Some proved important.",
+        "zh": "有的确实很重要。"
+      },
+      "set": {
+        "item-1": {
+          "cx": "526",
+          "cy": "292"
+        },
+        "revisit": {
+          "stroke-width": "2"
+        },
+        "score-important": {
+          "stroke-width": "4"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Some have been built by other people.",
+        "zh": "有的已经被别人做出来了。"
+      },
+      "set": {
+        "item-2": {
+          "cx": "540",
+          "cy": "340"
+        },
+        "item-3": {
+          "cx": "526",
+          "cy": "340"
+        },
+        "score-important": {
+          "stroke-width": "1.5"
+        },
+        "score-others": {
+          "stroke-width": "4"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "What nobody has done yet says the most.",
+        "zh": "还没人做的，是最有价值的信号。"
+      },
+      "set": {
+        "item-4": {
+          "cx": "533",
+          "cy": "388"
+        },
+        "score-not-done": {
+          "stroke-width": "4"
+        },
+        "score-others": {
+          "stroke-width": "1.5"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "All the answers are samples for your taste.",
+        "zh": "这些答案都成为品味的样本。"
+      },
+      "set": {
+        "item-1": {
+          "cx": "526",
+          "cy": "467"
+        },
+        "item-2": {
+          "cx": "540",
+          "cy": "467"
+        },
+        "item-3": {
+          "cx": "526",
+          "cy": "481"
+        },
+        "item-4": {
+          "cx": "540",
+          "cy": "481"
+        },
+        "more-samples": {
+          "stroke-width": "4"
+        },
+        "score-not-done": {
+          "stroke-width": "2"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The next list starts from more samples.",
+        "zh": "下一份清单，从更多样本开始。"
+      },
+      "set": {
+        "more-samples": {
+          "stroke-width": "2"
+        },
+        "next-year": {
+          "stroke-dashoffset": "-482"
+        },
+        "next-year-show": {
+          "opacity": "1"
+        },
+        "write-list": {
+          "stroke-width": "4"
+        }
+      },
+      "jump": [
+        "next-year-show"
+      ]
+    }
+  ]
+}
