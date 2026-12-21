@@ -11,11 +11,11 @@
       "set": {
         "gap": {
           "opacity": "0",
-          "x2": "214"
+          "x2": "186"
         },
         "gap-back": {
           "opacity": "0",
-          "x1": "214"
+          "x1": "186"
         },
         "gap-label": {
           "opacity": "0"
@@ -35,9 +35,12 @@
           "opacity": "1"
         },
         "reveal": {
-          "width": "175.7"
+          "width": "181.7"
         }
-      }
+      },
+      "jump": [
+        "human-there"
+      ]
     },
     {
       "label": {
@@ -79,9 +82,12 @@
           "opacity": "1"
         },
         "reveal": {
-          "width": "449.8"
+          "width": "455.8"
         }
-      }
+      },
+      "jump": [
+        "model-there"
+      ]
     },
     {
       "label": {
