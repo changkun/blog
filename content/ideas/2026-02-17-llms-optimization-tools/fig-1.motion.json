@@ -1,0 +1,220 @@
+{
+  "control": "play",
+  "duration": 0.9,
+  "hold": 1.5,
+  "frames": [
+    {
+      "label": {
+        "en": "The LLM optimizer has a solution to propose.",
+        "zh": "优化器准备提出第一个解。"
+      },
+      "set": {
+        "p": {
+          "cx": "262",
+          "cy": "85"
+        },
+        "p-on": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "p-on"
+      ]
+    },
+    {
+      "label": {
+        "en": "It proposes the solution, not yet scored.",
+        "zh": "它提出这个解，此时还没有得分。"
+      },
+      "set": {
+        "p": {
+          "cx": "328",
+          "cy": "85"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The solution goes to be evaluated on the task.",
+        "zh": "这个解被拿到任务上评估。"
+      },
+      "set": {
+        "p": {
+          "cx": "262",
+          "cy": "85"
+        },
+        "p-on": {
+          "opacity": "0"
+        },
+        "s": {
+          "cx": "425",
+          "cy": "227"
+        },
+        "s-on": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "p",
+        "p-on",
+        "s-on"
+      ]
+    },
+    {
+      "label": {
+        "en": "It gets a score and is added to the history.",
+        "zh": "它得到分数，写入历史。"
+      },
+      "set": {
+        "m1": {
+          "cx": "232",
+          "cy": "265"
+        },
+        "m1-on": {
+          "opacity": "1"
+        },
+        "s": {
+          "cx": "425",
+          "cy": "152"
+        },
+        "s-on": {
+          "opacity": "0"
+        }
+      },
+      "jump": [
+        "m1-on",
+        "s",
+        "s-on"
+      ]
+    },
+    {
+      "label": {
+        "en": "The LLM reads the history, then proposes again.",
+        "zh": "LLM 先读历史，再提下一个解。"
+      },
+      "set": {
+        "c1": {
+          "cx": "135",
+          "cy": "124"
+        },
+        "c1-on": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "c1-on"
+      ]
+    },
+    {
+      "label": {
+        "en": "Second lap: it proposes another solution.",
+        "zh": "第二圈：它提出另一个解。"
+      },
+      "set": {
+        "c1": {
+          "cx": "135",
+          "cy": "198"
+        },
+        "c1-on": {
+          "opacity": "0"
+        },
+        "p": {
+          "cx": "328",
+          "cy": "85"
+        },
+        "p-on": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "c1",
+        "c1-on",
+        "p-on"
+      ]
+    },
+    {
+      "label": {
+        "en": "This one is evaluated in the same way.",
+        "zh": "这个解同样接受评估。"
+      },
+      "set": {
+        "p": {
+          "cx": "262",
+          "cy": "85"
+        },
+        "p-on": {
+          "opacity": "0"
+        },
+        "s": {
+          "cx": "425",
+          "cy": "227"
+        },
+        "s-on": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "p",
+        "p-on",
+        "s-on"
+      ]
+    },
+    {
+      "label": {
+        "en": "The history now holds two scored solutions.",
+        "zh": "历史里现在有两个带得分的解。"
+      },
+      "set": {
+        "m1": {
+          "cx": "232",
+          "cy": "243"
+        },
+        "m2": {
+          "cx": "232",
+          "cy": "265"
+        },
+        "m2-on": {
+          "opacity": "1"
+        },
+        "s": {
+          "cx": "425",
+          "cy": "152"
+        },
+        "s-on": {
+          "opacity": "0"
+        }
+      },
+      "jump": [
+        "m2-on",
+        "s",
+        "s-on"
+      ]
+    },
+    {
+      "label": {
+        "en": "The LLM reads both, and each lap adds one more.",
+        "zh": "LLM 两个都读；每圈再多一个。"
+      },
+      "set": {
+        "c1": {
+          "cx": "126",
+          "cy": "124"
+        },
+        "c1-on": {
+          "opacity": "1"
+        },
+        "c2": {
+          "cx": "144",
+          "cy": "124"
+        },
+        "c2-on": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "c1-on",
+        "c2-on"
+      ]
+    }
+  ]
+}
