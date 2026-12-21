@@ -1,0 +1,126 @@
+{
+  "control": "slider",
+  "slider": {
+    "label": {
+      "en": "Supply growth",
+      "zh": "供应增速"
+    },
+    "min": 0.5,
+    "max": 1.5,
+    "step": 0.05,
+    "unit": "×"
+  },
+  "frames": [
+    {
+      "at": 0.5,
+      "label": {
+        "en": "Supply grows at half the drawn rate.",
+        "zh": "供应按图中一半的速度增长。"
+      },
+      "set": {
+        "cross": {
+          "cx": "315.9",
+          "cy": "241.7"
+        },
+        "cross-label": {
+          "transform": "translate(17 11)"
+        },
+        "demand-label": {
+          "transform": "translate(0 0)"
+        },
+        "leader": {
+          "x1": "325",
+          "x2": "311.9",
+          "y1": "208",
+          "y2": "236.7"
+        },
+        "supply": {
+          "y2": "225"
+        },
+        "supply-label": {
+          "y": "267"
+        },
+        "zone": {
+          "points": "315.9,241.7 328.8,205.5 340.3,163.4 350.6,115 360,60 530,60 530,225"
+        },
+        "zone-label": {
+          "y": "152.8"
+        }
+      }
+    },
+    {
+      "at": 1,
+      "label": {
+        "en": "At the drawn rate the curves cross here.",
+        "zh": "按图中的速度，两条曲线在这里相交。"
+      },
+      "set": {
+        "cross": {
+          "cx": "323.3",
+          "cy": "222.2"
+        },
+        "cross-label": {
+          "transform": "translate(17 -0.3)"
+        },
+        "demand-label": {
+          "transform": "translate(0 -2)"
+        },
+        "leader": {
+          "x1": "325",
+          "x2": "319.3",
+          "y1": "196.7",
+          "y2": "217.2"
+        },
+        "supply": {
+          "y2": "190"
+        },
+        "supply-label": {
+          "y": "232"
+        },
+        "zone": {
+          "points": "323.3,222.2 333.8,188.6 343.3,150.5 352,107.8 360,60 530,60 530,190"
+        },
+        "zone-label": {
+          "y": "138.6"
+        }
+      }
+    },
+    {
+      "at": 1.5,
+      "label": {
+        "en": "Faster supply moves the crossing only a little later.",
+        "zh": "供应增长更快，交点也只稍稍推后。"
+      },
+      "set": {
+        "cross": {
+          "cx": "330",
+          "cy": "201.7"
+        },
+        "cross-label": {
+          "transform": "translate(17 -20.8)"
+        },
+        "demand-label": {
+          "transform": "translate(0 -14)"
+        },
+        "leader": {
+          "x1": "325",
+          "x2": "326",
+          "y1": "176.2",
+          "y2": "196.7"
+        },
+        "supply": {
+          "y2": "155"
+        },
+        "supply-label": {
+          "y": "207.5"
+        },
+        "zone": {
+          "points": "330,201.7 338.4,171.3 346.1,137.7 353.3,100.6 360,60 530,60 530,155"
+        },
+        "zone-label": {
+          "y": "124.4"
+        }
+      }
+    }
+  ]
+}
