@@ -1,0 +1,83 @@
+{
+  "control": "play",
+  "duration": 1.4,
+  "hold": 2.3,
+  "frames": [
+    {
+      "label": {
+        "en": "Today your ability is far below what is needed.",
+        "zh": "现在的能力，离问题所需还很远。"
+      },
+      "set": {
+        "critic": {
+          "width": "96"
+        },
+        "critic-label": {
+          "opacity": "0"
+        },
+        "you": {
+          "width": "96"
+        },
+        "your-label": {
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The critic assumes it will stay where it is.",
+        "zh": "质疑者假定它会一直停在这里。"
+      },
+      "set": {
+        "critic": {
+          "width": "514"
+        },
+        "critic-label": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "But it grows as you work on the problem.",
+        "zh": "但能力会随着问题一起成长。"
+      },
+      "set": {
+        "you": {
+          "width": "310"
+        },
+        "your-label": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "In time it reaches what the problem needs.",
+        "zh": "过一段时间，它够上了问题所需。"
+      },
+      "set": {
+        "meet": {
+          "opacity": "1"
+        },
+        "you": {
+          "width": "467"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The critic’s line never gets there.",
+        "zh": "质疑者的那条线永远够不到。"
+      },
+      "set": {
+        "meet": {
+          "opacity": "0"
+        },
+        "you": {
+          "width": "504"
+        }
+      }
+    }
+  ]
+}
