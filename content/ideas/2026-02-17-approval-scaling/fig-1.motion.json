@@ -1,0 +1,217 @@
+{
+  "control": "play",
+  "duration": 0.9,
+  "hold": 1.6,
+  "frames": [
+    {
+      "label": {
+        "en": "The agent is about to act.",
+        "zh": "agent 准备执行操作。"
+      },
+      "set": {
+        "agent-action": {
+          "stroke-width": "4"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "It reads something, which changes nothing.",
+        "zh": "它读取数据，什么也不会改变。"
+      },
+      "set": {
+        "action-1": {
+          "cx": "187",
+          "cy": "98.9"
+        },
+        "agent-action": {
+          "stroke-width": "2"
+        },
+        "pass-up": {
+          "cx": "368",
+          "opacity": "1"
+        },
+        "shown-1": {
+          "opacity": "1"
+        },
+        "tier-reversible": {
+          "stroke-width": "4"
+        }
+      },
+      "jump": [
+        "pass-up",
+        "shown-1"
+      ]
+    },
+    {
+      "label": {
+        "en": "The read is approved without a person.",
+        "zh": "读取自动批准，不需要人。"
+      },
+      "set": {
+        "auto-approve": {
+          "stroke-width": "4"
+        },
+        "done-1": {
+          "opacity": "1"
+        },
+        "pass-up": {
+          "cx": "391"
+        },
+        "tier-reversible": {
+          "stroke-width": "2"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "An idempotent write is safe to repeat.",
+        "zh": "幂等写入重复执行也没有影响。"
+      },
+      "set": {
+        "action-2": {
+          "cx": "187",
+          "cy": "98.9"
+        },
+        "auto-approve": {
+          "stroke-width": "2"
+        },
+        "pass-up": {
+          "cx": "368",
+          "opacity": "1"
+        },
+        "shown-2": {
+          "opacity": "1"
+        },
+        "tier-reversible": {
+          "stroke-width": "4"
+        }
+      },
+      "jump": [
+        "pass-up",
+        "shown-2"
+      ]
+    },
+    {
+      "label": {
+        "en": "It is approved automatically too.",
+        "zh": "它同样自动批准。"
+      },
+      "set": {
+        "auto-approve": {
+          "stroke-width": "4"
+        },
+        "done-2": {
+          "opacity": "1"
+        },
+        "pass-up": {
+          "cx": "391"
+        },
+        "tier-reversible": {
+          "stroke-width": "2"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "A deletion cannot be undone.",
+        "zh": "删除无法撤销。"
+      },
+      "set": {
+        "action-3": {
+          "cx": "187",
+          "cy": "264"
+        },
+        "auto-approve": {
+          "stroke-width": "2"
+        },
+        "pass-down": {
+          "cx": "368",
+          "opacity": "1"
+        },
+        "pass-up": {
+          "opacity": "0"
+        },
+        "shown-3": {
+          "opacity": "1"
+        },
+        "tier-irreversible": {
+          "stroke-width": "4"
+        }
+      },
+      "jump": [
+        "pass-down",
+        "shown-3"
+      ]
+    },
+    {
+      "label": {
+        "en": "This one waits for a person to review it.",
+        "zh": "这一个要等人来审查。"
+      },
+      "set": {
+        "done-3": {
+          "opacity": "1"
+        },
+        "human-review": {
+          "stroke-width": "4"
+        },
+        "pass-down": {
+          "cx": "391"
+        },
+        "tier-irreversible": {
+          "stroke-width": "2"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The next action is a read again.",
+        "zh": "下一个操作又是读取。"
+      },
+      "set": {
+        "action-4": {
+          "cx": "187",
+          "cy": "98.9"
+        },
+        "human-review": {
+          "stroke-width": "2"
+        },
+        "pass-down": {
+          "opacity": "0"
+        },
+        "pass-up": {
+          "cx": "368",
+          "opacity": "1"
+        },
+        "shown-4": {
+          "opacity": "1"
+        },
+        "tier-reversible": {
+          "stroke-width": "4"
+        }
+      },
+      "jump": [
+        "pass-up",
+        "shown-4"
+      ]
+    },
+    {
+      "label": {
+        "en": "Few reach the person, so each is read with care.",
+        "zh": "交给人的很少，每一次都能认真看。"
+      },
+      "set": {
+        "done-4": {
+          "opacity": "1"
+        },
+        "pass-up": {
+          "cx": "391"
+        },
+        "tier-reversible": {
+          "stroke-width": "2"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "control": "play",
+  "duration": 1,
+  "hold": 1.9,
+  "frames": [
+    {
+      "label": {
+        "en": "A checkpoint saves the state before the run.",
+        "zh": "开始之前，先存一个检查点。"
+      },
+      "set": {
+        "checkpoint": {
+          "stroke-width": "4"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The agent makes its changes in a sandbox.",
+        "zh": "agent 在沙箱中做出改动。"
+      },
+      "set": {
+        "change-1": {
+          "opacity": "1"
+        },
+        "change-2": {
+          "opacity": "1"
+        },
+        "change-3": {
+          "opacity": "1"
+        },
+        "checkpoint": {
+          "stroke-width": "2"
+        },
+        "sandbox": {
+          "stroke-width": "4"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "A person looks at what the agent actually did.",
+        "zh": "人审查 agent 实际做了什么。"
+      },
+      "set": {
+        "review-outcome": {
+          "stroke-width": "4"
+        },
+        "sandbox": {
+          "stroke-width": "2"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "If it is good, all changes are committed together.",
+        "zh": "没有问题，就把改动一起提交。"
+      },
+      "set": {
+        "change-1": {
+          "opacity": "0"
+        },
+        "change-2": {
+          "opacity": "0"
+        },
+        "change-3": {
+          "opacity": "0"
+        },
+        "commit": {
+          "stroke-width": "4"
+        },
+        "kept-1": {
+          "opacity": "1"
+        },
+        "kept-2": {
+          "opacity": "1"
+        },
+        "kept-3": {
+          "opacity": "1"
+        },
+        "review-outcome": {
+          "stroke-width": "2"
+        },
+        "to-commit": {
+          "stroke-dashoffset": "-29"
+        },
+        "to-commit-show": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "to-commit-show"
+      ]
+    },
+    {
+      "label": {
+        "en": "The next run changes things in the sandbox again.",
+        "zh": "下一次执行又在沙箱中改动。"
+      },
+      "set": {
+        "change-1": {
+          "opacity": "1"
+        },
+        "change-2": {
+          "opacity": "1"
+        },
+        "change-3": {
+          "opacity": "1"
+        },
+        "commit": {
+          "stroke-width": "2"
+        },
+        "kept-1": {
+          "opacity": "0"
+        },
+        "kept-2": {
+          "opacity": "0"
+        },
+        "kept-3": {
+          "opacity": "0"
+        },
+        "sandbox": {
+          "stroke-width": "4"
+        },
+        "to-commit-show": {
+          "opacity": "0"
+        }
+      },
+      "jump": [
+        "to-commit-show"
+      ]
+    },
+    {
+      "label": {
+        "en": "The person reviews this outcome too.",
+        "zh": "人同样审查这一次的结果。"
+      },
+      "set": {
+        "review-outcome": {
+          "stroke-width": "4"
+        },
+        "sandbox": {
+          "stroke-width": "2"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "If it is not good, the whole run is reverted.",
+        "zh": "有问题，就整体回滚。"
+      },
+      "set": {
+        "revert": {
+          "stroke-width": "4"
+        },
+        "review-outcome": {
+          "stroke-width": "2"
+        },
+        "to-revert": {
+          "stroke-dashoffset": "-74"
+        },
+        "to-revert-show": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "to-revert-show"
+      ]
+    },
+    {
+      "label": {
+        "en": "Every change is undone, back to the checkpoint.",
+        "zh": "改动全部撤销，回到检查点。"
+      },
+      "set": {
+        "change-1": {
+          "opacity": "0"
+        },
+        "change-2": {
+          "opacity": "0"
+        },
+        "change-3": {
+          "opacity": "0"
+        },
+        "checkpoint": {
+          "stroke-width": "4"
+        },
+        "revert": {
+          "stroke-width": "2"
+        },
+        "to-revert-show": {
+          "opacity": "0"
+        },
+        "to-start": {
+          "stroke-dashoffset": "-172"
+        },
+        "to-start-show": {
+          "opacity": "1"
+        }
+      },
+      "jump": [
+        "to-revert-show",
+        "to-start-show"
+      ]
+    }
+  ]
+}
