@@ -2,8 +2,8 @@
   "control": "slider",
   "slider": {
     "label": {
-      "en": "Judgments converge",
-      "zh": "判断趋同的程度"
+      "en": "Independence",
+      "zh": "判断的独立程度"
     },
     "min": 0,
     "max": 100,
@@ -14,52 +14,52 @@
     {
       "at": 0,
       "label": {
-        "en": "Varied judgments: both bars split the same way.",
-        "zh": "判断各不相同：两根柱子一样。"
+        "en": "One shared model: little diversity is left.",
+        "zh": "共用一个模型：多样性只剩一点。"
       },
       "set": {
         "collective-shared-model": {
-          "height": "110",
-          "y": "220"
+          "height": "216",
+          "y": "114"
         },
         "diversity-name": {
-          "transform": "translate(0 53)"
+          "transform": "translate(0 0)"
         },
         "diversity-shared-model": {
-          "height": "150"
+          "height": "44"
         },
         "error-name": {
-          "transform": "translate(0 53)"
+          "transform": "translate(0 0)"
         }
       }
     },
     {
       "at": 4,
       "label": {
-        "en": "Same average error, but collective error grows.",
-        "zh": "个体平均误差不变，集体误差变大。"
+        "en": "Same average error, less collective error.",
+        "zh": "个体平均误差不变，集体误差变小。"
       },
       "set": {
         "collective-shared-model": {
-          "height": "114.24",
-          "y": "215.76"
+          "height": "211.76",
+          "y": "118.24"
         },
         "diversity-name": {
-          "transform": "translate(0 50.88)"
+          "transform": "translate(0 2.12)"
         },
         "diversity-shared-model": {
-          "height": "145.76"
+          "height": "48.24"
         },
         "error-name": {
-          "transform": "translate(0 50.88)"
+          "transform": "translate(0 2.12)"
         }
       }
     },
     {
       "at": 50,
       "label": {
-        "en": "Same average error, but collective error grows.",
-        "zh": "个体平均误差不变，集体误差变大。"
+        "en": "Same average error, less collective error.",
+        "zh": "个体平均误差不变，集体误差变小。"
       },
       "set": {
         "collective-shared-model": {
@@ -80,44 +80,44 @@
     {
       "at": 96,
       "label": {
-        "en": "Same average error, but collective error grows.",
-        "zh": "个体平均误差不变，集体误差变大。"
+        "en": "Same average error, less collective error.",
+        "zh": "个体平均误差不变，集体误差变小。"
       },
       "set": {
         "collective-shared-model": {
-          "height": "211.76",
-          "y": "118.24"
+          "height": "114.24",
+          "y": "215.76"
         },
         "diversity-name": {
-          "transform": "translate(0 2.12)"
+          "transform": "translate(0 50.88)"
         },
         "diversity-shared-model": {
-          "height": "48.24"
+          "height": "145.76"
         },
         "error-name": {
-          "transform": "translate(0 2.12)"
+          "transform": "translate(0 50.88)"
         }
       }
     },
     {
       "at": 100,
       "label": {
-        "en": "One shared model: little diversity is left.",
-        "zh": "共用一个模型：多样性只剩一点。"
+        "en": "Independent judgments: both bars split alike.",
+        "zh": "各自独立判断：两根柱子一样。"
       },
       "set": {
         "collective-shared-model": {
-          "height": "216",
-          "y": "114"
+          "height": "110",
+          "y": "220"
         },
         "diversity-name": {
-          "transform": "translate(0 0)"
+          "transform": "translate(0 53)"
         },
         "diversity-shared-model": {
-          "height": "44"
+          "height": "150"
         },
         "error-name": {
-          "transform": "translate(0 0)"
+          "transform": "translate(0 53)"
         }
       }
     }
