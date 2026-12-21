@@ -1,0 +1,255 @@
+{
+  "control": "play",
+  "duration": 1.1,
+  "hold": 2,
+  "frames": [
+    {
+      "label": {
+        "en": "The same work starts on both timelines.",
+        "zh": "同一份工作在两条时间线上同时开始。"
+      },
+      "set": {
+        "batch": {
+          "opacity": "0"
+        },
+        "breakpoint-label": {
+          "opacity": "0"
+        },
+        "critical-label": {
+          "opacity": "0"
+        },
+        "critical-step": {
+          "opacity": "0",
+          "points": "62,306 62,312 80,312 80,306"
+        },
+        "done-a": {
+          "opacity": "0"
+        },
+        "done-a-label": {
+          "opacity": "0"
+        },
+        "done-b": {
+          "opacity": "0"
+        },
+        "done-b-label": {
+          "opacity": "0"
+        },
+        "hold-line": {
+          "opacity": "0",
+          "x2": "80"
+        },
+        "now-a": {
+          "width": "60"
+        },
+        "now-b": {
+          "width": "60"
+        },
+        "suggestion-a-0": {
+          "opacity": "0"
+        },
+        "suggestion-a-1": {
+          "opacity": "0"
+        },
+        "suggestion-a-2": {
+          "opacity": "0"
+        },
+        "suggestion-a-3": {
+          "opacity": "0"
+        },
+        "suggestion-b-0": {
+          "opacity": "0"
+        },
+        "suggestion-b-1": {
+          "opacity": "0"
+        },
+        "suggestion-b-2": {
+          "opacity": "0"
+        },
+        "suggestion-b-3": {
+          "opacity": "0"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "A suggestion arrives. The top stops to reload.",
+        "zh": "建议到达，上方停下来重新加载上下文。"
+      },
+      "set": {
+        "critical-step": {
+          "points": "62,306 62,312 109.5,312 109.5,306"
+        },
+        "hold-line": {
+          "opacity": "1",
+          "x2": "109.5"
+        },
+        "now-a": {
+          "width": "89.5"
+        },
+        "now-b": {
+          "width": "89.5"
+        },
+        "suggestion-a-0": {
+          "opacity": "1"
+        },
+        "suggestion-b-0": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The bottom is in a critical step and holds it.",
+        "zh": "下方处于关键操作期间，先把建议冻结。"
+      },
+      "set": {
+        "critical-label": {
+          "opacity": "1"
+        },
+        "critical-step": {
+          "opacity": "1",
+          "points": "62,306 62,312 175,312 175,306"
+        },
+        "hold-line": {
+          "x2": "175"
+        },
+        "now-a": {
+          "width": "155"
+        },
+        "now-b": {
+          "width": "155"
+        },
+        "suggestion-b-1": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The next one makes the top reload again.",
+        "zh": "下一条建议又让上方重新加载一次。"
+      },
+      "set": {
+        "critical-step": {
+          "points": "62,306 62,312 204.5,312 204.5,306"
+        },
+        "hold-line": {
+          "x2": "204.5"
+        },
+        "now-a": {
+          "width": "184.5"
+        },
+        "now-b": {
+          "width": "184.5"
+        },
+        "suggestion-a-1": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "Below, four suggestions wait; the work goes on.",
+        "zh": "下方的四条建议都在等，工作没有停。"
+      },
+      "set": {
+        "critical-step": {
+          "points": "62,306 62,312 307.5,312 307.5,306"
+        },
+        "hold-line": {
+          "x2": "307.5"
+        },
+        "now-a": {
+          "width": "287.5"
+        },
+        "now-b": {
+          "width": "287.5"
+        },
+        "suggestion-a-2": {
+          "opacity": "1"
+        },
+        "suggestion-b-2": {
+          "opacity": "1"
+        },
+        "suggestion-b-3": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "At a breakpoint they arrive together: one reload.",
+        "zh": "到自然断点时一起送达，只需加载一次。"
+      },
+      "set": {
+        "batch": {
+          "opacity": "1"
+        },
+        "breakpoint-label": {
+          "opacity": "1"
+        },
+        "critical-step": {
+          "points": "62,306 62,312 309,312 309,306"
+        },
+        "hold-line": {
+          "x2": "309"
+        },
+        "now-a": {
+          "width": "317.5"
+        },
+        "now-b": {
+          "width": "317.5"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The bottom is done while the top reloads again.",
+        "zh": "下方已经完成，上方还在重新加载。"
+      },
+      "set": {
+        "critical-step": {
+          "points": "62,306 62,312 309,312 309,306"
+        },
+        "done-b": {
+          "opacity": "1"
+        },
+        "done-b-label": {
+          "opacity": "1"
+        },
+        "hold-line": {
+          "x2": "309"
+        },
+        "now-a": {
+          "width": "374.5"
+        },
+        "now-b": {
+          "width": "376.5"
+        },
+        "suggestion-a-3": {
+          "opacity": "1"
+        }
+      }
+    },
+    {
+      "label": {
+        "en": "The top is done later, after four reloads.",
+        "zh": "上方重新加载了四次，更晚才完成。"
+      },
+      "set": {
+        "done-a": {
+          "opacity": "1"
+        },
+        "done-a-label": {
+          "opacity": "1"
+        },
+        "now-a": {
+          "width": "520"
+        },
+        "now-b": {
+          "width": "520"
+        }
+      }
+    }
+  ]
+}
